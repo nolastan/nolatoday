@@ -5,7 +5,24 @@
   "type": "Pop-up",
   "description": "Traditional and Viet-Cajun crawfish boils, mostly at Bayou Beer Garden for Saints and LSU games.",
   "website": "https://bugginoutboils.com",
-  "from": "https://www.instagram.com/p/Df7h10LO9ex/",
-  "updated": "2026-11-23",
-  "events": []
+  "from": "https://www.instagram.com/p/DgQ7GytOoGh/",
+  "updated": "2026-11-28",
+  "events": [
+    {
+      "date": "2026-11-28",
+      "time": "12:00",
+      "place": "bayou-beer-garden",
+      "note": "LSU/Saints games",
+      "url": "https://www.instagram.com/p/DgQ7GytOoGh/",
+      "confirmedOn": "2026-11-27"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "12:00",
+      "place": "bayou-beer-garden",
+      "note": "LSU/Saints games",
+      "url": "https://www.instagram.com/p/DgQ7GytOoGh/",
+      "confirmedOn": "2026-11-27"
+    }
+  ]
 }
