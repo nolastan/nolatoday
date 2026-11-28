@@ -1,4 +1,12 @@
 {
   "venue": "vaughan-s-lounge",
-  "events": []
+  "events": [
+    {
+      "id": "c9cacc877966",
+      "title": "Glo Worm Trio",
+      "start": "2026-12-02T17:00:00-06:00",
+      "end": "2026-12-02T20:00:00-06:00",
+      "url": "https://www.instagram.com/p/Df-50dVNI_k/"
+    }
+  ]
 }
