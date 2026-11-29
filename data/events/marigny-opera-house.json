@@ -2,12 +2,6 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "274e96ee2e02",
-      "title": "21st Annual DRAWATHON",
-      "start": "2026-11-29T12:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/drawathon/"
-    },
-    {
       "id": "58c892c64670",
       "title": "Marigny Opera Ballet 2026-2027 Encore Subscription",
       "start": "2026-11-29T12:00:00-06:00",
@@ -72,6 +66,12 @@
       "title": "Seven Deadly Sins (Die Sieben Todsünden)",
       "start": "2026-12-20T16:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/die-sieben-todsunden-the-seven-deadly-sins/"
+    },
+    {
+      "id": "681320eed217",
+      "title": "Liam Escame Septet Live at Marigny Opera House",
+      "start": "2026-12-21T20:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/liam-escame-septet-live-at-marigny-opera-house/"
     }
   ]
 }
