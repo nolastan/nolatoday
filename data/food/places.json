@@ -119,5 +119,11 @@
     "address": "4826 Magazine St",
     "lat": 29.92026,
     "lng": -90.10686
+  },
+  "oak-street-brewery": {
+    "name": "Oak Street Brewery",
+    "address": "8201 Oak St",
+    "lat": 29.94824,
+    "lng": -90.13069
   }
 }

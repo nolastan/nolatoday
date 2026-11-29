@@ -1,17 +1,8 @@
 {
   "venue": "bar-redux",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "from": "https://www.instagram.com/p/DgOGUVjyVcv/",
   "events": [
-    {
-      "date": "2026-11-28",
-      "kind": "music",
-      "note": "Groovy Decay",
-      "price": "No Cover",
-      "time": "21:00",
-      "title": "DJ Johnny Vista",
-      "url": "https://www.instagram.com/p/DgOGUVjyVcv/"
-    },
     {
       "date": "2026-11-29",
       "doors": "20:00",
