@@ -2,34 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "744b19cdf08a",
-      "title": "Tenacious D:The Pick of Destiny 20th TRIBUTE SHADOWCAST”",
-      "start": "2026-11-27T22:30:00-06:00",
-      "end": "2026-11-28T01:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4512/1795840200000"
-    },
-    {
-      "id": "5d6972ea17e2",
-      "title": "Le Vampyre Cabaret presents: Vamp Lounge",
-      "start": "2026-11-27T23:00:00-06:00",
-      "end": "2026-11-28T01:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4023/1795842000000/34"
-    },
-    {
-      "id": "9854d7d78c15",
-      "title": "Van Ella Bordella (burlesque)",
-      "start": "2026-11-28T19:00:00-06:00",
-      "end": "2026-11-28T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1997/1795914000000/97"
-    },
-    {
-      "id": "22c129bfa682",
-      "title": "Bayou Blues Burlesque",
-      "start": "2026-11-28T20:00:00-06:00",
-      "end": "2026-11-28T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3920/1795917600000"
-    },
-    {
       "id": "cf7e4f02f857",
       "title": "KAPOW! Burlesque & Drag with a BANG!",
       "start": "2026-11-28T22:30:00-06:00",
@@ -1966,6 +1938,40 @@
       "start": "2027-02-25T22:30:00-06:00",
       "end": "2027-02-26T00:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4413/1803616200000"
+    },
+    {
+      "id": "89a382b62979",
+      "title": "Toni Nagy men, come inside of me",
+      "start": "2027-02-26T17:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4592/1803682800000"
+    },
+    {
+      "id": "7c988e444c3c",
+      "title": "Vampyre Cabaret (burlesque,camp & live music)",
+      "start": "2027-02-26T19:00:00-06:00",
+      "end": "2027-02-26T21:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3705/1803690000000/54"
+    },
+    {
+      "id": "fd10dc94e06c",
+      "title": "The New Orleans High Society (live jazz & burlesque)",
+      "start": "2027-02-26T20:00:00-06:00",
+      "end": "2027-02-26T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3475/1803693600000"
+    },
+    {
+      "id": "abb26a8a4b3b",
+      "title": "CLASS: A Classic New Orleans Burlesque Show",
+      "start": "2027-02-26T22:30:00-06:00",
+      "end": "2027-02-27T01:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4307/1803702600000/27"
+    },
+    {
+      "id": "4dd199fa3e49",
+      "title": "Beyond the Veil: New Orleans’ ONLY haunted variety show",
+      "start": "2027-02-26T23:00:00-06:00",
+      "end": "2027-02-27T01:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4571/1803704400000/1"
     }
   ]
 }

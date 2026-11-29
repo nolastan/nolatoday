@@ -2,13 +2,6 @@
   "venue": "joy-theater",
   "events": [
     {
-      "id": "9f4205cbad23",
-      "title": "Boogie T",
-      "start": "2026-11-28",
-      "allDay": true,
-      "url": "https://thejoytheater.com/event/boogie-t/"
-    },
-    {
       "id": "d0ab7a92b526",
       "title": "Kitchen Dwellers (Billy Strings After-Party)",
       "start": "2026-12-04",
