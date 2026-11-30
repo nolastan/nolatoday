@@ -13,6 +13,7 @@
   },
   "annas": {
     "address": "2601 Royal St",
+    "image": "annas.jpg",
     "lat": 29.96488,
     "lng": -90.05128,
     "name": "Anna's"

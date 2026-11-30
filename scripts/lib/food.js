@@ -27,13 +27,14 @@ export const VENDORS_DIR = path.join(FOOD_DIR, 'vendors');
 export const SCRAPED_DIR = path.join(FOOD_DIR, 'scraped');
 export const PLACES_FILE = path.join(FOOD_DIR, 'places.json');
 export const SOURCES_FILE = path.join(FOOD_DIR, 'sources.json');
+export const PLACE_IMAGES_DIR = path.join(DATA_DIR, '..', 'public', 'images', 'places');
 
 export const VENDOR_TYPES = ['Pop-up', 'Food truck'];
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const TIME = /^([01]\d|2[0-3]):[0-5]\d$/;
 const VENDOR_KEYS = new Set(['slug', 'name', 'icon', 'type', 'description', 'website', 'from', 'updated', 'events']);
 const EVENT_KEYS = new Set(['date', 'time', 'end', 'place', 'price', 'note', 'url', 'confirmedOn', 'basis']);
-const PLACE_KEYS = new Set(['name', 'address', 'lat', 'lng', 'approximate']);
+const PLACE_KEYS = new Set(['name', 'address', 'lat', 'lng', 'approximate', 'image']);
 
 export const loadPlaces = () => readJSON(PLACES_FILE, {});
 export const loadFoodSources = () => readJSON(SOURCES_FILE, []);
@@ -96,6 +97,12 @@ export function checkPlaces(places, venueSlugs = new Set()) {
     if (typeof p.name !== 'string' || !p.name) problems.push(`"${key}": "name" is required`);
     if (typeof p.address !== 'string' || !p.address) problems.push(`"${key}": "address" is required`);
     // Roughly greater New Orleans, so a swapped or mistyped coordinate is caught.
+    if (p.image !== undefined) {
+      if (typeof p.image !== 'string' || !/^[a-z0-9-]+\.jpg$/.test(p.image)) problems.push(`"${key}": "image" is a .jpg file name in public/images/places/`);
+      else for (const f of [p.image, p.image.replace(/\.jpg$/, '-600.jpg')]) {
+        if (!fs.existsSync(path.join(PLACE_IMAGES_DIR, f))) problems.push(`"${key}": public/images/places/${f} not found`);
+      }
+    }
     if (!(p.lat > 29.4 && p.lat < 30.6 && p.lng > -91 && p.lng < -89.4)) problems.push(`"${key}": lat/lng are not in the New Orleans area`);
   }
   return problems;
@@ -170,7 +177,7 @@ export function loadFood(venues, { today = DateTime.now().setZone(ZONE).toISODat
     if (v) return { key, venue: v.slug, name: v.name, address: v.address, lat: v.lat, lng: v.lng };
     const p = places[key];
     if (!p) throw new Error(`${where}: unknown place "${key}"`);
-    return { key: `food-${key}`, name: p.name, address: p.address, lat: p.lat, lng: p.lng, approximate: !!p.approximate };
+    return { key: `food-${key}`, name: p.name, address: p.address, lat: p.lat, lng: p.lng, approximate: !!p.approximate, ...(p.image ? { image: p.image } : {}) };
   };
   const stale = (confirmedOn) => !confirmedOn || DateTime.fromISO(today).diff(DateTime.fromISO(confirmedOn), 'days').days > RECENT_DAYS;
   const at = (date, time) => DateTime.fromISO(`${date}T${time}`, { zone: ZONE }).toISO({ suppressMilliseconds: true });

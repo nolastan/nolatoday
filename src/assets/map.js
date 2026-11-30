@@ -458,13 +458,14 @@
     };
   }
   function foodModel(place, events, now) {
-    // A pop-up at a music venue with no show that day still gets the venue's page and photo.
+    // A pop-up at a music venue with no show that day still gets the venue's page and photo;
+    // another place shows its own photo when places.json gives one.
     var venue = place.venue ? data.venues[place.venue] : null;
     return {
       kind: 'food',
       name: place.name,
       href: place.venue ? cfg.base + '/venues/' + place.venue : null,
-      image: venue ? venue.image : null,
+      image: venue ? venue.image : (place.image || null),
       rows: events.map(function (ev) { return foodRow(ev, now); }),
       note: '',
     };

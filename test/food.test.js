@@ -56,6 +56,18 @@ test('food: checkPlaces catches venue keys and coordinates outside New Orleans',
   assert.doesNotMatch(problems, /friendly-bar/);
 });
 
+test('food: checkPlaces checks that a place photo exists in both sizes', () => {
+  const at = { address: '2601 Royal St', lat: 29.96, lng: -90.05 };
+  const problems = checkPlaces({
+    annas: { ...at, name: "Anna's", image: 'annas.jpg' },
+    missing: { ...at, name: 'Missing', image: 'no-such-place.jpg' },
+    png: { ...at, name: 'Png', image: 'photo.png' },
+  }).join('\n');
+  assert.doesNotMatch(problems, /annas/);
+  assert.match(problems, /"missing": public\/images\/places\/no-such-place\.jpg not found/);
+  assert.match(problems, /"png": "image" is a \.jpg/);
+});
+
 test('food: Hatch+Harvest schedule lines become stops with a year and the right meridiem', async () => {
   const { DateTime } = await import('luxon');
   const { parseHatchAndHarvest } = await import('../scrapers/custom/hatch-and-harvest.js');

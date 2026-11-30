@@ -157,7 +157,7 @@ function main() {
     for (const e of vendor.events) {
       if ((e.end ?? e.start) < startOfToday || e.start > horizon) continue;
       const p = e.place;
-      foodPlaces[p.key] ??= { name: p.name, lat: p.lat, lng: p.lng, ...(p.venue ? { venue: p.venue } : {}), ...(p.approximate ? { far: 1 } : {}) };
+      foodPlaces[p.key] ??= { name: p.name, lat: p.lat, lng: p.lng, ...(p.venue ? { venue: p.venue } : {}), ...(p.approximate ? { far: 1 } : {}), ...(p.image ? { image: ctx.asset(`/images/places/${p.image.replace(/\.jpg$/, '-600.jpg')}`) } : {}) };
       const item = { p: p.key, n: vendor.name, f: vendor.slug, i: FOOD_ICONS[vendor.icon] ? vendor.icon : 'default', s: e.start };
       if (e.end) item.e = e.end;
       if (e.allDay) item.a = 1;
