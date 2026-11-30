@@ -2,34 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "cf7e4f02f857",
-      "title": "KAPOW! Burlesque & Drag with a BANG!",
-      "start": "2026-11-28T22:30:00-06:00",
-      "end": "2026-11-29T00:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1716/1795926600000"
-    },
-    {
-      "id": "3bc6ce059333",
-      "title": "Nouvelle Follies: Parisian Glamour Meets Underworld Burlesque",
-      "start": "2026-11-28T22:30:00-06:00",
-      "end": "2026-11-29T00:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4385/1795926600000/14"
-    },
-    {
-      "id": "69d81823dfc3",
-      "title": "Van Ella Bordella (burlesque)",
-      "start": "2026-11-29T19:00:00-06:00",
-      "end": "2026-11-29T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1997/1796000400000/98"
-    },
-    {
-      "id": "a70352d887bb",
-      "title": "Swing Night (live music & dance lessons)",
-      "start": "2026-11-29T20:00:00-06:00",
-      "end": "2026-11-29T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1860/1796004000000"
-    },
-    {
       "id": "7bc24cf4598e",
       "title": "Betsy Propane Smoke Show (live music & burlesque)",
       "start": "2026-11-30T19:00:00-06:00",
@@ -77,6 +49,13 @@
       "start": "2026-12-02T21:00:00-06:00",
       "end": "2026-12-02T22:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/196/1796266800000"
+    },
+    {
+      "id": "86855c2ba01f",
+      "title": "Ballet for all Bodies",
+      "start": "2026-12-03T15:30:00-06:00",
+      "end": "2026-12-03T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1796333400000"
     },
     {
       "id": "ac5e813a4720",
@@ -259,6 +238,13 @@
       "start": "2026-12-09T22:00:00-06:00",
       "end": "2026-12-09T23:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4397/1796875200000/9"
+    },
+    {
+      "id": "bb9315f14115",
+      "title": "Ballet for all Bodies",
+      "start": "2026-12-10T15:30:00-06:00",
+      "end": "2026-12-10T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1796938200000"
     },
     {
       "id": "04e9a2766742",
@@ -450,6 +436,13 @@
       "url": "https://tockify.com/allwayslounge/detail/196/1797476400000"
     },
     {
+      "id": "52f05e1470dc",
+      "title": "Ballet for all Bodies",
+      "start": "2026-12-17T15:30:00-06:00",
+      "end": "2026-12-17T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1797543000000"
+    },
+    {
       "id": "8f2dae2b00a2",
       "title": "Garden Variety- A Botanical Cabaret",
       "start": "2026-12-17T19:00:00-06:00",
@@ -611,6 +604,13 @@
       "url": "https://tockify.com/allwayslounge/detail/4634/1798084800000"
     },
     {
+      "id": "768c7695c9c2",
+      "title": "Ballet for all Bodies",
+      "start": "2026-12-24T15:30:00-06:00",
+      "end": "2026-12-24T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1798147800000"
+    },
+    {
       "id": "d94953945e91",
       "title": "Van Ella Bordella (burlesque)",
       "start": "2026-12-24T19:00:00-06:00",
@@ -758,6 +758,13 @@
       "url": "https://tockify.com/allwayslounge/detail/4646/1798687800000"
     },
     {
+      "id": "6b6ecd27a204",
+      "title": "Ballet for all Bodies",
+      "start": "2026-12-31T15:30:00-06:00",
+      "end": "2026-12-31T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1798752600000"
+    },
+    {
       "id": "4810b2f784ed",
       "title": "High Society NYE",
       "start": "2026-12-31T19:00:00-06:00",
@@ -895,6 +902,13 @@
       "start": "2027-01-06T21:00:00-06:00",
       "end": "2027-01-06T22:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/196/1799290800000"
+    },
+    {
+      "id": "9d96c7ec34bb",
+      "title": "Ballet for all Bodies",
+      "start": "2027-01-07T15:30:00-06:00",
+      "end": "2027-01-07T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1799357400000"
     },
     {
       "id": "ca7333bb0949",
@@ -1049,6 +1063,13 @@
       "start": "2027-01-13T19:30:00-06:00",
       "end": "2027-01-13T21:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/3993/1799890200000"
+    },
+    {
+      "id": "252aaa4de240",
+      "title": "Ballet for all Bodies",
+      "start": "2027-01-14T15:30:00-06:00",
+      "end": "2027-01-14T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1799962200000"
     },
     {
       "id": "3bfb7beff9d7",
@@ -1219,6 +1240,13 @@
       "url": "https://tockify.com/allwayslounge/detail/196/1800500400000"
     },
     {
+      "id": "19725cb96d88",
+      "title": "Ballet for all Bodies",
+      "start": "2027-01-21T15:30:00-06:00",
+      "end": "2027-01-21T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1800567000000"
+    },
+    {
       "id": "d24c7b7c3e19",
       "title": "Red Radio After Dark (Burlesque)",
       "start": "2027-01-21T19:00:00-06:00",
@@ -1336,6 +1364,13 @@
       "start": "2027-01-27T20:30:00-06:00",
       "end": "2027-01-27T22:00:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/3681/1801103400000"
+    },
+    {
+      "id": "0f0db9637cf2",
+      "title": "Ballet for all Bodies",
+      "start": "2027-01-28T15:30:00-06:00",
+      "end": "2027-01-28T16:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4648/1801171800000"
     },
     {
       "id": "401525d60bf3",
@@ -1979,6 +2014,41 @@
       "start": "2027-02-26T23:00:00-06:00",
       "end": "2027-02-27T01:00:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4571/1803704400000/1"
+    },
+    {
+      "id": "7814704a02ef",
+      "title": "SAPPHIC SPEAKEASY",
+      "start": "2027-02-27T17:00:00-06:00",
+      "end": "2027-02-27T18:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4622/1803769200000"
+    },
+    {
+      "id": "e7193df3f55f",
+      "title": "Van Ella Bordella (burlesque)",
+      "start": "2027-02-27T19:00:00-06:00",
+      "end": "2027-02-27T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/1997/1803776400000/115"
+    },
+    {
+      "id": "5dc2434f4a64",
+      "title": "Bayou Blues Burlesque",
+      "start": "2027-02-27T20:00:00-06:00",
+      "end": "2027-02-27T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3920/1803780000000"
+    },
+    {
+      "id": "518183bda7a4",
+      "title": "KAPOW! Burlesque & Drag with a BANG!",
+      "start": "2027-02-27T22:30:00-06:00",
+      "end": "2027-02-28T00:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/1716/1803789000000"
+    },
+    {
+      "id": "694357ffd207",
+      "title": "Nouvelle Follies: Parisian Glamour Meets Underworld Burlesque",
+      "start": "2027-02-27T22:30:00-06:00",
+      "end": "2027-02-28T00:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4473/1803789000000"
     }
   ]
 }
