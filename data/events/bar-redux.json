@@ -2,10 +2,11 @@
   "venue": "bar-redux",
   "events": [
     {
-      "id": "6dab387bdfde",
-      "title": "Grannia Griffith, Rosemary Wells",
-      "start": "2026-11-29T21:00:00-06:00",
-      "url": "https://www.instagram.com/p/Df56SVEtuzM/"
+      "id": "2d2fa971c7e0",
+      "title": "Stumps Birthday Bash",
+      "start": "2026-12-03",
+      "allDay": true,
+      "url": "https://www.instagram.com/p/DgWEXr5Iju9/"
     },
     {
       "id": "7c32eeb1550f",
