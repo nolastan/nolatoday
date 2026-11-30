@@ -6,23 +6,6 @@
   "description": "Latin street food pop-up; posts a weekly schedule graphic every Monday, with regular stops at the Crescent City Farmers Market and RBar.",
   "website": "https://quepastanola.com",
   "from": "https://www.instagram.com/reel/DgFmdtcRq7A/",
-  "updated": "2026-11-25",
-  "events": [
-    {
-      "date": "2026-11-29",
-      "time": "08:00",
-      "end": "12:00",
-      "place": "ccfm-city-park",
-      "url": "https://www.instagram.com/reel/DgFmdtcRq7A/",
-      "confirmedOn": "2026-11-23"
-    },
-    {
-      "date": "2026-11-29",
-      "time": null,
-      "place": "rbar",
-      "note": "Saints game",
-      "url": "https://www.instagram.com/reel/DgFmdtcRq7A/",
-      "confirmedOn": "2026-11-23"
-    }
-  ]
+  "updated": "2026-11-30",
+  "events": []
 }

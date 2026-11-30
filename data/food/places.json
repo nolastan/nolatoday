@@ -126,5 +126,24 @@
     "address": "8201 Oak St",
     "lat": 29.94824,
     "lng": -90.13069
+  },
+  "uno-beach": {
+    "name": "UNO Beach",
+    "address": "2000 Lakeshore Dr",
+    "lat": 30.02969,
+    "lng": -90.06645,
+    "approximate": true
+  },
+  "sidney-d-torres-memorial-park": {
+    "name": "Sidney D. Torres Memorial Park",
+    "address": "3338 Jean Lafitte Pkwy, Chalmette",
+    "lat": 29.95481,
+    "lng": -89.98028
+  },
+  "algiers-batture": {
+    "name": "Algiers Batture",
+    "address": "200 Morgan St",
+    "lat": 29.95378,
+    "lng": -90.05462
   }
 }

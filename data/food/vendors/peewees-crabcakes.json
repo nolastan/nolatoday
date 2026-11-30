@@ -6,16 +6,6 @@
   "description": "Crab cake truck: Wednesdays and Thursdays at home base on S Saratoga St, Fridays at Abita NOLA.",
   "website": "https://peeweescrabcakes.com/",
   "from": "https://www.instagram.com/p/DgPA1oLRrPR/",
-  "updated": "2026-11-29",
-  "events": [
-    {
-      "date": "2026-11-29",
-      "time": "12:00",
-      "end": "18:00",
-      "place": "peewees-saratoga",
-      "note": "Black Friday weekend",
-      "url": "https://www.instagram.com/p/DgPA1oLRrPR/",
-      "confirmedOn": "2026-11-26"
-    }
-  ]
+  "updated": "2026-11-30",
+  "events": []
 }
