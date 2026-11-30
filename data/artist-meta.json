@@ -1,7 +1,7 @@
 {
   "alex-mcmurray": {
-    "image": "https://i.scdn.co/image/ab67616d0000b273498ea3eca6198d8eeeb8fef1",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02498ea3eca6198d8eeeb8fef1"
+    "image": "https://i.scdn.co/image/ab67616d0000b27332325c31fd7ca53b8822f710",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0232325c31fd7ca53b8822f710"
   },
   "big-joe-kennedy": {
     "image": "https://i.scdn.co/image/ab67616d0000b273aadf1c1745b52c96a3d93bab",
@@ -43,6 +43,21 @@
       "brass band",
       "funk",
       "jam band"
+    ]
+  },
+  "eric-johanson": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb10667e32592ec8899dc388a6",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17810667e32592ec8899dc388a6",
+    "spotifyGenres": [
+      "blues rock",
+      "modern blues",
+      "blues",
+      "southern rock"
+    ],
+    "musicbrainzGenres": [
+      "blues rock",
+      "blues",
+      "rock"
     ]
   },
   "ethan-santos": {
@@ -174,6 +189,16 @@
     "musicbrainzGenres": [
       "brass band",
       "jazz"
+    ]
+  },
+  "rising-appalachia": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb978bc77017630dc08ead9390",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178978bc77017630dc08ead9390",
+    "spotifyGenres": [
+      "southern gothic"
+    ],
+    "musicbrainzGenres": [
+      "folk"
     ]
   },
   "sasha-masakowski": {
