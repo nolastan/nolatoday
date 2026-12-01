@@ -1,7 +1,7 @@
 {
   "venue": "domino",
-  "updated": "2026-11-30",
-  "from": "https://www.instagram.com/reel/DgQTKJPpu7F/",
+  "updated": "2026-12-01",
+  "from": "https://www.instagram.com/p/DgYUDpfoGrg/",
   "events": [
     {
       "date": "2026-12-04",
@@ -55,6 +55,13 @@
       "time": "21:00",
       "title": "Donny's Demeanor, The Bomb Pulse, Committee",
       "url": "https://www.instagram.com/p/DgGLYU6IpGp/"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "dj",
+      "time": null,
+      "title": "Kidd Love, Otto, P. Filthy",
+      "url": "https://www.instagram.com/p/DgYUDpfoGrg/"
     }
   ]
 }

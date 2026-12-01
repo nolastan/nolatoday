@@ -1,0 +1,59 @@
+{
+  "description": "Smashed burger and loaded fries pop-up at New Orleans-area bars and breweries; posts a monthly schedule graphic.",
+  "events": [
+    {
+      "confirmedOn": "2026-11-28",
+      "date": "2026-12-03",
+      "end": "20:00",
+      "place": "abita-nola",
+      "time": "16:00",
+      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
+    },
+    {
+      "confirmedOn": "2026-11-28",
+      "date": "2026-12-04",
+      "end": "23:00",
+      "place": "henry-s-uptown-bar",
+      "time": "18:00",
+      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
+    },
+    {
+      "confirmedOn": "2026-11-28",
+      "date": "2026-12-05",
+      "end": "19:00",
+      "place": "the-kingpin",
+      "time": "16:00",
+      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
+    },
+    {
+      "confirmedOn": "2026-11-28",
+      "date": "2026-12-17",
+      "end": "21:00",
+      "place": "friendly-bar",
+      "time": "17:00",
+      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
+    },
+    {
+      "confirmedOn": "2026-11-28",
+      "date": "2026-12-18",
+      "end": "23:00",
+      "place": "henry-s-uptown-bar",
+      "time": "18:00",
+      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
+    },
+    {
+      "confirmedOn": "2026-11-28",
+      "date": "2026-12-19",
+      "end": "19:00",
+      "place": "the-kingpin",
+      "time": "16:00",
+      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
+    }
+  ],
+  "from": "https://www.instagram.com/p/DgSg2gBJDcU/",
+  "icon": "burger",
+  "name": "Frytastic!",
+  "slug": "frytastic",
+  "type": "Pop-up",
+  "updated": "2026-12-01"
+}
