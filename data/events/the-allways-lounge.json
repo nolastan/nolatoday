@@ -548,18 +548,18 @@
       "url": "https://tockify.com/allwayslounge/detail/1860/1797818400000"
     },
     {
-      "id": "00ba9f27d602",
-      "title": "ARE WE LIVING IN THE TWILIGHT ZONE?",
-      "start": "2026-12-21T19:00:00-06:00",
-      "end": "2026-12-21T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4261/1797901200000/3"
-    },
-    {
       "id": "8e7fea503436",
       "title": "Betsy Propane Smoke Show (live music & burlesque)",
       "start": "2026-12-21T19:00:00-06:00",
       "end": "2026-12-21T20:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/2864/1797901200000"
+    },
+    {
+      "id": "1a925ebd6229",
+      "title": "VAUDEVILLE IN THE TWILIGHT ZONE",
+      "start": "2026-12-21T19:00:00-06:00",
+      "end": "2026-12-21T20:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4261/1797901200000/3"
     },
     {
       "id": "7ee2cc3ddac0",
@@ -569,15 +569,15 @@
       "url": "https://tockify.com/allwayslounge/detail/2269/1797910200000"
     },
     {
-      "id": "4bec73abca0e",
-      "title": "ARE WE LIVING IN THE TWILIGHT ZONE?",
+      "id": "0a2953e96b3b",
+      "title": "VAUDEVILLE IN THE TWILIGHT ZONE",
       "start": "2026-12-21T21:30:00-06:00",
       "end": "2026-12-21T23:00:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4261/1797910200000/11"
     },
     {
-      "id": "22336487787b",
-      "title": "ARE WE LIVING IN THE TWILIGHT ZONE?",
+      "id": "b86ee9d018ac",
+      "title": "VAUDEVILLE IN THE TWILIGHT ZONE",
       "start": "2026-12-22T19:00:00-06:00",
       "end": "2026-12-22T20:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4261/1797987600000/10"
@@ -1009,6 +1009,13 @@
       "url": "https://tockify.com/allwayslounge/detail/1860/1799632800000"
     },
     {
+      "id": "ae4c329e9749",
+      "title": "Rocky Horror Striptease Show Shadowcast",
+      "start": "2027-01-10T22:30:00-06:00",
+      "end": "2027-01-11T01:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4651/1799641800000"
+    },
+    {
       "id": "e898e9421e83",
       "title": "Mr. Cheeze Celebration of Life",
       "start": "2027-01-11T18:30:00-06:00",
@@ -1289,8 +1296,8 @@
       "url": "https://tockify.com/allwayslounge/detail/4236/1800678600000/9"
     },
     {
-      "id": "b793f8079638",
-      "title": "Powerpuff Girls (burlesque)",
+      "id": "8a2d1389fcfd",
+      "title": "Trouble in Townsville- A Tribute to the Powerpuff Girls (burlesque)",
       "start": "2027-01-22T23:00:00-06:00",
       "end": "2027-01-23T01:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4544/1800680400000"
@@ -1595,6 +1602,13 @@
       "start": "2027-02-07T20:00:00-06:00",
       "end": "2027-02-07T23:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/1860/1802052000000"
+    },
+    {
+      "id": "cad6ec0eaccb",
+      "title": "Rocky Horror Striptease Show Shadowcast",
+      "start": "2027-02-07T22:30:00-06:00",
+      "end": "2027-02-08T01:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4651/1802061000000/1"
     },
     {
       "id": "b1a5c9150d6e",
@@ -2049,6 +2063,20 @@
       "start": "2027-02-27T22:30:00-06:00",
       "end": "2027-02-28T00:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4473/1803789000000"
+    },
+    {
+      "id": "f25fa36639a9",
+      "title": "Van Ella Bordella (burlesque)",
+      "start": "2027-02-28T19:00:00-06:00",
+      "end": "2027-02-28T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/1997/1803862800000/116"
+    },
+    {
+      "id": "ebe9742e6b77",
+      "title": "Swing Night (live music & dance lessons)",
+      "start": "2027-02-28T20:00:00-06:00",
+      "end": "2027-02-28T23:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/1860/1803866400000"
     }
   ]
 }

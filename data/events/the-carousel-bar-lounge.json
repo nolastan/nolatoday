@@ -1,11 +1,4 @@
 {
   "venue": "the-carousel-bar-lounge",
-  "events": [
-    {
-      "id": "f3dcf5176f44",
-      "title": "TOM HOOK",
-      "start": "2026-11-30T20:00:00-06:00",
-      "url": "https://www.hotelmonteleone.com/events/tom-hook-5/"
-    }
-  ]
+  "events": []
 }

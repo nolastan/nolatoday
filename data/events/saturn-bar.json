@@ -2,6 +2,13 @@
   "venue": "saturn-bar",
   "events": [
     {
+      "id": "bab352048247",
+      "title": "Saturn Bar Holiday Art Market",
+      "start": "2026-12-01T18:00:00-06:00",
+      "end": "2026-12-01T22:00:00-06:00",
+      "url": "https://dice.fm/event/6b0da2c7db5a3e00012a1c7c"
+    },
+    {
       "id": "d0e48d89cd29",
       "title": "Wolves Don't Bark, dandelioness, Mira Lazuli",
       "start": "2026-12-02T21:00:00-06:00",

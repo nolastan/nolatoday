@@ -32,6 +32,12 @@
       "end": "2026-12-05T22:00:00-06:00"
     },
     {
+      "id": "fc4f2bcaebcf",
+      "title": "The Bluegrass Pickin' Party",
+      "start": "2026-12-07T19:00:00-06:00",
+      "end": "2026-12-07T21:00:00-06:00"
+    },
+    {
       "id": "a2ee05ba55a7",
       "title": "SINGO Bingo presented by The Disco Amigos",
       "start": "2026-12-08T18:00:00-06:00",
@@ -42,6 +48,24 @@
       "title": "FREE LIVE COMEDY: Laughs & Drafts Presented by Craft Comedy",
       "start": "2026-12-09T19:00:00-06:00",
       "end": "2026-12-09T21:00:00-06:00"
+    },
+    {
+      "id": "6b62692fbd04",
+      "title": "Busted on Bourbon",
+      "start": "2026-12-19T19:00:00-06:00",
+      "end": "2026-12-19T22:00:00-06:00"
+    },
+    {
+      "id": "b2b505f5d679",
+      "title": "Delta Slim and the Diamondbacks",
+      "start": "2026-12-19T19:00:00-06:00",
+      "end": "2026-12-19T22:00:00-06:00"
+    },
+    {
+      "id": "e7e2d29aa501",
+      "title": "FREE LIVE SHOW: The Hunks of Coal",
+      "start": "2026-12-20T17:00:00-06:00",
+      "end": "2026-12-20T20:00:00-06:00"
     },
     {
       "id": "585ec45a923e",

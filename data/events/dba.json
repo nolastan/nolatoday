@@ -2,11 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "2217dbcbab19",
-      "title": "The Jump Hounds",
-      "start": "2026-11-29T21:30:00-06:00"
-    },
-    {
       "id": "f16c93c01b25",
       "title": "Secret Six Jazz Band",
       "start": "2026-11-30T18:00:00-06:00"
@@ -197,6 +192,11 @@
       "id": "274429980fee",
       "title": "Michael Watson & The Alchemy",
       "start": "2026-12-18T18:00:00-06:00"
+    },
+    {
+      "id": "f9fdaf44d59d",
+      "title": "Ashton Hines & Big Easy Brawlers",
+      "start": "2026-12-18T22:00:00-06:00"
     },
     {
       "id": "4281b306deac",
