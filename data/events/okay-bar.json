@@ -2,12 +2,6 @@
   "venue": "okay-bar",
   "events": [
     {
-      "id": "926e66b2bfac",
-      "title": "Upward Spiral",
-      "start": "2026-11-30T20:00:00-06:00",
-      "url": "https://www.instagram.com/reel/Df8-MjWvKvD/"
-    },
-    {
       "id": "eecbf2d085d8",
       "title": "Gold Connections, Alejandro Skalany, Evie Richard",
       "start": "2026-12-03",

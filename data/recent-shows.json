@@ -139,6 +139,11 @@
     ],
     "bjs": [
       {
+        "id": "bcdb32c60ea3",
+        "title": "The Rump Shakers",
+        "start": "2026-11-30T21:00:00-06:00"
+      },
+      {
         "id": "8d1ea4fa6f9e",
         "title": "James McClaskey and the Rhythm Band",
         "start": "2026-11-29T21:30:00-06:00"
@@ -147,11 +152,6 @@
         "id": "53f49ce53c66",
         "title": "Brasinola",
         "start": "2026-11-28T21:00:00-06:00"
-      },
-      {
-        "id": "f59f53f1bd4e",
-        "title": "Horace Trahan & The Ossun Express",
-        "start": "2026-11-27T21:00:00-06:00"
       }
     ],
     "blue-nile": [
@@ -248,6 +248,11 @@
     ],
     "carrollton-station": [
       {
+        "id": "11f924e013d1",
+        "title": "Meryl Zimmerman & Friends",
+        "start": "2026-11-30T22:00:00-06:00"
+      },
+      {
         "id": "2ac748d04503",
         "title": "Lenny Zenith Band, Zoom",
         "start": "2026-11-28T20:00:00-06:00"
@@ -256,11 +261,6 @@
         "id": "6da126c2aeb8",
         "title": "Meryl Zimmerman & Friends",
         "start": "2026-11-23T22:00:00-06:00"
-      },
-      {
-        "id": "a1e1e93760d3",
-        "title": "Renée Gros, Surco, The Dewdrops",
-        "start": "2026-11-21T21:00:00-06:00"
       }
     ],
     "chickie-wah-wah": [
@@ -615,6 +615,11 @@
     ],
     "okay-bar": [
       {
+        "id": "926e66b2bfac",
+        "title": "Upward Spiral",
+        "start": "2026-11-30T20:00:00-06:00"
+      },
+      {
         "id": "329396dd93e9",
         "title": "Foot E. the Clown, Rosie's Rabbit Fangs, Rocket Montana",
         "start": "2026-11-29T20:00:00-06:00"
@@ -623,11 +628,6 @@
         "id": "4f0820e02a33",
         "title": "Dagger Wound, Barbie AI, Blood of Akasha, Red Faced White Man, Flowers",
         "start": "2026-11-27T20:00:00-06:00"
-      },
-      {
-        "id": "05549a5d38fe",
-        "title": "NOPGO, Nick Benoit, Sebastian's Luminance Spectra",
-        "start": "2026-11-23T20:00:00-06:00"
       }
     ],
     "orpheum-theater": [
@@ -831,6 +831,11 @@
     ],
     "st-roch-tavern": [
       {
+        "id": "a85eae0111d9",
+        "title": "Red McAdam, Christopher Seymore",
+        "start": "2026-11-30T21:00:00-06:00"
+      },
+      {
         "id": "664891a60e67",
         "title": "Johanna Rose, QUEEN Bonobo, Lexi Weege",
         "start": "2026-11-25T20:00:00-06:00"
@@ -839,11 +844,6 @@
         "id": "486ecf432205",
         "title": "The Pink Stones, Camille Wind Weatherford",
         "start": "2026-11-23T21:00:00-06:00"
-      },
-      {
-        "id": "3422b11bb966",
-        "title": "Lesser Man, Bane and the Gators",
-        "start": "2026-11-16T21:00:00-06:00"
       }
     ],
     "the-allways-lounge": [

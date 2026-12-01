@@ -132,9 +132,9 @@
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
       "count": 4,
-      "lastRun": "2026-11-30T20:44:49.442-06:00",
-      "lastSuccess": "2026-11-30T20:44:49.442-06:00",
-      "lastNonEmpty": "2026-11-30T20:44:49.442-06:00",
+      "lastRun": "2026-12-01T12:11:04.540-06:00",
+      "lastSuccess": "2026-12-01T12:11:04.540-06:00",
+      "lastNonEmpty": "2026-12-01T12:11:04.540-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -243,16 +243,16 @@
     "carrollton-station": {
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
-      "count": 3,
-      "lastRun": "2026-11-30T20:44:49.442-06:00",
-      "lastSuccess": "2026-11-30T20:44:49.442-06:00",
-      "lastNonEmpty": "2026-11-30T20:44:49.442-06:00",
+      "count": 2,
+      "lastRun": "2026-12-01T12:11:04.540-06:00",
+      "lastSuccess": "2026-12-01T12:11:04.540-06:00",
+      "lastNonEmpty": "2026-12-01T12:11:04.540-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 3
+          "count": 2
         }
       ]
     },
@@ -324,9 +324,9 @@
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
       "count": 6,
-      "lastRun": "2026-11-30T20:44:49.442-06:00",
-      "lastSuccess": "2026-11-30T20:44:49.442-06:00",
-      "lastNonEmpty": "2026-11-30T20:44:49.442-06:00",
+      "lastRun": "2026-12-01T12:11:04.540-06:00",
+      "lastSuccess": "2026-12-01T12:11:04.540-06:00",
+      "lastNonEmpty": "2026-12-01T12:11:04.540-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -617,16 +617,16 @@
     "okay-bar": {
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
-      "count": 7,
-      "lastRun": "2026-11-30T20:44:49.442-06:00",
-      "lastSuccess": "2026-11-30T20:44:49.442-06:00",
-      "lastNonEmpty": "2026-11-30T20:44:49.442-06:00",
+      "count": 6,
+      "lastRun": "2026-12-01T12:11:04.540-06:00",
+      "lastSuccess": "2026-12-01T12:11:04.540-06:00",
+      "lastNonEmpty": "2026-12-01T12:11:04.540-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -825,16 +825,16 @@
     "st-roch-tavern": {
       "ok": true,
       "firstSeen": "2026-11-09T17:58:39.821-06:00",
-      "count": 1,
-      "lastRun": "2026-11-30T20:44:49.442-06:00",
-      "lastSuccess": "2026-11-30T20:44:49.442-06:00",
+      "count": 0,
+      "lastRun": "2026-12-01T12:11:04.540-06:00",
+      "lastSuccess": "2026-12-01T12:11:04.540-06:00",
       "lastNonEmpty": "2026-11-30T20:44:49.442-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 1
+          "count": 0
         }
       ]
     },
@@ -1034,9 +1034,9 @@
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
       "count": 1,
-      "lastRun": "2026-11-30T20:44:49.442-06:00",
-      "lastSuccess": "2026-11-30T20:44:49.442-06:00",
-      "lastNonEmpty": "2026-11-30T20:44:49.442-06:00",
+      "lastRun": "2026-12-01T12:11:04.540-06:00",
+      "lastSuccess": "2026-12-01T12:11:04.540-06:00",
+      "lastNonEmpty": "2026-12-01T12:11:04.540-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -1047,5 +1047,5 @@
       ]
     }
   },
-  "generatedAt": "2026-11-30T20:44:49.442-06:00"
+  "generatedAt": "2026-12-01T12:11:04.540-06:00"
 }
