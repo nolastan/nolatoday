@@ -1,13 +1,13 @@
 {
   "venue": "okay-bar",
-  "updated": "2026-12-01",
-  "from": "https://www.instagram.com/p/DgJM5z0iM6N/",
+  "updated": "2026-12-02",
+  "from": "https://www.instagram.com/p/DgatuDDlrJt/",
   "events": [
     {
       "date": "2026-12-03",
       "kind": "music",
       "note": "Electro-acoustic music, songs from album-in-progress THREE",
-      "time": null,
+      "time": "20:00",
       "title": "Gold Connections, Alejandro Skalany, Evie Richard",
       "url": "https://www.instagram.com/p/Df0ZvgaI4ml/"
     },
@@ -17,7 +17,7 @@
       "end": "21:00",
       "kind": "music",
       "note": "Early show; food available for purchase",
-      "time": null,
+      "time": "18:00",
       "title": "Dawn Riding, Grape Candy Cherry, Meredith Edgar",
       "url": "https://www.instagram.com/p/Df8YfiTMuEX/"
     },
@@ -30,6 +30,13 @@
       "time": "16:00",
       "title": "Sick Thoughts, Citric Dummies, Wesley and the Boys, Shrines, A Broken Dream, DJ Wax Casket",
       "url": "https://www.instagram.com/p/DfGAIVYIXEx/"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "music",
+      "time": "20:00",
+      "title": "Panoramaland",
+      "url": "https://www.instagram.com/p/DgatuDDlrJt/"
     },
     {
       "date": "2026-12-12",
