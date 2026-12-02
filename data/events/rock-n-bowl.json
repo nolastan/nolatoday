@@ -2,6 +2,13 @@
   "venue": "rock-n-bowl",
   "events": [
     {
+      "id": "6e7d6ff58cb8",
+      "title": "Latin Night with DJ Nayo",
+      "start": "2026-12-01T19:00:00-06:00",
+      "end": "2026-12-01T23:00:00-06:00",
+      "url": "https://www.rocknbowl.com/event-details/latin-night-with-dj-nayo-2026-12-01-19-00"
+    },
+    {
       "id": "a7a286956164",
       "title": "The Wiseguys",
       "start": "2026-12-04T20:30:00-06:00",
@@ -50,6 +57,13 @@
       "url": "https://www.rocknbowl.com/event-details/the-chee-weez-presents-rock-royalty-12-19-26"
     },
     {
+      "id": "5898aaacc0e4",
+      "title": "Latin Night with DJ Nayo",
+      "start": "2026-12-22T19:00:00-06:00",
+      "end": "2026-12-22T23:00:00-06:00",
+      "url": "https://www.rocknbowl.com/event-details/latin-night-with-dj-nayo-2026-12-22-19-00"
+    },
+    {
       "id": "d8027aeacc94",
       "title": "Danica Hart & the Red Dirt Southern Revival",
       "start": "2026-12-23T19:30:00-06:00",
@@ -92,16 +106,10 @@
       "url": "https://www.rocknbowl.com/event-details/the-topcats-1-2-27"
     },
     {
-      "id": "9f22ac0aff34",
-      "title": "Ryan Foret & Foret Tradition",
-      "start": "2027-01-08T20:30:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/ryan-foret-foret-tradition-1-8-27"
-    },
-    {
-      "id": "238f0d8dc4af",
-      "title": "Rockin' Dopsie Jr",
-      "start": "2027-01-09T20:30:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/rockin-dopsie-jr-1-9-27"
+      "id": "cc5345993e31",
+      "title": "Geno Delafose & French Rockin' Boogie",
+      "start": "2027-01-07T20:00:00-06:00",
+      "url": "https://www.rocknbowl.com/event-details/geno-delafose-french-rockin-boogie-1-7-27"
     }
   ]
 }

@@ -1,4 +1,61 @@
 {
   "venue": "sidneys-saloon",
-  "events": []
+  "events": [
+    {
+      "id": "cd7e5c414536",
+      "title": "PUNK WEEKEND VOL 2",
+      "start": "2026-12-04T23:45:00-06:00",
+      "end": "2026-12-04T23:59:00-06:00",
+      "url": "https://holydivernola.com/events-calendar/punk-weekend-vol-2"
+    },
+    {
+      "id": "4ac5de52ad41",
+      "title": "PAPRIKA / ZERO SUM / ALL THE COLORS OF THE DARK / ATOMIC PREY / MEAN HABIT / DJ SAILOR HANK",
+      "start": "2026-12-05T23:45:00-06:00",
+      "end": "2026-12-05T23:59:00-06:00",
+      "url": "https://holydivernola.com/events-calendar/paprika-zero-sum-judy-and-the-jerks-atomic-prey-mean-habit-amp-more"
+    },
+    {
+      "id": "2d0201f6c48b",
+      "title": "HIGHWAY DEMON / TIMEOUT ROOM / SHIDDED",
+      "start": "2026-12-06T21:00:00-06:00",
+      "end": "2026-12-06T23:59:00-06:00",
+      "url": "https://holydivernola.com/events-calendar/highway-demon-timeout-room-shidded"
+    },
+    {
+      "id": "6cf35377c4e8",
+      "title": "FAT SAVAGE / WASTED STRIKE / KADAVER / QUILT",
+      "start": "2026-12-07T21:00:00-06:00",
+      "end": "2026-12-07T23:59:00-06:00",
+      "url": "https://holydivernola.com/events-calendar/fat-savage-wasted-strike-kadaver-quilt"
+    },
+    {
+      "id": "4794fabdecb3",
+      "title": "HKFY! / BY ANY MEANS / FIEND / MORAL DISORDER",
+      "start": "2026-12-07T21:00:00-06:00",
+      "end": "2026-12-07T23:59:00-06:00",
+      "url": "https://holydivernola.com/events-calendar/hkfy-by-any-means-fiend-moral-disorder"
+    },
+    {
+      "id": "32fe273c0073",
+      "title": "HALF RACCOON / CHEF MENTEUR / TASHI DELAY",
+      "start": "2026-12-12T20:00:00-06:00",
+      "end": "2026-12-12T23:59:00-06:00",
+      "url": "https://holydivernola.com/events-calendar/half-raccoon-chef-menteur-tashi-delay"
+    },
+    {
+      "id": "13dc86372968",
+      "title": "FAIRUZA BALK / DOBSON / MORAL DISORDER /",
+      "start": "2026-12-19T21:00:00-06:00",
+      "end": "2026-12-19T23:59:00-06:00",
+      "url": "https://holydivernola.com/events-calendar/fairuza-balk-dobson-moral-disorder-"
+    },
+    {
+      "id": "2997d455e021",
+      "title": "SUPLECS!",
+      "start": "2026-12-26T20:00:00-06:00",
+      "end": "2026-12-26T23:59:00-06:00",
+      "url": "https://holydivernola.com/events-calendar/suplecs-2"
+    }
+  ]
 }

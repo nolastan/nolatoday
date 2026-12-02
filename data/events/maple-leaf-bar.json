@@ -2,25 +2,32 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "2d07ee55d137",
-      "title": "George Porter Jr. Trio Ft. Chris Adkins (7pm)",
-      "start": "2026-11-30T19:00:00-06:00",
-      "end": "2026-11-30T23:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-7pm-7"
-    },
-    {
-      "id": "e6d42c5eae74",
-      "title": "George Porter Jr. Trio Ft. Chris Adkins (10pm)",
-      "start": "2026-11-30T22:00:00-06:00",
-      "end": "2026-12-01T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-10pm-7"
-    },
-    {
       "id": "f6054d0acf1c",
       "title": "Very Good Tuesday Ft. Rob Kelner, Ari Teitel, Terrence Higgins, J Blackk",
       "start": "2026-12-01T20:30:00-06:00",
       "end": "2026-12-02T00:30:00-06:00",
       "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-rob-kelner-ari-teitel-terrence-higgins-j-blackk"
+    },
+    {
+      "id": "6d9eb7687d4f",
+      "title": "Ashlar Organ Time Ft. Danny Abel & Eric Bolivar",
+      "start": "2026-12-02T19:00:00-06:00",
+      "end": "2026-12-02T22:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/ashlar-organ-time-ft-danny-abel-eric-bolivar"
+    },
+    {
+      "id": "14c62f771ed5",
+      "title": "Booker & Beyond - Keiko Komaki",
+      "start": "2026-12-03T18:00:00-06:00",
+      "end": "2026-12-03T19:30:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/booker-beyond-keiko-komaki"
+    },
+    {
+      "id": "d0a77223f20c",
+      "title": "Johnny Vidacovich Trio Ft. Lex Warhawsky & Brad Walker",
+      "start": "2026-12-03T20:00:00-06:00",
+      "end": "2026-12-04T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/johnny-vidacovich-trio-ft-lex-warhawsky-brad-walker"
     },
     {
       "id": "1383b907863b",
@@ -35,12 +42,6 @@
       "start": "2026-12-04T22:00:00-06:00",
       "end": "2026-12-05T01:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/pollo-asado-1"
-    },
-    {
-      "id": "55f9b15fb8ec",
-      "title": "Gavin Eckler Organ Trio",
-      "start": "2026-12-05T20:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/gavin-eckler-organ-trio-1"
     }
   ]
 }

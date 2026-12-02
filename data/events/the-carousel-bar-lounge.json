@@ -1,4 +1,107 @@
 {
   "venue": "the-carousel-bar-lounge",
-  "events": []
+  "events": [
+    {
+      "id": "c04c46d05f34",
+      "title": "NAOMIE APRIL",
+      "start": "2026-12-01T20:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/naomie-april/"
+    },
+    {
+      "id": "9854081180fd",
+      "title": "JAMES MARTIN BAND",
+      "start": "2026-12-02T20:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/james-martin-band/"
+    },
+    {
+      "id": "a415c8d7d014",
+      "title": "LENA PRIMA & BAND",
+      "start": "2026-12-03T21:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/lena-prima-band-3/"
+    },
+    {
+      "id": "b257f20e2bd6",
+      "title": "ROYAL CARAVAN BRASS BAND",
+      "start": "2026-12-04T12:30:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/royal-street-brass-band-2/"
+    },
+    {
+      "id": "3dcb705e655d",
+      "title": "NAYO JONES EXPERIENCE",
+      "start": "2026-12-04T21:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/nayo-jones-experience/"
+    },
+    {
+      "id": "37beed021169",
+      "title": "LENA PRIMA & BAND",
+      "start": "2026-12-05T21:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/lena-prima-band-3/"
+    },
+    {
+      "id": "11cdf65d0536",
+      "title": "NAOMIE APRIL",
+      "start": "2026-12-08T20:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/naomie-april/"
+    },
+    {
+      "id": "f4b2c6b621ed",
+      "title": "JAMES MARTIN BAND",
+      "start": "2026-12-09T20:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/james-martin-band/"
+    },
+    {
+      "id": "7786a0a2e7ae",
+      "title": "LENA PRIMA & BAND",
+      "start": "2026-12-10T21:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/lena-prima-band-3/"
+    },
+    {
+      "id": "f979c6a03b29",
+      "title": "ROYAL CARAVAN BRASS BAND",
+      "start": "2026-12-11T12:30:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/royal-street-brass-band-2/"
+    },
+    {
+      "id": "80c68bb170f2",
+      "title": "NAYO JONES EXPERIENCE",
+      "start": "2026-12-11T21:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/nayo-jones-experience/"
+    },
+    {
+      "id": "fa5b506e3a36",
+      "title": "LENA PRIMA & BAND",
+      "start": "2026-12-12T21:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/lena-prima-band-3/"
+    },
+    {
+      "id": "bbc7e7f87817",
+      "title": "NAOMIE APRIL",
+      "start": "2026-12-15T20:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/naomie-april/"
+    },
+    {
+      "id": "c3916fb4f7ed",
+      "title": "JAMES MARTIN BAND",
+      "start": "2026-12-16T20:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/james-martin-band/"
+    },
+    {
+      "id": "8ebfb8a3b1ab",
+      "title": "ROYAL CARAVAN BRASS BAND",
+      "start": "2026-12-18T12:30:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/royal-street-brass-band-2/"
+    },
+    {
+      "id": "ddbb3585c375",
+      "title": "NAYO JONES EXPERIENCE",
+      "start": "2026-12-18T21:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/nayo-jones-experience/"
+    },
+    {
+      "id": "17aff24480f1",
+      "title": "NAYO JONES EXPERIENCE",
+      "start": "2026-12-25T21:00:00-06:00",
+      "url": "https://www.hotelmonteleone.com/events/nayo-jones-experience/"
+    }
+  ]
 }

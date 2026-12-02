@@ -56,10 +56,16 @@
       "url": "https://www.simpletix.com/e/alfred-banks-live-tickets-300036"
     },
     {
-      "id": "adde003990e7",
-      "title": "Elf Movie Screening!",
+      "id": "0e5efcbe10f7",
+      "title": "Feed the Need",
+      "start": "2026-12-20T11:00:00-06:00",
+      "url": "https://www.simpletix.com/e/feed-the-need-tickets-304066"
+    },
+    {
+      "id": "c29b27e536cc",
+      "title": "Free Screening - ELF!",
       "start": "2026-12-20T18:00:00-06:00",
-      "url": "https://www.simpletix.com/e/elf-movie-screening-tickets-303040"
+      "url": "https://www.simpletix.com/e/free-screening-elf-tickets-303040"
     },
     {
       "id": "fe2f880418b8",
@@ -68,10 +74,22 @@
       "url": "https://www.simpletix.com/e/free-screening-hundreds-of-beavers-tickets-301439"
     },
     {
+      "id": "5c1002950097",
+      "title": "Algorhythm",
+      "start": "2026-12-30T20:00:00-06:00",
+      "url": "https://www.simpletix.com/e/algorhythm-tickets-304013"
+    },
+    {
       "id": "9e0a9d0fa182",
       "title": "Marcus Machado & Friends New Years Eve Bash",
       "start": "2026-12-31T20:00:00-06:00",
       "url": "https://www.simpletix.com/e/marcus-machado-friends-new-years-eve-bash-tickets-302928"
+    },
+    {
+      "id": "36381201c8e0",
+      "title": "The Desert Nudes - FREE HAPPY NEW YEAR SHOW",
+      "start": "2027-01-01T15:00:00-06:00",
+      "url": "https://www.simpletix.com/e/the-desert-nudes-free-happy-new-year-show-tickets-304020"
     },
     {
       "id": "a8381ce5589b",

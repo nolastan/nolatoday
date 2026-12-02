@@ -2,12 +2,6 @@
   "venue": "12-mile-limit",
   "events": [
     {
-      "id": "083c8ecbd810",
-      "title": "Bear With Me Comedy Open Mic",
-      "start": "2026-11-30T19:30:00-06:00",
-      "url": "https://twelvemilelimit.com/events/bear-with-me-comedy-open-mic?date=2026-11-30"
-    },
-    {
       "id": "168d1801030c",
       "title": "Trivia Night!",
       "start": "2026-12-02T20:00:00-06:00",
@@ -120,6 +114,12 @@
       "title": "Bear With Me Comedy Open Mic",
       "start": "2027-01-04T19:30:00-06:00",
       "url": "https://twelvemilelimit.com/events/bear-with-me-comedy-open-mic?date=2027-01-04"
+    },
+    {
+      "id": "e122961ab6f7",
+      "title": "Trivia Night!",
+      "start": "2027-01-06T20:00:00-06:00",
+      "url": "https://twelvemilelimit.com/events/trivia-night?date=2027-01-06"
     }
   ]
 }

@@ -2,13 +2,6 @@
   "venue": "siberia",
   "events": [
     {
-      "id": "1dfa4add6ab7",
-      "title": "The Perigee Project with Taylon Floyd and The Wild Echos plus Orphaned In Storyville",
-      "start": "2026-11-30T21:00:00-06:00",
-      "end": "2026-12-01T01:00:00-06:00",
-      "url": "https://dice.fm/event/6af8cdd4336ef80001f9e935"
-    },
-    {
       "id": "34f82ffb867c",
       "title": "Taylor Mroski with Izzy Chase and Autumn Dominguez",
       "start": "2026-12-01T21:00:00-06:00",
@@ -100,11 +93,25 @@
       "url": "https://dice.fm/event/6ad6c72a4e2c340001727733"
     },
     {
+      "id": "7d7423616fbf",
+      "title": "The Siberian Collection Presents: CAROL",
+      "start": "2026-12-21T19:00:00-06:00",
+      "end": "2026-12-21T22:00:00-06:00",
+      "url": "https://dice.fm/event/6b0f3c63de6e95000129f386"
+    },
+    {
       "id": "f49ce2edf586",
       "title": "Morgan Garrett with Slowhole and Steef",
       "start": "2027-01-21T21:00:00-06:00",
       "end": "2027-01-22T01:00:00-06:00",
       "url": "https://dice.fm/event/6aee0076bafdc50001d70d8e"
+    },
+    {
+      "id": "4cde6b8e6bcc",
+      "title": "KDV Afterparty with Howling Giant, Carson, Gatsu, Fen Magus, and Totem",
+      "start": "2027-01-23T21:00:00-06:00",
+      "end": "2027-01-24T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b07b5e36497b5000119b673"
     },
     {
       "id": "02361be9a9f9",
@@ -119,6 +126,13 @@
       "start": "2027-02-04T20:00:00-06:00",
       "end": "2027-02-05T00:00:00-06:00",
       "url": "https://dice.fm/event/6aa1969fa873550001465bc5"
+    },
+    {
+      "id": "1781d3346f00",
+      "title": "Clownvis Presley with The Rumors",
+      "start": "2027-03-01T21:00:00-06:00",
+      "end": "2027-03-02T01:00:00-06:00",
+      "url": "https://dice.fm/event/6afc9aaa5eb4140001f50d56"
     }
   ]
 }

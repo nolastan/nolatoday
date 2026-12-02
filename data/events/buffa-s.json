@@ -2,12 +2,6 @@
   "venue": "buffa-s",
   "events": [
     {
-      "id": "7c97be7cf6d9",
-      "title": "David Doucet",
-      "start": "2026-11-30T19:00:00-06:00",
-      "url": "https://www.buffasbar.com/events/david-doucet-263011"
-    },
-    {
       "id": "6b8172bad542",
       "title": "Dylan James",
       "start": "2026-12-02T19:00:00-06:00",
@@ -36,12 +30,6 @@
       "title": "Traditional Jazz Brunch w/ Some Like it Hot",
       "start": "2026-12-06T11:00:00-06:00",
       "url": "https://www.buffasbar.com/events/traditional-jazz-brunch-w-some-like-it-hot-260612"
-    },
-    {
-      "id": "4abb0dc3e2fc",
-      "title": "Charlie Wooton",
-      "start": "2026-12-06T19:00:00-06:00",
-      "url": "https://www.buffasbar.com/events/charlie-wooton-260612"
     },
     {
       "id": "b5b8e0852881",
@@ -162,6 +150,78 @@
       "title": "Tom McDermott w/ Seva Venet",
       "start": "2026-12-31T20:00:00-06:00",
       "url": "https://www.buffasbar.com/events/tom-mcdermott-w-seva-venet-263112"
+    },
+    {
+      "id": "2100f0467ce2",
+      "title": "Jamie Bernstein Americana Showcase",
+      "start": "2027-01-01T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/jamie-bernstein-americana-showcase270101"
+    },
+    {
+      "id": "a77789b62313",
+      "title": "Traditional Jazz Brunch w/ Some Like it Hot",
+      "start": "2027-01-03T11:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/traditional-jazz-brunch-w-some-like-it-hot-270301"
+    },
+    {
+      "id": "5e95ab119c6b",
+      "title": "David Doucet",
+      "start": "2027-01-04T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/david-doucet-270401"
+    },
+    {
+      "id": "a71fe3dbba10",
+      "title": "Spoonfed Jr.",
+      "start": "2027-01-09T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/spoonfed-jr-270901"
+    },
+    {
+      "id": "5e3ded65e040",
+      "title": "Traditional Jazz Brunch w/ Some Like it Hot",
+      "start": "2027-01-10T11:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/traditional-jazz-brunch-w-some-like-it-hot-271001"
+    },
+    {
+      "id": "4cb8fa2e5690",
+      "title": "David Doucet",
+      "start": "2027-01-11T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/david-doucet-271101"
+    },
+    {
+      "id": "60fae11b7d6a",
+      "title": "Traditional Jazz Brunch w/ Some Like it Hot",
+      "start": "2027-01-17T11:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/traditional-jazz-brunch-w-some-like-it-hot-271701"
+    },
+    {
+      "id": "a6bd5688593c",
+      "title": "David Doucet",
+      "start": "2027-01-18T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/david-doucet-271801"
+    },
+    {
+      "id": "f2a623e64774",
+      "title": "T Marie & Bayou Juju",
+      "start": "2027-01-22T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/t-marie--bayou-juju-272201"
+    },
+    {
+      "id": "fd58a73c392b",
+      "title": "Traditional Jazz Brunch w/ Some Like it Hot",
+      "start": "2027-01-24T11:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/traditional-jazz-brunch-w-some-like-it-hot-272401"
+    },
+    {
+      "id": "34e75b7473cf",
+      "title": "David Doucet",
+      "start": "2027-01-25T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/david-doucet-272501"
+    },
+    {
+      "id": "dcd6b8a2dfb3",
+      "title": "Washboard Chaz",
+      "start": "2027-01-29T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/washboard-chaz-272901"
     }
   ]
 }
