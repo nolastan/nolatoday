@@ -2,10 +2,9 @@
   "venue": "okay-bar",
   "events": [
     {
-      "id": "eecbf2d085d8",
+      "id": "beebca8d02fe",
       "title": "Gold Connections, Alejandro Skalany, Evie Richard",
-      "start": "2026-12-03",
-      "allDay": true,
+      "start": "2026-12-03T20:00:00-06:00",
       "url": "https://www.instagram.com/p/Df0ZvgaI4ml/"
     },
     {
@@ -20,6 +19,12 @@
       "title": "Sick Thoughts, Citric Dummies, Wesley and the Boys, Shrines, A Broken Dream, DJ Wax Casket",
       "start": "2026-12-05T16:00:00-06:00",
       "url": "https://www.instagram.com/p/DfGAIVYIXEx/"
+    },
+    {
+      "id": "7bd432fdcda9",
+      "title": "Panoramaland",
+      "start": "2026-12-06T20:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgatuDDlrJt/"
     },
     {
       "id": "042e25045cac",

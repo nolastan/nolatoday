@@ -2,10 +2,15 @@
   "venue": "domino",
   "events": [
     {
-      "id": "22f6edc229df",
-      "title": "Sam Vega, Fen Magus, Ben",
-      "start": "2026-12-04",
-      "allDay": true,
+      "id": "274e51016ebe",
+      "title": "Naada, Pleasure Bay, Mystery DJ",
+      "start": "2026-12-03T22:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgbpQ4NpcuB/"
+    },
+    {
+      "id": "30e72cb3dd56",
+      "title": "Sam Vega, Fen Magus, Ben Bipolaroid",
+      "start": "2026-12-04T20:00:00-06:00",
       "url": "https://www.instagram.com/p/DfkniSkJoMR/"
     },
     {
@@ -13,6 +18,12 @@
       "title": "Diz Ko, DJ Krewe, Mr. Lonely Who",
       "start": "2026-12-04T23:30:00-06:00",
       "url": "https://www.instagram.com/p/DgGkA_7CgpP/"
+    },
+    {
+      "id": "01770776a440",
+      "title": "Ciara Elise, Lizette C.L, Girlblonde",
+      "start": "2026-12-05T18:30:00-06:00",
+      "url": "https://www.instagram.com/p/DgbpQ4NpcuB/"
     },
     {
       "id": "9b3f03355c8b",

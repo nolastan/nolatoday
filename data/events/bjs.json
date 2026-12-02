@@ -2,6 +2,13 @@
   "venue": "bjs",
   "events": [
     {
+      "id": "e678a202603f",
+      "title": "Soft Opening",
+      "start": "2026-12-02",
+      "allDay": true,
+      "url": "https://www.instagram.com/p/Dga4aE-Poqq/"
+    },
+    {
       "id": "c520444e5beb",
       "title": "Sally Baby's Silver Dollars",
       "start": "2026-12-03T21:30:00-06:00",
@@ -20,10 +27,30 @@
       "url": "https://www.instagram.com/p/DgF_n6xB5zK/"
     },
     {
+      "id": "04d240979376",
+      "title": "Static Static, Vallotton, B.B. Deathshrimp",
+      "start": "2026-12-11T20:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgXhHDBkR5z/"
+    },
+    {
+      "id": "1075bb8fddc0",
+      "title": "Soft Opening",
+      "start": "2026-12-16",
+      "allDay": true,
+      "url": "https://www.instagram.com/p/Dga4aE-Poqq/"
+    },
+    {
       "id": "dc333d6cd105",
       "title": "2nd Annual Blaze Foley Bday Show",
       "start": "2026-12-18T21:00:00-06:00",
       "url": "https://www.instagram.com/p/DgY4N9Lx14L/"
+    },
+    {
+      "id": "c0e273b20c7f",
+      "title": "Soft Opening",
+      "start": "2026-12-30",
+      "allDay": true,
+      "url": "https://www.instagram.com/p/Dga4aE-Poqq/"
     }
   ]
 }
