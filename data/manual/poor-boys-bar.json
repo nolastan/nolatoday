@@ -1,7 +1,7 @@
 {
   "venue": "poor-boys-bar",
-  "updated": "2026-11-29",
-  "from": "https://www.instagram.com/p/DgRIHRakZcQ/",
+  "updated": "2026-12-03",
+  "from": "https://www.instagram.com/p/DgY6309FbmC/",
   "events": [
     {
       "date": "2026-12-03",
@@ -21,12 +21,30 @@
       "url": "https://www.instagram.com/p/Df7k4j6oOmf/"
     },
     {
+      "date": "2026-12-12",
+      "kind": "music",
+      "note": "Yelloww's 25th birthday party; performances by CSG, NBFL, Potnaz Worldwide",
+      "price": "$10",
+      "time": "22:00",
+      "title": "Wannie Online, Existencebyshel, Sunnie",
+      "url": "https://www.instagram.com/p/Df7yK5Bi1wd/"
+    },
+    {
       "date": "2026-12-17",
       "kind": "music",
       "note": "Monthly vinyl night; first lineup TBA",
       "time": "22:00",
       "title": "Perennial",
       "url": "https://www.instagram.com/p/DgITlQiFbn5/"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "music",
+      "note": "Gimme a Reason",
+      "price": "$10 before midnight, $15 after",
+      "time": "23:00",
+      "title": "Michael Magnan, Fünke, Bouffant Bouffant",
+      "url": "https://www.instagram.com/p/DgY6309FbmC/"
     }
   ]
 }

@@ -4,7 +4,27 @@
   "icon": "pizza",
   "type": "Pop-up",
   "description": "Pizza pop-up, most often at The Friendly Bar and Pepp's Pub. Posts a new schedule graphic each week.",
-  "from": "https://www.instagram.com/p/Df29ue9gxT2/",
-  "updated": "2026-11-23",
-  "events": []
+  "from": "https://www.instagram.com/p/Dgd0j57RP5j/",
+  "updated": "2026-12-03",
+  "events": [
+    {
+      "basis": "Weekly schedule posted Dec 2",
+      "confirmedOn": "2026-12-02",
+      "date": "2026-12-03",
+      "end": "22:00",
+      "place": "friendly-bar",
+      "time": "17:00",
+      "url": "https://www.instagram.com/p/Dgd0j57RP5j/"
+    },
+    {
+      "basis": "Weekly schedule posted Dec 2",
+      "confirmedOn": "2026-12-02",
+      "date": "2026-12-06",
+      "end": "17:00",
+      "note": "Packers vs Saints",
+      "place": "pepps-pub",
+      "time": "12:00",
+      "url": "https://www.instagram.com/p/Dgd0j57RP5j/"
+    }
+  ]
 }

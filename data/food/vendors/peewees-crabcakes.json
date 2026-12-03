@@ -5,19 +5,19 @@
   "type": "Food truck",
   "description": "Crab cake truck: Wednesdays and Thursdays at home base on S Saratoga St, Fridays at Abita NOLA.",
   "website": "https://peeweescrabcakes.com/",
-  "from": "https://www.instagram.com/p/DgaYRExmprF/",
-  "updated": "2026-12-01",
+  "from": "https://www.instagram.com/p/DgfKIN1IJbW/",
+  "updated": "2026-12-03",
   "events": [
     {
-      "date": "2026-12-02",
-      "time": "12:00",
+      "basis": "Single-stop announcement posted Dec 3 (Seafood Thursday)",
+      "confirmedOn": "2026-12-03",
+      "date": "2026-12-03",
       "end": "17:00",
+      "note": "Seafood Thursday; also Crabby Seafood Pasta $25, Shrimp & Crawfish Pasta $17, Signature Lump Crabcake $10, Seafood Egg Rolls (4) $11",
       "place": "peewees-saratoga",
-      "price": "$13.99 Seafood Stuffed Potato",
-      "note": "First Wednesday of the Month Special; add a crabcake $9, add fried shrimp $5",
-      "url": "https://www.instagram.com/p/DgaYRExmprF/",
-      "confirmedOn": "2026-12-01",
-      "basis": "Single-stop announcement posted Dec 1"
+      "price": "$22 Seafood Stuffed Potato",
+      "time": "12:00",
+      "url": "https://www.instagram.com/p/DgfKIN1IJbW/"
     }
   ]
 }
