@@ -2,16 +2,16 @@
   "venue": "tips",
   "events": [
     {
-      "id": "c6cd1ad5120e",
-      "title": "Shakey Graves",
-      "start": "2026-12-02T20:00:00-06:00",
-      "url": "https://tipitinas.com/event/14833613/shakey-graves"
-    },
-    {
       "id": "fabd73163cbd",
       "title": "Trombone Shorty's Tunes for Toys",
       "start": "2026-12-03T20:00:00-06:00",
       "url": "https://tipitinas.com/event/14324784/trombone-shortys-tunes-for-toys"
+    },
+    {
+      "id": "fa6209edd420",
+      "title": "R.I.P. THC (Not if we can help it!) - A FREE SHOW to Protect Freedom and Stop The Ban",
+      "start": "2026-12-04T20:00:00-06:00",
+      "url": "https://tipitinas.com/event/15084303/r-i-p-thc-not-if-we-can-help-it-a-free-show-to-protect-freedom-and-stop-the-ban"
     },
     {
       "id": "23c2978e6cb8",
@@ -66,6 +66,12 @@
       "title": "Victor Wooten & The Wooten Brothers",
       "start": "2026-12-20T20:00:00-06:00",
       "url": "https://tipitinas.com/event/14987013/victor-wooten-the-wooten-brothers"
+    },
+    {
+      "id": "f6287853d7e5",
+      "title": "Stanton Moore and Friends Holiday Extravaganza",
+      "start": "2026-12-23T20:00:00-06:00",
+      "url": "https://tipitinas.com/event/15083413/stanton-moore-and-friends-holiday-extravaganza"
     },
     {
       "id": "7ac95d3e76d1",

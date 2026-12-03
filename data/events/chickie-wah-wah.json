@@ -2,18 +2,6 @@
   "venue": "chickie-wah-wah",
   "events": [
     {
-      "id": "d34f0f2752f2",
-      "title": "John R. Miller",
-      "start": "2026-12-01T20:00:00-06:00",
-      "url": "https://www.jambase.com/show/john-r-miller-chickie-wah-wah-20261201"
-    },
-    {
-      "id": "bbef586279ef",
-      "title": "American Aquarium",
-      "start": "2026-12-02T20:00:00-06:00",
-      "url": "https://www.jambase.com/show/american-aquarium-chickie-wah-wah-20261202"
-    },
-    {
       "id": "6fdea75bf20c",
       "title": "Dan Penn",
       "start": "2026-12-04T20:00:00-06:00",
@@ -36,6 +24,12 @@
       "title": "Kendall Street Company",
       "start": "2026-12-09T20:00:00-06:00",
       "url": "https://www.jambase.com/show/kendall-street-company-chickie-wah-wah-20261209"
+    },
+    {
+      "id": "42277458dace",
+      "title": "Papa Mali",
+      "start": "2026-12-12T21:00:00-06:00",
+      "url": "https://www.jambase.com/show/papa-mali-chickie-wah-wah-20261212"
     },
     {
       "id": "5bfac5ac5311",

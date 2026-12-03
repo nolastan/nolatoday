@@ -1,4 +1,145 @@
 {
   "venue": "three-muses",
-  "events": []
+  "events": [
+    {
+      "id": "7c38356d1413",
+      "title": "Johanna Rose",
+      "start": "2026-12-03T19:30:00-06:00",
+      "end": "2026-12-03T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/johanna-rose-2"
+    },
+    {
+      "id": "a0012b1f5466",
+      "title": "Jelly Roll Stompers",
+      "start": "2026-12-04T19:30:00-06:00",
+      "end": "2026-12-04T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/jelly-roll-stompers-4"
+    },
+    {
+      "id": "83927403fcf6",
+      "title": "Johanna Rose",
+      "start": "2026-12-05T19:30:00-06:00",
+      "end": "2026-12-05T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/johanna-rose-1"
+    },
+    {
+      "id": "e9437e14700b",
+      "title": "New Orleans Rug Cutters",
+      "start": "2026-12-06T19:30:00-06:00",
+      "end": "2026-12-06T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/new-orleans-rug-cutters"
+    },
+    {
+      "id": "d4f057f208a9",
+      "title": "Clover Valley Boys",
+      "start": "2026-12-09T20:00:00-06:00",
+      "end": "2026-12-09T23:00:00-06:00",
+      "url": "https://www.3musesnola.com/music/clover-valley-boys"
+    },
+    {
+      "id": "54150487eeca",
+      "title": "Jenavieve Cooke",
+      "start": "2026-12-10T19:30:00-06:00",
+      "end": "2026-12-10T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/jenavieve-cooke-1"
+    },
+    {
+      "id": "15cfdcf9a0f0",
+      "title": "Bad Penny Pleasuremakers",
+      "start": "2026-12-11T19:30:00-06:00",
+      "end": "2026-12-11T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/bad-penny-pleasuremakers-1"
+    },
+    {
+      "id": "6e1977d59200",
+      "title": "Hobo Gadget Junk Band",
+      "start": "2026-12-12T19:30:00-06:00",
+      "end": "2026-12-12T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/hobo-gadget-junk-band"
+    },
+    {
+      "id": "73e2ee54b5a8",
+      "title": "Trombone Charlotte",
+      "start": "2026-12-14T20:00:00-06:00",
+      "end": "2026-12-14T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/trombone-charlotte-5"
+    },
+    {
+      "id": "204dc094d30a",
+      "title": "Clover Valley Boys",
+      "start": "2026-12-16T20:00:00-06:00",
+      "end": "2026-12-16T23:00:00-06:00",
+      "url": "https://www.3musesnola.com/music/clover-valley-boys-1"
+    },
+    {
+      "id": "82c07b93b85c",
+      "title": "Bad Penny Pleasuremakers",
+      "start": "2026-12-18T19:30:00-06:00",
+      "end": "2026-12-18T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/bad-penny-pleasuremakers"
+    },
+    {
+      "id": "ef30b34bfc4b",
+      "title": "Hobo Gadget Junk Band",
+      "start": "2026-12-19T19:30:00-06:00",
+      "end": "2026-12-19T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/hobo-gadget-junk-band-1"
+    },
+    {
+      "id": "50939f5d122f",
+      "title": "Trombone Charlotte",
+      "start": "2026-12-21T20:00:00-06:00",
+      "end": "2026-12-21T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/trombone-charlotte-1"
+    },
+    {
+      "id": "a0d1b084fbbe",
+      "title": "Anna Moss",
+      "start": "2026-12-23T20:00:00-06:00",
+      "end": "2026-12-23T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/anna-moss"
+    },
+    {
+      "id": "34058dd90062",
+      "title": "Sam Farthing & Zach Valentine",
+      "start": "2026-12-24T19:30:00-06:00",
+      "end": "2026-12-24T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/sam-farthing-zach-valentine"
+    },
+    {
+      "id": "b130e476b2c9",
+      "title": "Bad Penny Pleasure Makers",
+      "start": "2026-12-25T19:30:00-06:00",
+      "end": "2026-12-25T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/bad-penny-pleasure-makers"
+    },
+    {
+      "id": "75c4a07b3bf1",
+      "title": "Jenevieve Cooke",
+      "start": "2026-12-26T19:30:00-06:00",
+      "end": "2026-12-26T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/jenevieve-cooke"
+    },
+    {
+      "id": "0c3ebdc4bdac",
+      "title": "Trombone Charlotte",
+      "start": "2026-12-28T20:00:00-06:00",
+      "end": "2026-12-28T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/trombone-charlotte-3"
+    },
+    {
+      "id": "ab944aeafff4",
+      "title": "Anna Moss",
+      "start": "2026-12-30T20:00:00-06:00",
+      "end": "2026-12-30T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/anna-moss-1"
+    },
+    {
+      "id": "a72cae19d338",
+      "title": "New Orleans Rug Cutters",
+      "start": "2026-12-31T21:00:00-06:00",
+      "end": "2026-12-31T23:59:00-06:00",
+      "url": "https://www.3musesnola.com/music/new-orleans-rug-cutters-2"
+    }
+  ]
 }

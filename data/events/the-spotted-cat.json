@@ -2,31 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "633dc648fefa",
-      "title": "Chris Christy Band",
-      "start": "2026-12-01T14:00:00-06:00"
-    },
-    {
-      "id": "0e9ac416833d",
-      "title": "Sweetie Pies of New Orleans",
-      "start": "2026-12-01T18:00:00-06:00"
-    },
-    {
-      "id": "a6040dc3924c",
-      "title": "Smoking Time Jazz Club",
-      "start": "2026-12-01T21:30:00-06:00"
-    },
-    {
-      "id": "c91a16f8e7e6",
-      "title": "Chris Christy Band",
-      "start": "2026-12-02T14:00:00-06:00"
-    },
-    {
-      "id": "65327c8e99ff",
-      "title": "Shotgun Jazz Band",
-      "start": "2026-12-02T18:00:00-06:00"
-    },
-    {
       "id": "b2c1245e7610",
       "title": "Marty Peters & The Party Meters",
       "start": "2026-12-02T21:30:00-06:00"
@@ -434,7 +409,8 @@
     {
       "id": "4427ea3edf45",
       "title": "Jumbo Shrimp",
-      "start": "2026-12-31T22:00:00-06:00"
+      "start": "2026-12-31T22:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/festin-on-frenchmen-new-years-eve-vipspotted-cat-w-host-don-lemon-tickets-2004634054420?aff=oddtdtcreator"
     },
     {
       "id": "e15e0be2000d",
@@ -740,6 +716,11 @@
       "id": "03f09256b91a",
       "title": "Jumbo Shrimp",
       "start": "2027-02-18T22:00:00-06:00"
+    },
+    {
+      "id": "56830dffbb07",
+      "title": "Aurora Nealand & the Inquiry Quintet",
+      "start": "2027-03-01T21:30:00-06:00"
     }
   ]
 }

@@ -2,9 +2,9 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "c37303ffcc2e",
+      "id": "0737443f48cd",
       "title": "Marigny Opera Ballet 2026-2027 Encore Subscription",
-      "start": "2026-12-01T12:00:00-06:00",
+      "start": "2026-12-03T12:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/marigny-opera-ballet-2026-2027-encore-subscription/"
     },
     {
@@ -20,10 +20,16 @@
       "url": "https://marignyoperahouse.org/upcoming-events/dane-harter-group/"
     },
     {
-      "id": "614849440864",
-      "title": "Extension of a Man: A Tribute to Donny Hathaway",
+      "id": "5dc37ba08407",
+      "title": "ALICIA YNEZ & JAMES JORDAN",
       "start": "2026-12-06T16:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/extension-of-a-man-a-tribute-to-donny-hathaway/"
+      "url": "https://marignyoperahouse.org/upcoming-events/alicia-ynez-james-jordan/"
+    },
+    {
+      "id": "2b1eb8825bbd",
+      "title": "SEVEN DEADLY SINS (FREE STUDENT NIGHT)",
+      "start": "2026-12-10T20:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/seven-deadly-sins-free-student-night/"
     },
     {
       "id": "7f6615b03f35",
@@ -66,12 +72,6 @@
       "title": "Seven Deadly Sins (Die Sieben Todsünden)",
       "start": "2026-12-20T16:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/die-sieben-todsunden-the-seven-deadly-sins/"
-    },
-    {
-      "id": "681320eed217",
-      "title": "Liam Escame Septet Live at Marigny Opera House",
-      "start": "2026-12-21T20:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/liam-escame-septet-live-at-marigny-opera-house/"
     }
   ]
 }

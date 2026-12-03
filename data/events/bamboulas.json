@@ -1,4 +1,485 @@
 {
   "venue": "bamboulas",
-  "events": []
+  "events": [
+    {
+      "id": "ef54b40ed5dc",
+      "title": "LAURA DOYLE QUARTET",
+      "start": "2026-12-02T21:00:00-06:00",
+      "end": "2026-12-03T00:00:00-06:00"
+    },
+    {
+      "id": "85c7d27064c1",
+      "title": "J.J. and the A-Ok's",
+      "start": "2026-12-03T12:00:00-06:00",
+      "end": "2026-12-03T16:00:00-06:00"
+    },
+    {
+      "id": "c50b5d9f5e95",
+      "title": "CRISTINA KAMINIS & THE MIX",
+      "start": "2026-12-03T16:30:00-06:00",
+      "end": "2026-12-03T20:30:00-06:00"
+    },
+    {
+      "id": "ec9d09630d0c",
+      "title": "WOLFE JOHNS BAND",
+      "start": "2026-12-03T21:00:00-06:00",
+      "end": "2026-12-04T00:00:00-06:00"
+    },
+    {
+      "id": "24ab8907c5de",
+      "title": "the NEW ORLEANS rug cutters",
+      "start": "2026-12-04T11:00:00-06:00",
+      "end": "2026-12-04T13:45:00-06:00"
+    },
+    {
+      "id": "57b3d04dc7b0",
+      "title": "FELIPE ANTONIO QUARTETO",
+      "start": "2026-12-04T14:15:00-06:00",
+      "end": "2026-12-04T18:00:00-06:00"
+    },
+    {
+      "id": "ad96ef2c1671",
+      "title": "LES GETREX AND CREOLE COOKIN'",
+      "start": "2026-12-04T18:30:00-06:00",
+      "end": "2026-12-04T21:30:00-06:00"
+    },
+    {
+      "id": "1bb1a389278e",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2026-12-04T22:00:00-06:00",
+      "end": "2026-12-05T02:00:00-06:00"
+    },
+    {
+      "id": "04814d36ee3a",
+      "title": "james mCclaskey & the rhythm band",
+      "start": "2026-12-05T13:30:00-06:00",
+      "end": "2026-12-05T18:00:00-06:00"
+    },
+    {
+      "id": "e63867212c33",
+      "title": "JOHNNY MASTRO BLUES",
+      "start": "2026-12-05T18:30:00-06:00",
+      "end": "2026-12-05T21:30:00-06:00"
+    },
+    {
+      "id": "db01f0b6a096",
+      "title": "DANA ABBOTT",
+      "start": "2026-12-05T22:00:00-06:00",
+      "end": "2026-12-06T02:00:00-06:00"
+    },
+    {
+      "id": "02063a518c4b",
+      "title": "THE JAY dUFOUR bAND",
+      "start": "2026-12-06T11:00:00-06:00",
+      "end": "2026-12-06T13:00:00-06:00"
+    },
+    {
+      "id": "cde6c57ccf65",
+      "title": "lAURA Doyle Quartet",
+      "start": "2026-12-06T13:30:00-06:00",
+      "end": "2026-12-06T17:00:00-06:00"
+    },
+    {
+      "id": "2ca1d3a95573",
+      "title": "MIDNIGHT BRAWLERS",
+      "start": "2026-12-06T17:30:00-06:00",
+      "end": "2026-12-06T20:30:00-06:00"
+    },
+    {
+      "id": "02e69fef5bf8",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2026-12-06T21:00:00-06:00",
+      "end": "2026-12-07T00:00:00-06:00"
+    },
+    {
+      "id": "1892454ed555",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2026-12-07T12:00:00-06:00",
+      "end": "2026-12-07T16:00:00-06:00"
+    },
+    {
+      "id": "41260bf1ac1d",
+      "title": "jon roniger band",
+      "start": "2026-12-07T16:30:00-06:00",
+      "end": "2026-12-07T21:30:00-06:00"
+    },
+    {
+      "id": "700faad57c4b",
+      "title": "ted hefko & the thousandaires",
+      "start": "2026-12-07T21:00:00-06:00",
+      "end": "2026-12-08T00:00:00-06:00"
+    },
+    {
+      "id": "4927f3243f95",
+      "title": "fk-rRERA mUSIC gROUP",
+      "start": "2026-12-08T12:00:00-06:00",
+      "end": "2026-12-08T16:00:00-06:00"
+    },
+    {
+      "id": "f91af6823aef",
+      "title": "GISELLE ANGUIZOLA QUARTET",
+      "start": "2026-12-08T16:30:00-06:00",
+      "end": "2026-12-08T20:30:00-06:00"
+    },
+    {
+      "id": "d0796bdabe3b",
+      "title": "CATIE B & THE HAND ME DOWNS",
+      "start": "2026-12-08T21:00:00-06:00",
+      "end": "2026-12-09T00:00:00-06:00"
+    },
+    {
+      "id": "6d5117f560d6",
+      "title": "JACKY BLAIR AND THE HOT BISCUITS",
+      "start": "2026-12-09T12:00:00-06:00",
+      "end": "2026-12-09T16:00:00-06:00"
+    },
+    {
+      "id": "6c59aa561066",
+      "title": "Swingin' with john saavedra",
+      "start": "2026-12-09T16:30:00-06:00",
+      "end": "2026-12-09T20:30:00-06:00"
+    },
+    {
+      "id": "87e8a0776d0b",
+      "title": "JELLY ROLL STOMPERS",
+      "start": "2026-12-09T21:00:00-06:00",
+      "end": "2026-12-10T00:00:00-06:00"
+    },
+    {
+      "id": "b08af21d70bf",
+      "title": "J.J. and the A-Ok's",
+      "start": "2026-12-10T12:00:00-06:00",
+      "end": "2026-12-10T16:00:00-06:00"
+    },
+    {
+      "id": "eb73b0ce26bd",
+      "title": "cristina kaminis & the mix",
+      "start": "2026-12-10T16:30:00-06:00",
+      "end": "2026-12-10T20:30:00-06:00"
+    },
+    {
+      "id": "8d034f162602",
+      "title": "WOLFE JOHN'S BAND",
+      "start": "2026-12-10T21:00:00-06:00",
+      "end": "2026-12-11T00:00:00-06:00"
+    },
+    {
+      "id": "ccc6a4548221",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2026-12-11T11:00:00-06:00",
+      "end": "2026-12-11T13:45:00-06:00"
+    },
+    {
+      "id": "5fea41f6052f",
+      "title": "FELIPE ANTONIO'S QUINTETO",
+      "start": "2026-12-11T14:15:00-06:00",
+      "end": "2026-12-11T18:00:00-06:00"
+    },
+    {
+      "id": "119f96d13b50",
+      "title": "LES GETREX AND CREOLE COOKIN'",
+      "start": "2026-12-11T18:30:00-06:00",
+      "end": "2026-12-11T21:30:00-06:00"
+    },
+    {
+      "id": "0e84a456b4f2",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2026-12-11T22:00:00-06:00",
+      "end": "2026-12-12T02:00:00-06:00"
+    },
+    {
+      "id": "3115ad230254",
+      "title": "james mCclaskey & the rhythm band",
+      "start": "2026-12-12T13:30:00-06:00",
+      "end": "2026-12-12T18:00:00-06:00"
+    },
+    {
+      "id": "4d9e932ecf3e",
+      "title": "JOHNNY MASTRO BLUES",
+      "start": "2026-12-12T18:30:00-06:00",
+      "end": "2026-12-12T21:30:00-06:00"
+    },
+    {
+      "id": "79e92cfaeb54",
+      "title": "SIERRA GREEN",
+      "start": "2026-12-12T22:00:00-06:00",
+      "end": "2026-12-13T02:00:00-06:00"
+    },
+    {
+      "id": "94ddc9447732",
+      "title": "THE JAY dUFOUR bAND",
+      "start": "2026-12-13T11:00:00-06:00",
+      "end": "2026-12-13T13:00:00-06:00"
+    },
+    {
+      "id": "a5e6176a9f89",
+      "title": "lAURA Doyle Quartet",
+      "start": "2026-12-13T13:30:00-06:00",
+      "end": "2026-12-13T17:00:00-06:00"
+    },
+    {
+      "id": "c74aafe425de",
+      "title": "MIDNIGHT BRAWLERS",
+      "start": "2026-12-13T17:30:00-06:00",
+      "end": "2026-12-13T20:30:00-06:00"
+    },
+    {
+      "id": "93718fc36cc7",
+      "title": "kat kiley EXPERIENCE",
+      "start": "2026-12-13T21:00:00-06:00",
+      "end": "2026-12-14T00:00:00-06:00"
+    },
+    {
+      "id": "98d42ebf66ee",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2026-12-14T12:00:00-06:00",
+      "end": "2026-12-14T16:00:00-06:00"
+    },
+    {
+      "id": "36453d960358",
+      "title": "jon roniger band",
+      "start": "2026-12-14T16:30:00-06:00",
+      "end": "2026-12-14T21:30:00-06:00"
+    },
+    {
+      "id": "572e3c545bb6",
+      "title": "ted hefko & the thousandaires",
+      "start": "2026-12-14T21:00:00-06:00",
+      "end": "2026-12-15T00:00:00-06:00"
+    },
+    {
+      "id": "f760fb11ebee",
+      "title": "fk-rRERA mUSIC gROUP",
+      "start": "2026-12-15T12:00:00-06:00",
+      "end": "2026-12-15T16:00:00-06:00"
+    },
+    {
+      "id": "ff8847bdc795",
+      "title": "GISELLE anguizola QUARTET",
+      "start": "2026-12-15T16:30:00-06:00",
+      "end": "2026-12-15T20:30:00-06:00"
+    },
+    {
+      "id": "496b165a86bc",
+      "title": "CAiTIE B & THE HAND ME DOWNS",
+      "start": "2026-12-15T21:00:00-06:00",
+      "end": "2026-12-16T00:00:00-06:00"
+    },
+    {
+      "id": "406ac7195778",
+      "title": "JACKY BLAIR AND THE HOT BISCUITS",
+      "start": "2026-12-16T12:00:00-06:00",
+      "end": "2026-12-16T16:00:00-06:00"
+    },
+    {
+      "id": "fad2dcf353cb",
+      "title": "Swingin' with john saavedra",
+      "start": "2026-12-16T16:30:00-06:00",
+      "end": "2026-12-16T20:30:00-06:00"
+    },
+    {
+      "id": "2d358fe50914",
+      "title": "THE JELLY ROLL STOMPERS",
+      "start": "2026-12-16T21:00:00-06:00",
+      "end": "2026-12-17T00:00:00-06:00"
+    },
+    {
+      "id": "c942b2809396",
+      "title": "J.J. and the A-Ok's",
+      "start": "2026-12-17T12:00:00-06:00",
+      "end": "2026-12-17T16:00:00-06:00"
+    },
+    {
+      "id": "90a601014554",
+      "title": "CRISTINA KAMINIS AND THE MIX",
+      "start": "2026-12-17T16:30:00-06:00",
+      "end": "2026-12-17T20:30:00-06:00"
+    },
+    {
+      "id": "93e77a3eb874",
+      "title": "WOLFE JOHNS BAND",
+      "start": "2026-12-17T21:00:00-06:00",
+      "end": "2026-12-18T00:00:00-06:00"
+    },
+    {
+      "id": "b0069d4c8ecd",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2026-12-18T11:00:00-06:00",
+      "end": "2026-12-18T13:45:00-06:00"
+    },
+    {
+      "id": "af0aff466733",
+      "title": "FELIPE ANTONIO'S QUINTETO",
+      "start": "2026-12-18T14:15:00-06:00",
+      "end": "2026-12-18T18:00:00-06:00"
+    },
+    {
+      "id": "7dfe46bc5ce6",
+      "title": "LES GETREX AND CREOLE COOKIN'",
+      "start": "2026-12-18T18:30:00-06:00",
+      "end": "2026-12-18T21:30:00-06:00"
+    },
+    {
+      "id": "520b3c1adc57",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2026-12-18T22:00:00-06:00",
+      "end": "2026-12-19T02:00:00-06:00"
+    },
+    {
+      "id": "dfafce3d28d8",
+      "title": "james mCclaskey & the rhythm band",
+      "start": "2026-12-19T14:15:00-06:00",
+      "end": "2026-12-19T18:00:00-06:00"
+    },
+    {
+      "id": "acebf5d0945d",
+      "title": "JOHNNY MASTRO",
+      "start": "2026-12-19T18:30:00-06:00",
+      "end": "2026-12-19T21:30:00-06:00"
+    },
+    {
+      "id": "a425c9648229",
+      "title": "THE JAY dUFOUR bAND",
+      "start": "2026-12-20T11:00:00-06:00",
+      "end": "2026-12-20T13:00:00-06:00"
+    },
+    {
+      "id": "ccbe72ac44ce",
+      "title": "lAURA Doyle Quartet",
+      "start": "2026-12-20T13:30:00-06:00",
+      "end": "2026-12-20T17:00:00-06:00"
+    },
+    {
+      "id": "3222c964a5c0",
+      "title": "the midnight brawlers",
+      "start": "2026-12-20T17:30:00-06:00",
+      "end": "2026-12-20T20:30:00-06:00"
+    },
+    {
+      "id": "85c0c6da79e6",
+      "title": "kat kiley EXPERIENCE",
+      "start": "2026-12-20T21:00:00-06:00",
+      "end": "2026-12-21T00:00:00-06:00"
+    },
+    {
+      "id": "e857c7b59d71",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2026-12-21T12:00:00-06:00",
+      "end": "2026-12-21T16:00:00-06:00"
+    },
+    {
+      "id": "ce5f2b27cb21",
+      "title": "jon roniger band",
+      "start": "2026-12-21T16:30:00-06:00",
+      "end": "2026-12-21T21:30:00-06:00"
+    },
+    {
+      "id": "80776592ba78",
+      "title": "ted hefko & the thousandaires",
+      "start": "2026-12-21T21:00:00-06:00",
+      "end": "2026-12-22T00:00:00-06:00"
+    },
+    {
+      "id": "539f07d4e4ed",
+      "title": "fk-rRERA mUSIC gROUP",
+      "start": "2026-12-22T12:00:00-06:00",
+      "end": "2026-12-22T16:00:00-06:00"
+    },
+    {
+      "id": "eab88e7644ac",
+      "title": "GISELLE anguizola QUARTET",
+      "start": "2026-12-22T16:30:00-06:00",
+      "end": "2026-12-22T20:30:00-06:00"
+    },
+    {
+      "id": "cbf52b0ce921",
+      "title": "CAiTIE B & THE HAND ME DOWNS",
+      "start": "2026-12-22T21:00:00-06:00",
+      "end": "2026-12-23T00:00:00-06:00"
+    },
+    {
+      "id": "8f53ca5c92f1",
+      "title": "JACKY BLAIR AND THE HOT BISCUITS",
+      "start": "2026-12-23T12:00:00-06:00",
+      "end": "2026-12-23T16:00:00-06:00"
+    },
+    {
+      "id": "1bf03549c746",
+      "title": "Swingin' with john saavedra",
+      "start": "2026-12-23T16:30:00-06:00",
+      "end": "2026-12-23T20:30:00-06:00"
+    },
+    {
+      "id": "1d805b6766c4",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2026-12-25T11:00:00-06:00",
+      "end": "2026-12-25T13:45:00-06:00"
+    },
+    {
+      "id": "10feaea5f3a1",
+      "title": "FELIPE ANTONIO'S QUINTETO",
+      "start": "2026-12-25T14:15:00-06:00",
+      "end": "2026-12-25T18:00:00-06:00"
+    },
+    {
+      "id": "33ac7d128c3f",
+      "title": "LES GETREX AND CREOLE COOKIN'",
+      "start": "2026-12-25T18:30:00-06:00",
+      "end": "2026-12-25T21:30:00-06:00"
+    },
+    {
+      "id": "d14ae07a3fb3",
+      "title": "james mCclaskey & the rhythm band",
+      "start": "2026-12-26T14:15:00-06:00",
+      "end": "2026-12-26T18:00:00-06:00"
+    },
+    {
+      "id": "171bde978c89",
+      "title": "JOHNNY MASTRO",
+      "start": "2026-12-26T18:30:00-06:00",
+      "end": "2026-12-26T21:30:00-06:00"
+    },
+    {
+      "id": "a217cdf120af",
+      "title": "THE JAY dUFOUR bAND",
+      "start": "2026-12-27T11:00:00-06:00",
+      "end": "2026-12-27T13:00:00-06:00"
+    },
+    {
+      "id": "ea539f16c760",
+      "title": "lAURA Doyle Quartet",
+      "start": "2026-12-27T13:30:00-06:00",
+      "end": "2026-12-27T17:00:00-06:00"
+    },
+    {
+      "id": "1e69950b2162",
+      "title": "the midnight brawlers",
+      "start": "2026-12-27T17:30:00-06:00",
+      "end": "2026-12-27T20:30:00-06:00"
+    },
+    {
+      "id": "51da7ec85009",
+      "title": "CAiTIE B & THE HAND ME DOWNS",
+      "start": "2026-12-27T21:00:00-06:00",
+      "end": "2026-12-28T00:00:00-06:00"
+    },
+    {
+      "id": "a22acd93d6cb",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2026-12-28T12:00:00-06:00",
+      "end": "2026-12-28T16:00:00-06:00"
+    },
+    {
+      "id": "6c7d1a08d818",
+      "title": "jon roniger band",
+      "start": "2026-12-28T16:30:00-06:00",
+      "end": "2026-12-28T21:30:00-06:00"
+    },
+    {
+      "id": "401fb4cd5217",
+      "title": "ted hefko & the thousandaires",
+      "start": "2026-12-28T21:00:00-06:00",
+      "end": "2026-12-29T00:00:00-06:00"
+    }
+  ]
 }

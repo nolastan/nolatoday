@@ -2,21 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "1f7440f89b5a",
-      "title": "Gal Holiday & The Honky Tonk Review",
-      "start": "2026-12-01T18:00:00-06:00"
-    },
-    {
-      "id": "eda37d2ffaf3",
-      "title": "Bras Band Brass Band",
-      "start": "2026-12-01T21:00:00-06:00"
-    },
-    {
-      "id": "8ad9f66ab8fc",
-      "title": "Jenavieve & The Winding Boys",
-      "start": "2026-12-02T18:00:00-06:00"
-    },
-    {
       "id": "ecbb6519e4c9",
       "title": "The Next Level Band",
       "start": "2026-12-02T21:00:00-06:00"
@@ -46,6 +31,11 @@
       "id": "feccca8805ff",
       "title": "Young Lion Showcase",
       "start": "2026-12-05T14:30:00-06:00"
+    },
+    {
+      "id": "997f07d97076",
+      "title": "Kortana",
+      "start": "2026-12-05T18:00:00-06:00"
     },
     {
       "id": "9cb2195de35d",
@@ -305,6 +295,17 @@
       "start": "2026-12-30T21:00:00-06:00"
     },
     {
+      "id": "c7dc116c377c",
+      "title": "Ethan Santos",
+      "start": "2026-12-31T18:00:00-06:00"
+    },
+    {
+      "id": "db875ac540a2",
+      "title": "The Original Pinette Brass Band",
+      "start": "2026-12-31T22:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/2004630317242?aff=oddtdtcreator"
+    },
+    {
       "id": "4b294fd86fb1",
       "title": "Michael Watson & The Alchemy",
       "start": "2027-01-01T18:00:00-06:00"
@@ -313,6 +314,16 @@
       "id": "ed23657e85e0",
       "title": "The Soul Rebels",
       "start": "2027-01-01T22:00:00-06:00"
+    },
+    {
+      "id": "9c0caafa5d12",
+      "title": "Tuba Skinny",
+      "start": "2027-01-02T18:00:00-06:00"
+    },
+    {
+      "id": "3023905873ea",
+      "title": "Vegas Cola Band",
+      "start": "2027-01-02T22:00:00-06:00"
     },
     {
       "id": "a70cf95dae12",
@@ -363,6 +374,11 @@
       "id": "e8755ad9a458",
       "title": "Young Lion Showcase",
       "start": "2027-01-09T14:30:00-06:00"
+    },
+    {
+      "id": "0d6703f97404",
+      "title": "Tuba Skinny",
+      "start": "2027-01-09T18:00:00-06:00"
     },
     {
       "id": "21b1f55da946",
@@ -420,6 +436,11 @@
       "start": "2027-01-16T14:30:00-06:00"
     },
     {
+      "id": "2308f2fcbb9e",
+      "title": "Tuba Skinny",
+      "start": "2027-01-16T18:00:00-06:00"
+    },
+    {
       "id": "1dd284f00706",
       "title": "Paradise Jazz Band",
       "start": "2027-01-17T18:00:00-06:00"
@@ -445,6 +466,11 @@
       "start": "2027-01-20T18:00:00-06:00"
     },
     {
+      "id": "aadc9bec5e27",
+      "title": "The Next Level Band",
+      "start": "2027-01-20T21:00:00-06:00"
+    },
+    {
       "id": "b2d924f21e0b",
       "title": "Ethan Santos",
       "start": "2027-01-21T18:00:00-06:00"
@@ -458,6 +484,11 @@
       "id": "34c965b3e31f",
       "title": "Young Lion Showcase",
       "start": "2027-01-23T14:30:00-06:00"
+    },
+    {
+      "id": "4c2e768e3f5c",
+      "title": "Tuba Skinny",
+      "start": "2027-01-23T18:00:00-06:00"
     },
     {
       "id": "28d997d6209d",
@@ -485,14 +516,44 @@
       "start": "2027-01-28T22:00:00-06:00"
     },
     {
+      "id": "b3da2953470f",
+      "title": "Tuba Skinny",
+      "start": "2027-01-30T18:00:00-06:00"
+    },
+    {
       "id": "50e8ddaf0788",
       "title": "Michael Watson & The Alchemy",
       "start": "2027-02-05T18:00:00-06:00"
     },
     {
+      "id": "3ec3f744eca1",
+      "title": "Tuba Skinny",
+      "start": "2027-02-06T18:00:00-06:00"
+    },
+    {
+      "id": "109d059c60e4",
+      "title": "The Next Level Band",
+      "start": "2027-02-10T21:00:00-06:00"
+    },
+    {
       "id": "5cf177b21582",
       "title": "Vegas Cola Band",
       "start": "2027-02-11T21:00:00-06:00"
+    },
+    {
+      "id": "831f55f50f72",
+      "title": "Tuba Skinny",
+      "start": "2027-02-13T18:00:00-06:00"
+    },
+    {
+      "id": "a28a3558e4bb",
+      "title": "The Next Level Band",
+      "start": "2027-02-17T21:00:00-06:00"
+    },
+    {
+      "id": "289f6e4f69cf",
+      "title": "Tuba Skinny",
+      "start": "2027-02-20T18:00:00-06:00"
     }
   ]
 }

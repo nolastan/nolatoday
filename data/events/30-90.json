@@ -2,34 +2,6 @@
   "venue": "30-90",
   "events": [
     {
-      "id": "7ad5f0abafe7",
-      "title": "Decaturadio",
-      "start": "2026-12-01T18:00:00-06:00",
-      "end": "2026-12-01T21:00:00-06:00",
-      "url": "https://www.3090-nola.com/bands/decaturadio101925-4xmdj-b6h5w-wesr6-7md4y-7ehtz-bk79x-n7atw-mk4t3-f5pjp-cdfgx-3bedb-ygwam"
-    },
-    {
-      "id": "5eb8f2ad1578",
-      "title": "The Joey Houck Band",
-      "start": "2026-12-01T21:00:00-06:00",
-      "end": "2026-12-01T23:59:00-06:00",
-      "url": "https://www.3090-nola.com/bands/joey-houck102523-d263e-z72ms"
-    },
-    {
-      "id": "68af83b8942b",
-      "title": "Tetrad",
-      "start": "2026-12-02T18:00:00-06:00",
-      "end": "2026-12-02T21:00:00-06:00",
-      "url": "https://www.3090-nola.com/bands/danger-barnes-wilson101625-c2ype-a7pt6-73khr-6c2s9-brgx9-r87yy-swb95-76sta"
-    },
-    {
-      "id": "e3c6fde997e8",
-      "title": "The Budz",
-      "start": "2026-12-02T21:00:00-06:00",
-      "end": "2026-12-02T23:59:00-06:00",
-      "url": "https://www.3090-nola.com/bands/the-budz100825-p59rw-kbmr8-an5f5-sf8cs-rbjw7-tfc86-28k5y-3p9mp-mem4d-fz4rd-tyz4e-jj6z3-7ns22"
-    },
-    {
       "id": "19c22f8eecaa",
       "title": "The Dapper Dandies",
       "start": "2026-12-03T18:00:00-06:00",
