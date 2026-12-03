@@ -1,4 +1,12 @@
 {
   "venue": "the-kingpin",
-  "events": []
+  "events": [
+    {
+      "id": "089149b3f884",
+      "title": "James Andrews, Crescent City All Stars",
+      "start": "2026-12-05T16:00:00-06:00",
+      "end": "2026-12-05T18:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgfIhywvwxV/"
+    }
+  ]
 }

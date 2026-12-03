@@ -1,4 +1,11 @@
 {
   "venue": "cafe-negril",
-  "events": []
+  "events": [
+    {
+      "id": "2a3e463a69eb",
+      "title": "Alijah Jett The Musician",
+      "start": "2026-12-06T21:00:00-06:00",
+      "url": "https://www.instagram.com/reel/Dgc4RrlB4vz/"
+    }
+  ]
 }
