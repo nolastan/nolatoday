@@ -596,7 +596,7 @@ export function loadKrewes() {
  * to be on the organization's own site as listed in websites.json, and `checked` says when someone
  * last read it there. The city's record replaces an entry as soon as one appears.
  */
-export function loadAnnounced({ entries = readJSON(ANNOUNCED_FILE, []), websites = loadWebsites(), krewes = loadKrewes() } = {}) {
+export function loadAnnounced({ entries = readJSON(ANNOUNCED_FILE, []), websites = loadWebsites(), krewes = loadKrewes(), today = DateTime.now().setZone(ZONE).toISODate() } = {}) {
   const known = new Set(krewes.map((k) => k.slug));
   const clock = (date, hhmm, key, slug) => {
     if (hhmm == null) return null;
@@ -611,16 +611,23 @@ export function loadAnnounced({ entries = readJSON(ANNOUNCED_FILE, []), websites
     if (!e.source_url?.startsWith('https://') || new URL(e.source_url).hostname !== new URL(site).hostname) {
       throw new Error(`announced.json: ${slug} source_url must be on its own site (${new URL(site).hostname}), got "${e.source_url}"`);
     }
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(e.date ?? '') || !DateTime.fromISO(e.date).isValid) throw new Error(`announced.json: ${slug} has a bad date "${e.date}"`);
+    if ((e.date == null) === (e.mardi_gras_offset == null)) throw new Error(`announced.json: ${slug} needs either "date" or "mardi_gras_offset", not both`);
+    if (e.mardi_gras_offset != null && !(Number.isInteger(e.mardi_gras_offset) && e.mardi_gras_offset >= -CARNIVAL_PARADE_DAYS && e.mardi_gras_offset <= 0)) {
+      throw new Error(`announced.json: ${slug} mardi_gras_offset must be a whole number of days from -${CARNIVAL_PARADE_DAYS} to 0, got "${e.mardi_gras_offset}"`);
+    }
+    // A parade the organizer says always rolls on a set day of Carnival (Red Beans: every Lundi Gras)
+    // is dated in the coming season, which moves with Easter.
+    const date = e.date ?? mardiGrasDay(e.mardi_gras_offset, today);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !DateTime.fromISO(date).isValid) throw new Error(`announced.json: ${slug} has a bad date "${e.date}"`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(e.checked ?? '')) throw new Error(`announced.json: ${slug} needs "checked" (the date someone read the site)`);
     if (!e.name) throw new Error(`announced.json: ${slug} needs a name`);
     return {
       source: 'organizer',
       name: e.name,
       slug,
-      date: e.date,
-      start_time: clock(e.date, e.start_time, 'start_time', slug),
-      end_time: clock(e.date, e.end_time, 'end_time', slug),
+      date,
+      start_time: clock(date, e.start_time, 'start_time', slug),
+      end_time: clock(date, e.end_time, 'end_time', slug),
       source_url: e.source_url,
       checked: e.checked,
     };
@@ -745,6 +752,14 @@ export function mardiGras(year) {
   const month = Math.floor((h + l - 7 * m + 114) / 31);
   const day = ((h + l - 7 * m + 114) % 31) + 1;
   return isoDay(Date.UTC(year, month - 1, day) - 47 * DAY_MS);
+}
+
+/** The first day on or after `today` that is `offset` days from a Mardi Gras day (-1 is Lundi Gras). */
+export function mardiGrasDay(offset, today) {
+  for (let y = Number(today.slice(0, 4)); ; y++) {
+    const date = isoDay(dayMs(mardiGras(y)) + offset * DAY_MS);
+    if (date >= today) return date;
+  }
 }
 
 /**

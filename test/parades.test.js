@@ -14,6 +14,7 @@ import {
   paradeOrgs,
   mardiGras,
   expectedNext,
+  mardiGrasDay,
   startStreet,
   loadWebsites,
   loadPhotos,
@@ -519,6 +520,28 @@ test('organizer announcements: a date and time from the organization’s own sit
   assert.equal(both.length, 1);
   assert.equal(both[0].properties.field_sources.schedule, 'permits');
   assert.equal(both[0].properties.source_url.includes('data.nola.gov'), true);
+});
+
+test('organizer announcements: a parade set on a day of Carnival is dated from the coming Mardi Gras', () => {
+  const websites = { 'red-beans': 'https://kreweofredbeans.org/' };
+  const krewesHere = [{ slug: 'red-beans', name: 'Krewe of Red Beans', match: ['Red Beans'], category: 'mardi_gras' }];
+  const entry = { krewe_slug: 'red-beans', name: 'Red Beans Parade', mardi_gras_offset: -1, source_url: 'https://kreweofredbeans.org/', checked: '2026-12-04' };
+  const load = (today, e = entry) => loadAnnounced({ entries: [e], websites, krewes: krewesHere, today });
+  // Lundi Gras, the day before Mardi Gras, in whichever season comes next.
+  assert.equal(mardiGrasDay(-1, '2026-12-04'), '2027-02-08');
+  assert.equal(load('2026-12-04')[0].date, '2027-02-08');
+  assert.equal(load('2027-02-08')[0].date, '2027-02-08');
+  assert.equal(load('2027-02-09')[0].date, '2028-02-28'); // Mardi Gras 2028 is Feb 29, a leap day
+  assert.equal(load('2026-01-10', { ...entry, start_time: '14:00' })[0].start_time, '2026-02-16T14:00:00-06:00');
+
+  assert.throws(() => load('2026-12-04', { ...entry, date: '2027-02-08' }), /either "date" or "mardi_gras_offset"/);
+  assert.throws(() => load('2026-12-04', { ...entry, mardi_gras_offset: 1 }), /mardi_gras_offset/);
+  assert.throws(() => load('2026-12-04', { ...entry, mardi_gras_offset: '-1' }), /mardi_gras_offset/);
+
+  const [f] = buildFeatures(load('2026-12-04'), { krewes: krewesHere, sources }).features;
+  assert.equal(f.id, 'red-beans-2027');
+  assert.equal(f.properties.date, '2027-02-08');
+  assert.deepEqual(checkFeature(f), []);
 });
 
 test('announced.json: every entry is on its organization’s own confirmed site', () => {
