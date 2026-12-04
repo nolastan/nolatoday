@@ -1,8 +1,11 @@
 {
   "slug": "big-sams-funky-nation",
   "name": "Big Sam’s Funky Nation",
+  "spotify": "6Ydc3Hjjy7W964wZm2NX7G",
   "musicbrainz": "578b5d70-3e66-4308-baa5-62e79e501a23",
   "links": {
-    "website": "https://www.bigsamsfunkynation.com/"
+    "website": "https://www.bigsamsfunkynation.com/",
+    "instagram": "https://www.instagram.com/funkybigsam/",
+    "youtube": "https://www.youtube.com/channel/UCLgr-wqjtpM9JX_orf1-RIQ"
   }
 }

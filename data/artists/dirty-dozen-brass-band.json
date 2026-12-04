@@ -1,8 +1,11 @@
 {
   "slug": "dirty-dozen-brass-band",
   "name": "The Dirty Dozen Brass Band",
+  "spotify": "6F6lawSnwGWWgdXFN7LXO7",
   "musicbrainz": "29bdc1d0-dc34-4f5d-9c22-8b2d66421f49",
   "links": {
-    "website": "https://www.dirtydozenbrass.com/"
+    "website": "https://www.dirtydozenbrass.com/",
+    "bandcamp": "https://dirtydozenbrassband.bandcamp.com/",
+    "instagram": "https://www.instagram.com/dirtydozenbrassband/"
   }
 }

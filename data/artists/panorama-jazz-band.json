@@ -1,9 +1,12 @@
 {
   "slug": "panorama-jazz-band",
   "name": "Panorama Jazz Band",
+  "spotify": "7w8t2yRsX89BLDrZjhdhR3",
   "musicbrainz": "14ba0ac1-b95d-43e7-bf91-9d6725bab07f",
   "links": {
     "website": "https://panoramalandnola.com/",
-    "youtube": "https://www.youtube.com/channel/UCVLPYLi_cNMEOe-cl-livwg"
+    "youtube": "https://www.youtube.com/channel/UCVLPYLi_cNMEOe-cl-livwg",
+    "bandcamp": "https://panoramaland.bandcamp.com/",
+    "instagram": "https://www.instagram.com/panoramalandnola/"
   }
 }
