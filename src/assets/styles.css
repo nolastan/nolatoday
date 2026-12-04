@@ -857,3 +857,27 @@ a.popup-banner:hover h3 { text-decoration: underline; text-underline-offset: 3px
 .food-photo { display: grid; place-items: center; background: linear-gradient(135deg, #3b1676, color-mix(in srgb, var(--food) 75%, #3b1676)); color: #f3e8ff; }
 @media (max-width: 640px) { .food-photo svg { width: 64px; height: 64px; } }
 .food-inline-icon { display: inline-flex; vertical-align: -3px; margin-right: 6px; color: var(--food); }
+
+/* ---- Parade schedule views ---------------------------------------------------- */
+.parade-views { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.parade-views a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg-elev);
+  color: var(--text);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+.parade-views a:hover { background: var(--bg-elev-2); }
+.parade-views a[aria-current='page'] { background: var(--marker); border-color: var(--marker); color: #1b1b1b; font-weight: 600; }
+@media (max-width: 620px) {
+  .parade-views { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding-inline: 16px; scrollbar-width: none; }
+  .parade-views::-webkit-scrollbar { display: none; }
+  .parade-views a { flex: none; }
+}
+.parades-page .schedule { margin-top: 16px; }
+.day-tag { margin-left: auto; font-family: var(--font-body); font-size: 0.85rem; font-weight: 600; color: var(--marker); }

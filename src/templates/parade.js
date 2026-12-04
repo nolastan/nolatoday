@@ -330,16 +330,31 @@ function thumbnail(ctx, org, feature) {
   return routeSvg(mapped) ?? MASK_ICON;
 }
 
-/** Schedule rows in time order: a time, the krewe or club linked to its page, where it starts and a picture. */
+// A row's place in its day: the time it starts, as a clock reading, so a guessed date sorts with listed ones.
+const timeOfDay = (p) => (p.start_time ? DateTime.fromISO(p.start_time, { zone: ZONE }).toFormat('HH:mm') : '');
+
+/** "Feb 7, 2026, 5:30 pm": when a parade with no date yet last rolled. */
+function lastRolled(p) {
+  const date = day(p.date).toFormat('LLL d, yyyy');
+  return p.start_time ? `${date}, ${clock(p.start_time)}` : date;
+}
+
+/**
+ * Schedule rows in time order: a time, the krewe or club linked to its page, where it starts and a picture.
+ * A row whose date is projected from the last parade has no time; it says the date isn't announced and when it last rolled.
+ */
 function scheduleRows(ctx, items) {
   return items
-    .sort((a, b) => (a.feature.properties.start_time ?? '').localeCompare(b.feature.properties.start_time ?? '') || a.org.name.localeCompare(b.org.name))
-    .map(({ org, feature }) => {
+    .sort((a, b) => timeOfDay(a.feature.properties).localeCompare(timeOfDay(b.feature.properties)) || a.org.name.localeCompare(b.org.name))
+    .map(({ org, feature, date, projected }) => {
       const p = feature.properties;
-      const start = startLine(p);
-      return `<li class="event parade-event">
-        <time class="event-time" datetime="${esc(p.start_time ?? p.date)}">${p.start_time ? clock(p.start_time) : ''}</time>
-        <span><span class="event-title"><a href="${ctx.url(`/parades/${org.slug}`)}">${esc(org.name)}</a></span>${start ? `<span class="event-meta muted">${esc(start)}</span>` : ''}</span>
+      const meta = projected ? `Not announced yet · last on ${lastRolled(p)}` : startLine(p);
+      const time = projected
+        ? `<time class="event-time" datetime="${esc(date)}"></time>`
+        : `<time class="event-time" datetime="${esc(p.start_time ?? p.date)}">${p.start_time ? clock(p.start_time) : ''}</time>`;
+      return `<li class="event parade-event${projected ? ' is-projected' : ''}">
+        ${time}
+        <span><span class="event-title"><a href="${ctx.url(`/parades/${org.slug}`)}">${esc(org.name)}</a></span>${meta ? `<span class="event-meta muted">${esc(meta)}</span>` : ''}</span>
         <a class="parade-thumb" href="${ctx.url(`/parades/${org.slug}`)}" tabindex="-1" aria-hidden="true">${thumbnail(ctx, org, feature)}</a>
       </li>`;
     })
@@ -350,7 +365,7 @@ function scheduleRows(ctx, items) {
 function scheduleDays(ctx, items, today) {
   const days = new Map();
   for (const item of items) {
-    const date = item.feature.properties.date;
+    const date = item.date ?? item.feature.properties.date;
     if (!days.has(date)) days.set(date, []);
     days.get(date).push(item);
   }
@@ -358,8 +373,9 @@ function scheduleDays(ctx, items, today) {
     .map(([date, list]) => {
       const dt = day(date);
       const rows = scheduleRows(ctx, list);
+      const tag = date === mardiGras(dt.year) ? ' <span class="day-tag">Mardi Gras</span>' : '';
       return `<div class="day">
-        <h3 class="day-heading"><span class="day-name">${dt.toFormat('cccc')}</span> <span class="day-date">${dt.toFormat(dt.year === day(today).year ? 'LLLL d' : 'LLLL d, yyyy')}</span></h3>
+        <h3 class="day-heading"><span class="day-name">${dt.toFormat('cccc')}</span> <span class="day-date">${dt.toFormat(dt.year === day(today).year ? 'LLLL d' : 'LLLL d, yyyy')}</span>${tag}</h3>
         <ul class="event-list">${rows}</ul>
       </div>`;
     })
@@ -367,71 +383,90 @@ function scheduleDays(ctx, items, today) {
 }
 
 /**
- * The parades directory, laid out as a schedule: coming second lines and other parades, the coming
- * Mardi Gras season by day (or, until the city lists it each January, the season just past), then
- * every krewe and club by name so each one's page is a click away.
+ * Every organization's coming parades: the ones listed, or for an organization with none listed,
+ * one on the date its latest parade points to (see expectedNext), drawn from that latest parade.
  */
-export function paradesPage(ctx, orgs, { today, sources = [] }) {
+function comingParades(orgs) {
+  return orgs.flatMap((org) =>
+    org.upcoming.length ? org.upcoming.map((feature) => ({ org, feature, date: feature.properties.date })) : [{ org, feature: org.past[0], date: org.next, projected: true }],
+  );
+}
+
+const byDate = (items) => items.sort((a, b) => a.date.localeCompare(b.date));
+
+/** The parts of the schedule with pages of their own, at /parades/<slug>. Krewe and club slugs must not use these. */
+export const PARADE_VIEWS = ['mardi-gras', 'second-lines', 'recent'];
+
+/**
+ * The parades directory, laid out as a schedule: every krewe and club in calendar order from today,
+ * with a date projected from its latest parade when none is listed yet. `view` picks one part of it,
+ * with a page of its own: the coming Carnival season, second lines and other parades, or the past year.
+ */
+export function paradesPage(ctx, orgs, { today, sources = [], view = null }) {
   const { config, url } = ctx;
-  const all = orgs.flatMap((org) => org.parades.map((feature) => ({ org, feature })));
   const isCarnival = ({ feature }) => feature.properties.category === 'mardi_gras';
-  const sorted = (items) => items.sort((a, b) => a.feature.properties.date.localeCompare(b.feature.properties.date));
-  const upcoming = sorted(all.filter(({ feature }) => feature.properties.date >= today));
-
   const season = carnivalSeason(today);
-  const mardiGrasDay = day(mardiGras(season));
-  const carnival = upcoming.filter((i) => isCarnival(i) && carnivalSeason(i.feature.properties.date) === season);
-  // Until the city publishes the season's Carnival routes (its Mardi Gras layers, not a single permit),
-  // last season shows the order krewes roll in.
-  const cityListed = carnival.some(({ feature }) => ['open_data', 'routewise'].includes(feature.properties.field_sources?.schedule));
-  const lastSeason = cityListed ? [] : all.filter((i) => isCarnival(i) && i.feature.properties.date < today && carnivalSeason(i.feature.properties.date) === season - 1);
-  const others = upcoming.filter((i) => !carnival.includes(i));
+  const mardiGrasDate = day(mardiGras(season)).toFormat('cccc, LLLL d, yyyy');
+  const coming = byDate(comingParades(orgs));
 
-  const mardiGrasDate = mardiGrasDay.toFormat('cccc, LLLL d, yyyy');
-  const carnivalSection = `<section class="schedule parade-schedule" id="mardi-gras">
-    <h2>Mardi Gras ${season} parade schedule</h2>
-    <p class="schedule-meta muted">Mardi Gras day is ${esc(mardiGrasDate)}.</p>
-    ${scheduleDays(ctx, carnival, today)}
-  </section>`;
-  const othersSection = `<section class="schedule parade-schedule" id="second-lines">
-    <h2>Second lines and other parades</h2>
-    ${others.length ? scheduleDays(ctx, others, today) : '<p class="muted">None listed right now.</p>'}
-  </section>`;
-  // Whichever rolls first comes first: second lines through the fall, Carnival from January.
-  const firstDate = (items) => items[0]?.feature.properties.date ?? '9999';
-  const sections = firstDate(carnival) < firstDate(others) ? [carnivalSection, othersSection] : [othersSection, carnivalSection];
-  const lastSeasonSection = lastSeason.length
-    ? `<section class="schedule parade-schedule parade-schedule--past" id="mardi-gras-${season - 1}">
-    <h2>Mardi Gras ${season - 1} parade schedule</h2>
-    ${scheduleDays(ctx, sorted(lastSeason), today)}
-  </section>`
-    : '';
-
-  // Every krewe or club not already on the page appears once more, by its latest parade, newest first,
-  // so each organization's page has a link from here.
-  const shown = new Set([...upcoming, ...lastSeason].map(({ org }) => org.slug));
-  const recent = orgs
-    .filter((o) => !shown.has(o.slug) && o.past.length)
-    .map((org) => ({ org, feature: org.past[0] }))
-    .sort((a, b) => b.feature.properties.date.localeCompare(a.feature.properties.date));
-  const index = recent.length
-    ? `<section class="schedule parade-schedule parade-schedule--past" id="recent">
-    <h2>Recent second lines and parades</h2>
-    ${scheduleDays(ctx, recent, today)}
-  </section>`
-    : '';
+  const yearAgo = day(today).minus({ years: 1 }).toISODate();
+  const pages = {
+    null: {
+      h1: 'New Orleans parade schedule',
+      items: coming,
+      title: `New Orleans Parade Schedule – Mardi Gras ${season} Parades & Second Lines – NOLA.Today`,
+      description: `Mardi Gras ${season} parade schedule and New Orleans second lines by day, with start times and routes from City of New Orleans records. Mardi Gras day is ${mardiGrasDate}.`,
+    },
+    'mardi-gras': {
+      h1: `Mardi Gras ${season} parade schedule`,
+      meta: `Mardi Gras day is ${mardiGrasDate}.`,
+      items: coming.filter((i) => isCarnival(i) && carnivalSeason(i.date) === season),
+      title: `Mardi Gras ${season} Parade Schedule – New Orleans – NOLA.Today`,
+      description: `Every New Orleans Carnival parade of ${season} by day, with start times and routes from City of New Orleans records. Mardi Gras day is ${mardiGrasDate}.`,
+    },
+    'second-lines': {
+      h1: 'Second lines and other parades',
+      items: coming.filter((i) => !isCarnival(i)),
+      title: 'New Orleans Second Line Schedule – NOLA.Today',
+      description: 'New Orleans second lines and other parades by day, with start times and routes from City of New Orleans permit records.',
+    },
+    recent: {
+      h1: 'Recent second lines and parades',
+      items: orgs
+        .flatMap((org) => org.past.map((feature) => ({ org, feature, date: feature.properties.date })))
+        .filter((i) => i.date >= yearAgo)
+        .sort((a, b) => b.date.localeCompare(a.date)),
+      past: true,
+      title: 'Recent New Orleans Parades and Second Lines – NOLA.Today',
+      description: 'New Orleans second lines and parades of the past year by day, from City of New Orleans records.',
+    },
+  };
+  const page = pages[view];
+  const path = view ? `/parades/${view}` : '/parades';
+  const links = [
+    [null, 'All'],
+    ['mardi-gras', `Mardi Gras ${season}`],
+    ['second-lines', 'Second lines'],
+    ['recent', 'Recent'],
+  ];
+  const nav = `<nav class="parade-views" aria-label="Parade schedules">
+      ${links.map(([v, label]) => `<a href="${url(v ? `/parades/${v}` : '/parades')}"${v === view ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('\n      ')}
+    </nav>`;
+  const listed = page.past ? [] : page.items.filter((i) => !i.projected);
 
   const body = `${siteHeader(ctx, { current: 'parades' })}
 <main class="wrap parades-page">
   <div class="page-intro">
-    <h1>New Orleans parade schedule</h1>
+    <h1>${esc(page.h1)}</h1>
+    ${page.meta ? `<p class="schedule-meta muted">${esc(page.meta)}</p>` : ''}
+    ${nav}
   </div>
-  ${sections.join('\n  ')}
-  ${lastSeasonSection}
-  ${index}
+  <section class="schedule parade-schedule${page.past ? ' parade-schedule--past' : ''}">
+    ${page.items.length ? scheduleDays(ctx, page.items, today) : '<p class="muted">None listed right now.</p>'}
+  </section>
   <section class="parade-attribution muted" id="sources">
     <h2>Where this comes from</h2>
-    <p>Routes, and nearly every date and time, come from records the City of New Orleans publishes. When a krewe or club announces a parade on its own website before the city has a record of it, the date and time are shown from that site until the city’s record appears. Routes never come from anywhere but the city.</p>
+    <p>Routes, and nearly every date and time, come from records the City of New Orleans publishes. When a krewe or club announces a parade on its own website before the city has a record of it, the date and time are shown from that site until the city’s record appears. Until a parade’s date is announced, it is listed on the date its last parade points to: the same place in the Carnival season, or the same weekend a year on. Routes never come from anywhere but the city.</p>
     <ul>
       ${sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a>, ${esc(s.publisher)}${s.note ? `. ${esc(s.note)}` : ''}</li>`).join('\n      ')}
     </ul>
@@ -440,22 +475,20 @@ export function paradesPage(ctx, orgs, { today, sources = [] }) {
 </main>
 ${siteFooter(ctx)}`;
 
+  const graph = [...listed.slice(0, 50).map(({ org, feature }) => eventSchema(ctx, org, feature))];
+  if (!view) {
+    graph.unshift({
+      '@type': 'ItemList',
+      name: 'New Orleans parade schedule',
+      itemListElement: orgs.map((o, i) => ({ '@type': 'ListItem', position: i + 1, url: `${config.siteUrl}/parades/${o.slug}`, name: o.name })),
+    });
+  }
   return layout(ctx, {
-    title: `New Orleans Parade Schedule – Mardi Gras ${season} Parades & Second Lines – NOLA.Today`,
-    description: `Mardi Gras ${season} parade schedule and New Orleans second lines by day, with start times and routes from City of New Orleans records. Mardi Gras day is ${mardiGrasDate}.`,
-    canonical: `${config.siteUrl}/parades`,
+    title: page.title,
+    description: page.description,
+    canonical: `${config.siteUrl}${path}`,
     bodyClass: 'page-parades',
-    head: `<script type="application/ld+json">${jsonScript({
-      '@context': 'https://schema.org',
-      '@graph': [
-        {
-          '@type': 'ItemList',
-          name: 'New Orleans parade schedule',
-          itemListElement: orgs.map((o, i) => ({ '@type': 'ListItem', position: i + 1, url: `${config.siteUrl}/parades/${o.slug}`, name: o.name })),
-        },
-        ...upcoming.slice(0, 50).map(({ org, feature }) => eventSchema(ctx, org, feature)),
-      ],
-    })}</script>`,
+    head: graph.length ? `<script type="application/ld+json">${jsonScript({ '@context': 'https://schema.org', '@graph': graph })}</script>` : '',
     body,
   });
 }
