@@ -14,7 +14,7 @@ import { ZONE } from './lib/time.js';
 import { isScheduleUrl, venuePageUrls } from './lib/normalize.js';
 import { venuePage } from '../src/templates/venue.js';
 import { homePage, venuesPage, redirectPage, notFoundPage, privacyPage, contactPage } from '../src/templates/pages.js';
-import { paradePage, paradesPage } from '../src/templates/parade.js';
+import { PARADE_VIEWS, paradePage, paradesPage } from '../src/templates/parade.js';
 import { artistPage, artistsPage, artistLinks, artistTips } from '../src/templates/artist.js';
 import { loadArtists, buildMatcher } from './lib/artists.js';
 import { loadArticles } from './lib/articles.js';
@@ -265,6 +265,10 @@ function main() {
   const paradeDirectory = paradesPage(ctx, orgs, { today: startOfToday, sources: paradeSources });
   write('parades.html', paradeDirectory);
   write('parades/index.html', paradeDirectory);
+  for (const view of PARADE_VIEWS) {
+    if (orgs.some((o) => o.slug === view)) throw new Error(`Parade organization slug "${view}" is taken by a schedule page`);
+    write(`parades/${view}.html`, paradesPage(ctx, orgs, { today: startOfToday, sources: paradeSources, view }));
+  }
   for (const org of orgs) write(`parades/${org.slug}.html`, paradePage(ctx, org, { today: startOfToday, orgs }));
   if (fs.existsSync(PARADES_FILE)) fs.copyFileSync(PARADES_FILE, path.join(OUT, 'parades.geojson'));
   write('parades.json', JSON.stringify(paradesFeed(orgs, { siteUrl: config.siteUrl, photoUrl: (file) => ctx.asset(`/images/parades/${file}`), generatedAt: now.toISO() })));
@@ -313,6 +317,7 @@ function main() {
     ...(artists.length ? [{ loc: `${config.siteUrl}/artists`, lastmod: today, priority: '0.9' }] : []),
     ...artists.map((a) => ({ loc: `${config.siteUrl}/artists/${a.slug}`, lastmod: today, priority: showsByArtist.get(a.slug).length ? '0.7' : '0.3' })),
     { loc: `${config.siteUrl}/parades`, lastmod: today, priority: '0.9' },
+    ...PARADE_VIEWS.map((view) => ({ loc: `${config.siteUrl}/parades/${view}`, lastmod: today, priority: view === 'recent' ? '0.4' : '0.8' })),
     { loc: `${config.siteUrl}/food`, lastmod: today, priority: '0.8' },
     ...food.map((v) => ({ loc: `${config.siteUrl}/food/${v.slug}`, lastmod: v.updated ?? today, priority: '0.6' })),
     ...orgs.map((o) => ({
