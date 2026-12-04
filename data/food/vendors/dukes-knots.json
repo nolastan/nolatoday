@@ -1,0 +1,59 @@
+{
+  "slug": "dukes-knots",
+  "name": "Duke's Knots",
+  "icon": "dish",
+  "type": "Pop-up",
+  "description": "Handmade sourdough soft pretzels (now vegan); weekly drop-offs Fri/Sat at Parleaux Beer Lab and Sat at Dan Stein's Deli.",
+  "from": "https://www.instagram.com/p/DgAg2A0lYEp/",
+  "updated": "2026-12-04",
+  "events": [
+    {
+      "basis": "Standing Fri/Sat drop-offs at Parleaux, restated Nov 21",
+      "confirmedOn": "2026-11-21",
+      "date": "2026-12-04",
+      "place": "parleaux",
+      "time": null,
+      "url": "https://www.instagram.com/p/DgAg2A0lYEp/"
+    },
+    {
+      "basis": "Standing Fri/Sat drop-offs at Parleaux, restated Nov 21",
+      "confirmedOn": "2026-11-21",
+      "date": "2026-12-05",
+      "place": "parleaux",
+      "time": null,
+      "url": "https://www.instagram.com/p/DgAg2A0lYEp/"
+    },
+    {
+      "basis": "Standing Sat drop-offs at Dan Stein's Deli, restated Nov 21",
+      "confirmedOn": "2026-11-21",
+      "date": "2026-12-05",
+      "place": "dan-steins-deli",
+      "time": null,
+      "url": "https://www.instagram.com/p/DgAg2A0lYEp/"
+    },
+    {
+      "basis": "Standing Fri/Sat drop-offs at Parleaux, restated Nov 21",
+      "confirmedOn": "2026-11-21",
+      "date": "2026-12-11",
+      "place": "parleaux",
+      "time": null,
+      "url": "https://www.instagram.com/p/DgAg2A0lYEp/"
+    },
+    {
+      "basis": "Standing Fri/Sat drop-offs at Parleaux, restated Nov 21",
+      "confirmedOn": "2026-11-21",
+      "date": "2026-12-12",
+      "place": "parleaux",
+      "time": null,
+      "url": "https://www.instagram.com/p/DgAg2A0lYEp/"
+    },
+    {
+      "basis": "Standing Sat drop-offs at Dan Stein's Deli, restated Nov 21",
+      "confirmedOn": "2026-11-21",
+      "date": "2026-12-12",
+      "place": "dan-steins-deli",
+      "time": null,
+      "url": "https://www.instagram.com/p/DgAg2A0lYEp/"
+    }
+  ]
+}

@@ -1,15 +1,17 @@
 {
   "venue": "poor-boys-bar",
-  "updated": "2026-12-03",
-  "from": "https://www.instagram.com/p/DgY6309FbmC/",
+  "updated": "2026-12-04",
+  "from": "https://www.instagram.com/p/DgfwatbJQOw/",
   "events": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-05",
+      "end": "05:00",
       "kind": "music",
-      "note": "Whole Lotta White — curated set of The Weeknd & Playboi Carti; presented by Coca-Cola",
-      "time": "22:00",
-      "title": "Satanista",
-      "url": "https://www.instagram.com/p/DgGNtKtFi_W/"
+      "note": "Emergency set, B3B",
+      "price": "Free with RSVP before 2AM; $5 without RSVP before 2AM, $10 after 2AM",
+      "time": "23:00",
+      "title": "The Ghetto Children, Tokidokihoe, Lord Chilla, Geno",
+      "url": "https://www.instagram.com/p/DgfwatbJQOw/"
     },
     {
       "date": "2026-12-11",

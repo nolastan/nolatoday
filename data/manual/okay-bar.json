@@ -1,17 +1,8 @@
 {
   "venue": "okay-bar",
-  "updated": "2026-12-03",
-  "from": "https://www.instagram.com/p/DgdS41jIf99/",
+  "updated": "2026-12-04",
+  "from": "https://www.instagram.com/p/DggARy5Njg2/",
   "events": [
-    {
-      "date": "2026-12-03",
-      "kind": "music",
-      "note": "Electro-acoustic music, songs from album-in-progress THREE",
-      "time": "20:00",
-      "title": "Gold Connections, Alejandro Skalany, Evie Richard",
-      "url": "https://www.instagram.com/p/DgdS41jIf99/",
-      "price": "$10"
-    },
     {
       "date": "2026-12-04",
       "doors": "18:00",
@@ -56,6 +47,15 @@
       "time": "20:00",
       "title": "Frank Hurricane, Tara Zorthian, Bruisey Peets",
       "url": "https://www.instagram.com/p/Df-aSzQyJzP/"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "music",
+      "note": "Rock For Palestine benefit; all proceeds to Palestine Children's Relief Fund (PCRF)",
+      "price": "$10–$20 suggested donation",
+      "time": "20:00",
+      "title": "Twin Sugar, Across Phoenix, The Bomb Pulse, DJ Madspinnz",
+      "url": "https://www.instagram.com/p/DggARy5Njg2/"
     },
     {
       "date": "2027-01-30",

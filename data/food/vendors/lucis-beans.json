@@ -1,0 +1,29 @@
+{
+  "slug": "lucis-beans",
+  "name": "Luci's Beans",
+  "icon": "dish",
+  "type": "Pop-up",
+  "description": "Bean pop-up most Monday nights at Really Really Nice Wines — eat beans and drink wine.",
+  "from": "https://www.instagram.com/p/DgXwbE1T68A/",
+  "updated": "2026-12-04",
+  "events": [
+    {
+      "basis": "Standing (most) Monday nights 3:30-8:30 per bio; Nov 30 post confirms that Monday",
+      "confirmedOn": "2026-11-30",
+      "date": "2026-12-07",
+      "end": "20:30",
+      "place": "really-really-nice-wines",
+      "time": "15:30",
+      "url": "https://www.instagram.com/p/DgXwbE1T68A/"
+    },
+    {
+      "basis": "Standing (most) Monday nights 3:30-8:30 per bio; Nov 30 post confirms that Monday",
+      "confirmedOn": "2026-11-30",
+      "date": "2026-12-14",
+      "end": "20:30",
+      "place": "really-really-nice-wines",
+      "time": "15:30",
+      "url": "https://www.instagram.com/p/DgXwbE1T68A/"
+    }
+  ]
+}
