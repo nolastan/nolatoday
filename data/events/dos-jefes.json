@@ -2,12 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "f99e0bb0d933",
-      "title": "DALE SPALDING & TOM HOOK",
-      "start": "2026-12-03T20:30:00-06:00",
-      "url": "https://dosjefes.com/events/dale-spalding/"
-    },
-    {
       "id": "62ac7282a8b6",
       "title": "The Afrodiziac's Jazz",
       "start": "2026-12-04T21:00:00-06:00",
@@ -174,6 +168,12 @@
       "title": "JOHN FOHL",
       "start": "2027-01-04T20:30:00-06:00",
       "url": "https://dosjefes.com/events/john-fohl-2-2027-01-04/"
+    },
+    {
+      "id": "d250c6c0475f",
+      "title": "JOHN FOHL",
+      "start": "2027-01-11T20:30:00-06:00",
+      "url": "https://dosjefes.com/events/john-fohl-2-2027-01-11/"
     }
   ]
 }

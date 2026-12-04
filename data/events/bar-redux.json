@@ -2,12 +2,6 @@
   "venue": "bar-redux",
   "events": [
     {
-      "id": "f6f08601ed49",
-      "title": "Stumps Birthday Bash",
-      "start": "2026-12-03T20:00:00-06:00",
-      "url": "https://www.instagram.com/p/Dgd2Jh0hIIj/"
-    },
-    {
       "id": "7c32eeb1550f",
       "title": "Dirty Rotten Snake In The Grass, Stumps Duh Clown",
       "start": "2026-12-05T21:00:00-06:00",

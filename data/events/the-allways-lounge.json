@@ -2,34 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "86855c2ba01f",
-      "title": "Ballet for all Bodies",
-      "start": "2026-12-03T15:30:00-06:00",
-      "end": "2026-12-03T16:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4648/1796333400000"
-    },
-    {
-      "id": "ac5e813a4720",
-      "title": "Van Ella Bordella (burlesque)",
-      "start": "2026-12-03T19:00:00-06:00",
-      "end": "2026-12-03T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1768/1796346000000"
-    },
-    {
-      "id": "a926d9f92852",
-      "title": "Return of Sausage Fest (drag kings)",
-      "start": "2026-12-03T19:30:00-06:00",
-      "end": "2026-12-03T21:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4609/1796347800000"
-    },
-    {
-      "id": "3e809203d29f",
-      "title": "CHAOTIC GOOD TIME: THE SELECT-YOUR-OWN-ADVENTURE BURLESQUE & VARIETY SHOW",
-      "start": "2026-12-03T22:00:00-06:00",
-      "end": "2026-12-03T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4395/1796356800000"
-    },
-    {
       "id": "64d1da4def88",
       "title": "Henrietta's Baudy Brothel Sing A-Long",
       "start": "2026-12-04T17:00:00-06:00",
@@ -89,7 +61,7 @@
       "id": "2ce0200adbb3",
       "title": "Christmas Evil: A Spooky Slutty Holigay Cabaret!",
       "start": "2026-12-05T22:30:00-06:00",
-      "end": "2026-12-06T01:30:00-06:00",
+      "end": "2026-12-06T00:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4647/1796531400000"
     },
     {
@@ -504,13 +476,6 @@
       "start": "2026-12-21T21:30:00-06:00",
       "end": "2026-12-21T23:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/2269/1797910200000"
-    },
-    {
-      "id": "0a2953e96b3b",
-      "title": "VAUDEVILLE IN THE TWILIGHT ZONE",
-      "start": "2026-12-21T21:30:00-06:00",
-      "end": "2026-12-21T23:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4261/1797910200000/11"
     },
     {
       "id": "b86ee9d018ac",
@@ -1215,7 +1180,7 @@
       "id": "3eb803588c10",
       "title": "Thru the AllWays Looking Glass (variety /drag/burlesque)",
       "start": "2027-01-22T19:00:00-06:00",
-      "end": "2027-01-22T22:00:00-06:00",
+      "end": "2027-01-22T21:00:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4351/1800666000000/12"
     },
     {
@@ -2049,6 +2014,27 @@
       "start": "2027-03-02T21:30:00-06:00",
       "end": "2027-03-02T23:00:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4389/1804044600000"
+    },
+    {
+      "id": "01b4dafd9279",
+      "title": "Lefty Lucy's Burlesque Bingo",
+      "start": "2027-03-03T18:30:00-06:00",
+      "end": "2027-03-03T20:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3097/1804120200000"
+    },
+    {
+      "id": "24e44b1cad47",
+      "title": "Mixtape Series",
+      "start": "2027-03-03T19:00:00-06:00",
+      "end": "2027-03-03T22:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4650/1804122000000"
+    },
+    {
+      "id": "55202e0458f8",
+      "title": "Esoterotica (original erotic readings)",
+      "start": "2027-03-03T21:00:00-06:00",
+      "end": "2027-03-03T22:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/196/1804129200000"
     }
   ]
 }

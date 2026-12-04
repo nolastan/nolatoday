@@ -2,16 +2,10 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "0737443f48cd",
+      "id": "980c84360a54",
       "title": "Marigny Opera Ballet 2026-2027 Encore Subscription",
-      "start": "2026-12-03T12:00:00-06:00",
+      "start": "2026-12-04T12:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/marigny-opera-ballet-2026-2027-encore-subscription/"
-    },
-    {
-      "id": "80c37909e3f7",
-      "title": "NEW ORLEANS IN HARMONY; A HOLIDAY CELEBRATION OF VOCAL MUSIC – NOLA VOX",
-      "start": "2026-12-03T19:30:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/new-orleans-in-harmony/"
     },
     {
       "id": "44a233af9b8e",
@@ -72,6 +66,12 @@
       "title": "Seven Deadly Sins (Die Sieben Todsünden)",
       "start": "2026-12-20T16:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/die-sieben-todsunden-the-seven-deadly-sins/"
+    },
+    {
+      "id": "f53fd558803b",
+      "title": "A Crescent City Christmas: Liam Escame Septet",
+      "start": "2026-12-21T20:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/a-crescent-city-christmas/"
     }
   ]
 }

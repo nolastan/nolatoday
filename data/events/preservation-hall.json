@@ -2,12 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "fd0b190d500c",
-      "title": "Preservation All-Stars ft. Wendell Brunious",
-      "start": "2026-12-03T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-wendell-brunious/"
-    },
-    {
       "id": "6b53bf4d8763",
       "title": "Preservation All-Stars ft. Andrew Baham",
       "start": "2026-12-04T17:00:00-06:00",

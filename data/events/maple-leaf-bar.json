@@ -2,20 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "14c62f771ed5",
-      "title": "Booker & Beyond - Keiko Komaki",
-      "start": "2026-12-03T18:00:00-06:00",
-      "end": "2026-12-03T19:30:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/booker-beyond-keiko-komaki"
-    },
-    {
-      "id": "d0a77223f20c",
-      "title": "Johnny Vidacovich Trio Ft. Lex Warhawsky & Brad Walker",
-      "start": "2026-12-03T20:00:00-06:00",
-      "end": "2026-12-04T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/johnny-vidacovich-trio-ft-lex-warhawsky-brad-walker"
-    },
-    {
       "id": "1383b907863b",
       "title": "Meow Funk",
       "start": "2026-12-04T20:00:00-06:00",
@@ -41,6 +27,20 @@
       "start": "2026-12-05T23:00:00-06:00",
       "end": "2026-12-06T02:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/melvin-funkensteins-hannukah-funkstravaganza"
+    },
+    {
+      "id": "2a1482eb5187",
+      "title": "Higher Ground",
+      "start": "2026-12-06T20:00:00-06:00",
+      "end": "2026-12-07T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/higher-ground-8"
+    },
+    {
+      "id": "ecfb4c3f6473",
+      "title": "George Porter Jr. Trio Ft. Chris Adkins (7pm)",
+      "start": "2026-12-07T19:00:00-06:00",
+      "end": "2026-12-07T21:30:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-7pm-8"
     }
   ]
 }
