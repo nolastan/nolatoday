@@ -329,8 +329,8 @@ test('site: the directory is one schedule in calendar order, projecting dates no
   // Days run in calendar order.
   const days = [...page.matchAll(/<time class="event-time" datetime="(\d{4}-\d\d-\d\d)/g)].map((m) => m[1]);
   assert.deepEqual(days, [...days].sort());
-  // Muses has no 2027 date yet: it sits on Mardi Gras 2027 minus the same days, without a time, saying when it last rolled.
-  assert.match(page, /<li class="event parade-event is-projected">\s*<time class="event-time" datetime="2027-02-04"><\/time>\s*<span><span class="event-title"><a href="\/parades\/muses">[^<]+<\/a><\/span><span class="event-meta muted">Not announced yet · last on Feb 12, 2026, \d/);
+  // Muses has no 2027 date yet: it sits on Mardi Gras 2027 minus the same days, at last year's time, saying when that was.
+  assert.match(page, /<li class="event parade-event is-projected">\s*<time class="event-time" datetime="2027-02-04T\d\d:\d\d">\d[^<]* [ap]m<\/time>\s*<span><span class="event-title"><a href="\/parades\/muses">[^<]+<\/a><\/span><span class="event-meta muted">Unverified · previously on Feb 12, 2026<\/span>/);
   // Mosaique's 2027 permit is listed: its time and start show.
   assert.match(page, /<a href="\/parades\/mosaique">Krewe Mosaique<\/a><\/span><span class="event-meta muted">Starts /);
   // Mardi Gras day is marked on its heading.

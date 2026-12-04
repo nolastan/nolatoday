@@ -333,24 +333,18 @@ function thumbnail(ctx, org, feature) {
 // A row's place in its day: the time it starts, as a clock reading, so a guessed date sorts with listed ones.
 const timeOfDay = (p) => (p.start_time ? DateTime.fromISO(p.start_time, { zone: ZONE }).toFormat('HH:mm') : '');
 
-/** "Feb 7, 2026, 5:30 pm": when a parade with no date yet last rolled. */
-function lastRolled(p) {
-  const date = day(p.date).toFormat('LLL d, yyyy');
-  return p.start_time ? `${date}, ${clock(p.start_time)}` : date;
-}
-
 /**
  * Schedule rows in time order: a time, the krewe or club linked to its page, where it starts and a picture.
- * A row whose date is projected from the last parade has no time; it says the date isn't announced and when it last rolled.
+ * A row whose date is projected from the last parade shows that parade's time, muted, and says when it was.
  */
 function scheduleRows(ctx, items) {
   return items
     .sort((a, b) => timeOfDay(a.feature.properties).localeCompare(timeOfDay(b.feature.properties)) || a.org.name.localeCompare(b.org.name))
     .map(({ org, feature, date, projected }) => {
       const p = feature.properties;
-      const meta = projected ? `Not announced yet · last on ${lastRolled(p)}` : startLine(p);
+      const meta = projected ? `Unverified · previously on ${day(p.date).toFormat('LLL d, yyyy')}` : startLine(p);
       const time = projected
-        ? `<time class="event-time" datetime="${esc(date)}"></time>`
+        ? `<time class="event-time" datetime="${esc(date)}${p.start_time ? `T${timeOfDay(p)}` : ''}">${p.start_time ? clock(p.start_time) : ''}</time>`
         : `<time class="event-time" datetime="${esc(p.start_time ?? p.date)}">${p.start_time ? clock(p.start_time) : ''}</time>`;
       return `<li class="event parade-event${projected ? ' is-projected' : ''}">
         ${time}
