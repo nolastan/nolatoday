@@ -2,12 +2,6 @@
   "venue": "okay-bar",
   "events": [
     {
-      "id": "beebca8d02fe",
-      "title": "Gold Connections, Alejandro Skalany, Evie Richard",
-      "start": "2026-12-03T20:00:00-06:00",
-      "url": "https://www.instagram.com/p/DgdS41jIf99/"
-    },
-    {
       "id": "3e88c4236f8e",
       "title": "Dawn Riding, Grape Candy Cherry, Meredith Edgar",
       "start": "2026-12-04T18:00:00-06:00",
@@ -37,6 +31,12 @@
       "title": "Frank Hurricane, Tara Zorthian, Bruisey Peets",
       "start": "2026-12-16T20:00:00-06:00",
       "url": "https://www.instagram.com/p/Df-aSzQyJzP/"
+    },
+    {
+      "id": "6380c5ca65be",
+      "title": "Twin Sugar, Across Phoenix, The Bomb Pulse, DJ Madspinnz",
+      "start": "2026-12-18T20:00:00-06:00",
+      "url": "https://www.instagram.com/p/DggARy5Njg2/"
     },
     {
       "id": "f3174747ccab",

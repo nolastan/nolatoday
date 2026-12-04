@@ -5,17 +5,8 @@
   "type": "Pop-up",
   "description": "Pizza pop-up, most often at The Friendly Bar and Pepp's Pub. Posts a new schedule graphic each week.",
   "from": "https://www.instagram.com/p/Dgd0j57RP5j/",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
-    {
-      "basis": "Weekly schedule posted Dec 2",
-      "confirmedOn": "2026-12-02",
-      "date": "2026-12-03",
-      "end": "22:00",
-      "place": "friendly-bar",
-      "time": "17:00",
-      "url": "https://www.instagram.com/p/Dgd0j57RP5j/"
-    },
     {
       "basis": "Weekly schedule posted Dec 2",
       "confirmedOn": "2026-12-02",

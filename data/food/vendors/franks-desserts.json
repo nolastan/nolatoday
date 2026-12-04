@@ -1,0 +1,19 @@
+{
+  "slug": "franks-desserts",
+  "name": "Frank's Desserts",
+  "icon": "dish",
+  "type": "Pop-up",
+  "description": "Dessert pop-up with ice cream, cakes and pies; Sundays at Fourth Wall.",
+  "from": "https://www.instagram.com/p/Dgd66poRwxS/",
+  "updated": "2026-12-04",
+  "events": [
+    {
+      "confirmedOn": "2026-12-02",
+      "date": "2026-12-06",
+      "end": "22:00",
+      "place": "fourth-wall",
+      "time": "16:00",
+      "url": "https://www.instagram.com/p/Dgd66poRwxS/"
+    }
+  ]
+}

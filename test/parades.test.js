@@ -314,27 +314,56 @@ test('site: parades group by organization, and pages show the city record honest
   assert.equal(routeSvg(features.find((f) => f.id === 'nine-times-2026-11-22')), null);
 });
 
-test('site: the directory is a schedule by day, with last Carnival season until the city lists the next', () => {
+test('site: the directory is one schedule in calendar order, projecting dates not yet listed', () => {
   const { features } = build();
   const ctx = { config: { siteName: 'NOLA.Today', siteUrl: 'https://nola.today', repo: 'x/y', mapbox: {} }, url: (p) => p, asset: (p) => p };
   const orgs = paradeOrgs(features, '2026-11-12');
   const page = paradesPage(ctx, orgs, { today: '2026-11-12', sources: [] });
   assert.match(page, /<title>New Orleans Parade Schedule – Mardi Gras 2027 Parades &amp; Second Lines – NOLA\.Today<\/title>/);
   assert.match(page, /<h1>New Orleans parade schedule<\/h1>/);
-  assert.match(page, /<h2>Mardi Gras 2027 parade schedule<\/h2>/);
-  assert.match(page, /Mardi Gras day is Tuesday, February 9, 2027\./);
-  // A permit for one walking krewe isn't the season: last season's schedule stays until the city's Carnival layers have the new one.
-  assert.match(page, /<h2>Mardi Gras 2026 parade schedule<\/h2>/);
-  assert.match(page, /<a href="\/parades\/mosaique">Krewe Mosaique<\/a>/);
-  assert.match(page, /<a href="\/parades\/muses">[^<]+<\/a><\/span><span class="event-meta muted">Starts at /);
-  assert.doesNotMatch(page, /venue-card/);
-  // Every organization is linked from the schedule, the ones not otherwise on it under recent parades.
+  // No sections: one list of days, links to the parts that have pages of their own.
+  assert.doesNotMatch(page, /<h2>(Mardi Gras|Recent|Second lines)/);
+  assert.match(page, /<a href="\/parades\/mardi-gras">Mardi Gras 2027<\/a>/);
+  assert.match(page, /<a href="\/parades\/second-lines">Second lines<\/a>/);
+  // Every organization is on it once it has a date, listed or projected, so every page is linked.
   for (const o of orgs) assert.ok(page.includes(`<a href="/parades/${o.slug}">`), o.slug);
-  assert.match(page, /<h2>Recent second lines and parades<\/h2>/);
-  assert.doesNotMatch(page, /Krewes and clubs/);
+  // Days run in calendar order.
+  const days = [...page.matchAll(/<time class="event-time" datetime="(\d{4}-\d\d-\d\d)/g)].map((m) => m[1]);
+  assert.deepEqual(days, [...days].sort());
+  // Muses has no 2027 date yet: it sits on Mardi Gras 2027 minus the same days, at last year's time, saying when that was.
+  assert.match(page, /<li class="event parade-event is-projected">\s*<time class="event-time" datetime="2027-02-04T\d\d:\d\d">\d[^<]* [ap]m<\/time>\s*<span><span class="event-title"><a href="\/parades\/muses">[^<]+<\/a><\/span><span class="event-meta muted">Unverified · previously on Feb 12, 2026<\/span>/);
+  // Mosaique's 2027 permit is listed: its time and start show.
+  assert.match(page, /<a href="\/parades\/mosaique">Krewe Mosaique<\/a><\/span><span class="event-meta muted">Starts /);
+  // Mardi Gras day is marked on its heading.
+  const muses = features.find((f) => f.properties.krewe_slug === 'muses');
+  const onFatTuesday = { ...muses, properties: { ...muses.properties, id: 'muses-mg', date: '2027-02-09', start_time: '2027-02-09T18:00:00-06:00' } };
+  const tagged = paradesPage(ctx, paradeOrgs([onFatTuesday], '2026-11-12'), { today: '2026-11-12', sources: [] });
+  assert.match(tagged, /<span class="day-date">February 9, 2027<\/span> <span class="day-tag">Mardi Gras<\/span>/);
   const ld = JSON.parse(page.match(/<script type="application\/ld\+json">(.+?)<\/script>/s)[1]);
-  assert.ok(ld['@graph'].some((n) => n['@type'] === 'Event' && n.name.includes('Mosaique')));
+  // Only listed parades are events; a projected date is not.
+  const events = ld['@graph'].filter((n) => n['@type'] === 'Event');
+  assert.ok(events.some((n) => n.name.includes('Mosaique')));
+  assert.ok(!events.some((n) => /Muses/.test(n.name)));
   assert.ok(ld['@graph'].some((n) => n['@type'] === 'ItemList'));
+
+  const carnival = paradesPage(ctx, orgs, { today: '2026-11-12', sources: [], view: 'mardi-gras' });
+  assert.match(carnival, /<h1>Mardi Gras 2027 parade schedule<\/h1>/);
+  assert.match(carnival, /Mardi Gras day is Tuesday, February 9, 2027\./);
+  assert.match(carnival, /<link rel="canonical" href="https:\/\/nola\.today\/parades\/mardi-gras">/);
+  assert.match(carnival, /<a href="\/parades\/mardi-gras" aria-current="page">/);
+  assert.match(carnival, /href="\/parades\/muses"/);
+  assert.doesNotMatch(carnival, /href="\/parades\/nine-times"/);
+
+  const lines = paradesPage(ctx, orgs, { today: '2026-11-12', sources: [], view: 'second-lines' });
+  assert.match(lines, /href="\/parades\/nine-times"/);
+  assert.doesNotMatch(lines, /href="\/parades\/muses"/);
+
+  const recent = paradesPage(ctx, orgs, { today: '2026-11-12', sources: [], view: 'recent' });
+  assert.match(recent, /<h1>Recent second lines and parades<\/h1>/);
+  assert.match(recent, /href="\/parades\/muses"/);
+  const recentDays = [...recent.matchAll(/<time class="event-time" datetime="(\d{4}-\d\d-\d\d)/g)].map((m) => m[1]);
+  assert.deepEqual(recentDays, [...recentDays].sort().reverse());
+  assert.ok(recentDays.every((d) => d < '2026-11-12' && d >= '2025-11-12'));
 });
 
 test('site: a start address is shown as its street, without the number or place name', () => {

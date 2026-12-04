@@ -107,6 +107,13 @@
       "url": "https://nolajazzmuseum.org/events/2026/12/20/live-stream-of-kanako-fuwas-christmas-studio-recital-jazz-celebration-featuring-new-orleans-jazz-legends"
     },
     {
+      "id": "8f073e67d8e8",
+      "title": "Breathe and Fleaux",
+      "start": "2026-12-21T18:00:00-06:00",
+      "end": "2026-12-21T20:00:00-06:00",
+      "url": "https://nolajazzmuseum.org/events/2026/12/21/breathe-and-fleaux"
+    },
+    {
       "id": "bfb4c018f050",
       "title": "Balcony Show sponsored by the Positive Vibrations Foundation",
       "start": "2026-12-22T17:00:00-06:00",
@@ -126,6 +133,13 @@
       "start": "2027-01-06T14:00:00-06:00",
       "end": "2027-01-06T15:00:00-06:00",
       "url": "https://nolajazzmuseum.org/events/2027/1/6/jazz-foundation-of-america-jfa-presents"
+    },
+    {
+      "id": "4a5c321e4c1b",
+      "title": "Danny Barker Banjo & Guitar Fundraising Concert",
+      "start": "2027-01-07T17:30:00-06:00",
+      "end": "2027-01-07T21:00:00-06:00",
+      "url": "https://nolajazzmuseum.org/events/2027/1/7/danny-barker-fundraising-concert"
     },
     {
       "id": "016e4d07100a",
@@ -280,6 +294,13 @@
       "start": "2027-02-26T14:00:00-06:00",
       "end": "2027-02-26T15:00:00-06:00",
       "url": "https://nolajazzmuseum.org/events/2026/12/18/gallatin-street-fridays-presented-by-the-nathan-and-priscilla-gordon-foundation-hzmxk-l42eg-2f9xr-8sery-h45rb-tpn4d-str9g-k6d39"
+    },
+    {
+      "id": "a6c3d9a163de",
+      "title": "Jazz Foundation of America",
+      "start": "2027-03-03T14:00:00-06:00",
+      "end": "2027-03-03T15:00:00-06:00",
+      "url": "https://nolajazzmuseum.org/events/2027/1/6/jazz-foundation-of-america-jfa-presents-6fbkr-a35td-x8rtm-3pjes"
     }
   ]
 }

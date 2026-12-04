@@ -2,13 +2,6 @@
   "venue": "three-muses",
   "events": [
     {
-      "id": "7c38356d1413",
-      "title": "Johanna Rose",
-      "start": "2026-12-03T19:30:00-06:00",
-      "end": "2026-12-03T23:30:00-06:00",
-      "url": "https://www.3musesnola.com/music/johanna-rose-2"
-    },
-    {
       "id": "a0012b1f5466",
       "title": "Jelly Roll Stompers",
       "start": "2026-12-04T19:30:00-06:00",
@@ -23,11 +16,11 @@
       "url": "https://www.3musesnola.com/music/johanna-rose-1"
     },
     {
-      "id": "e9437e14700b",
-      "title": "New Orleans Rug Cutters",
+      "id": "63b9b3ff5b57",
+      "title": "Ella Thomasine",
       "start": "2026-12-06T19:30:00-06:00",
       "end": "2026-12-06T23:30:00-06:00",
-      "url": "https://www.3musesnola.com/music/new-orleans-rug-cutters"
+      "url": "https://www.3musesnola.com/music/ella-thomasine-3"
     },
     {
       "id": "d4f057f208a9",
@@ -56,6 +49,13 @@
       "start": "2026-12-12T19:30:00-06:00",
       "end": "2026-12-12T23:30:00-06:00",
       "url": "https://www.3musesnola.com/music/hobo-gadget-junk-band"
+    },
+    {
+      "id": "7d60d2791912",
+      "title": "New Orleans Rug Cutters",
+      "start": "2026-12-13T19:30:00-06:00",
+      "end": "2026-12-13T20:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/new-orleans-rug-cutters"
     },
     {
       "id": "73e2ee54b5a8",
@@ -119,6 +119,13 @@
       "start": "2026-12-26T19:30:00-06:00",
       "end": "2026-12-26T23:30:00-06:00",
       "url": "https://www.3musesnola.com/music/jenevieve-cooke"
+    },
+    {
+      "id": "f08103f0f281",
+      "title": "Johanna Rose",
+      "start": "2026-12-27T19:30:00-06:00",
+      "end": "2026-12-27T23:30:00-06:00",
+      "url": "https://www.3musesnola.com/music/johanna-rose-2"
     },
     {
       "id": "0c3ebdc4bdac",

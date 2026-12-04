@@ -1,4 +1,29 @@
 {
   "venue": "vaughan-s-lounge",
-  "events": []
+  "events": [
+    {
+      "id": "82ce5fba2327",
+      "title": "Robin Rapuzzi's Glo Worm Trio",
+      "start": "2026-12-09T20:30:00-06:00",
+      "url": "https://www.instagram.com/reel/DgdkZyiBFVE/"
+    },
+    {
+      "id": "cef26fc33301",
+      "title": "Robin Rapuzzi's Glo Worm Trio",
+      "start": "2026-12-16T20:30:00-06:00",
+      "url": "https://www.instagram.com/reel/DgdkZyiBFVE/"
+    },
+    {
+      "id": "ee79b847b03d",
+      "title": "Robin Rapuzzi's Glo Worm Trio",
+      "start": "2026-12-23T20:30:00-06:00",
+      "url": "https://www.instagram.com/reel/DgdkZyiBFVE/"
+    },
+    {
+      "id": "e1c031f1767c",
+      "title": "Robin Rapuzzi's Glo Worm Trio",
+      "start": "2026-12-30T20:30:00-06:00",
+      "url": "https://www.instagram.com/reel/DgdkZyiBFVE/"
+    }
+  ]
 }

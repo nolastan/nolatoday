@@ -145,5 +145,41 @@
     "address": "200 Morgan St",
     "lat": 29.95378,
     "lng": -90.05462
+  },
+  "fourth-wall": {
+    "name": "Fourth Wall",
+    "address": "2229 St Claude Ave",
+    "lat": 29.96892,
+    "lng": -90.05582
+  },
+  "parleaux": {
+    "name": "Parleaux Beer Lab",
+    "address": "634 Lesseps St",
+    "lat": 29.96071,
+    "lng": -90.03396
+  },
+  "dan-steins-deli": {
+    "name": "Dan Stein's Deli",
+    "address": "2520 Jena St",
+    "lat": 29.93567,
+    "lng": -90.1044
+  },
+  "really-really-nice-wines": {
+    "name": "Really Really Nice Wines",
+    "address": "3500 Magazine St",
+    "lat": 29.92226,
+    "lng": -90.09081
+  },
+  "marrero-farmers-market": {
+    "name": "Marrero Farmer's Market",
+    "address": "5851 Westbank Expy, Marrero, LA 70072",
+    "lat": 29.8933,
+    "lng": -90.10937
+  },
+  "markeys": {
+    "name": "Markey's Bar",
+    "address": "640 Louisa St",
+    "lat": 29.96302,
+    "lng": -90.0438
   }
 }

@@ -2,12 +2,6 @@
   "venue": "12-mile-limit",
   "events": [
     {
-      "id": "1ce3015db262",
-      "title": "Purrsday Karaoke!",
-      "start": "2026-12-03T21:00:00-06:00",
-      "url": "https://twelvemilelimit.com/events/purrsday-karaoke?date=2026-12-03"
-    },
-    {
       "id": "78121d291933",
       "title": "Bear With Me Comedy Open Mic",
       "start": "2026-12-07T19:30:00-06:00",
@@ -120,6 +114,12 @@
       "title": "Purrsday Karaoke!",
       "start": "2027-01-07T21:00:00-06:00",
       "url": "https://twelvemilelimit.com/events/purrsday-karaoke?date=2027-01-07"
+    },
+    {
+      "id": "d156d8694519",
+      "title": "Heatwave!",
+      "start": "2027-01-09T21:00:00-06:00",
+      "url": "https://twelvemilelimit.com/events/heatwave?date=2027-01-09"
     }
   ]
 }
