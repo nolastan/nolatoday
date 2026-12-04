@@ -267,6 +267,15 @@
   "category": "mardi_gras"
  },
  {
+  "slug": "red-beans",
+  "name": "Krewe of Red Beans",
+  "match": [
+   "Red Beans",
+   "Red Beans Parade"
+  ],
+  "category": "mardi_gras"
+ },
+ {
   "slug": "zulu",
   "name": "Zulu Social Aid & Pleasure Club",
   "match": [

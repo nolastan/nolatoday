@@ -7,5 +7,12 @@
   "end_time": "21:30",
   "source_url": "https://joanofarcparade.org/who-we-are/parade-route/",
   "checked": "2026-11-13"
+ },
+ {
+  "krewe_slug": "red-beans",
+  "name": "Red Beans Parade",
+  "mardi_gras_offset": -1,
+  "source_url": "https://kreweofredbeans.org/",
+  "checked": "2026-12-04"
  }
 ]

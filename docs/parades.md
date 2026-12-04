@@ -93,6 +93,12 @@ Decided by Stan on 2026-11-13: when a krewe or club publishes the date and time 
 ```
 
 - The organization has to be in `krewes.json`, and `source_url` has to be on the site `websites.json` lists for it (the pull refuses anything else). Aggregators, news and WWOZ never count.
+- When the organizer says the parade always rolls on a set day of Carnival, give `mardi_gras_offset` (days from Mardi Gras day, `-1` for Lundi Gras) instead of `date`. Each pull dates it in the coming season, so it moves with Easter and rolls over to the next season the day after it passes. Use it only when the organizer's own site states the rule (the Krewe of Red Beans: "parades every Lundi Gras"), never because a krewe has happened to roll on the same day before:
+
+  ```json
+  { "krewe_slug": "red-beans", "name": "Red Beans Parade", "mardi_gras_offset": -1, "source_url": "https://kreweofredbeans.org/", "checked": "2026-12-04" }
+  ```
+
 - Date and times only (`HH:MM`, New Orleans time; `end_time` optional). A route, start point or map is never taken from an organizer's site, even when it publishes one. The page keeps showing the last route the city mapped for that organization.
 - `checked` is the date someone last read the page. Update the entry when the organizer changes the date, and remove it if they cancel.
 - As soon as the city has a record of that parade (same organization, same season for Carnival or same day otherwise), the city's record replaces the announcement. An entry removed from the file disappears from the data on the next pull.
