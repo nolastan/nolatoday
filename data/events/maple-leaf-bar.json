@@ -2,20 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "1383b907863b",
-      "title": "Meow Funk",
-      "start": "2026-12-04T20:00:00-06:00",
-      "end": "2026-12-04T22:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/meow-funk"
-    },
-    {
-      "id": "ece9a6dc2583",
-      "title": "Pollo Asado",
-      "start": "2026-12-04T22:00:00-06:00",
-      "end": "2026-12-05T01:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/pollo-asado-1"
-    },
-    {
       "id": "55f9b15fb8ec",
       "title": "Gavin Eckler Organ Trio",
       "start": "2026-12-05T20:00:00-06:00",
@@ -41,6 +27,20 @@
       "start": "2026-12-07T19:00:00-06:00",
       "end": "2026-12-07T21:30:00-06:00",
       "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-7pm-8"
+    },
+    {
+      "id": "e68d8eee0750",
+      "title": "George Porter Jr. Trio Ft. Chris Adkins (10pm)",
+      "start": "2026-12-07T22:00:00-06:00",
+      "end": "2026-12-08T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-10pm-8"
+    },
+    {
+      "id": "9605106e925b",
+      "title": "Very Good Tuesday Ft. Evan Washington, Ari Teitel, Brandon Butler, Alfred Jordan",
+      "start": "2026-12-08T20:30:00-06:00",
+      "end": "2026-12-09T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-evan-washington-ari-teitel-brandon-butler-alfred-jordan"
     }
   ]
 }

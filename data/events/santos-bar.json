@@ -2,12 +2,6 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "e23f8ee5e07e",
-      "title": "NEW ORLEANS PUNK WEEKEND #2 featuring LA CHAT",
-      "start": "2026-12-04T20:00:00-06:00",
-      "url": "https://www.santosbar.com/tm-event/new-orleans-punk-weekend-2-featuring-la-chat/"
-    },
-    {
       "id": "5d1880d9f5a0",
       "title": "RESURRECTION GOTH NIGHT",
       "start": "2026-12-05T22:00:00-06:00",
@@ -42,6 +36,12 @@
       "title": "BLACK MASS KARAOKE with KJ*EJ",
       "start": "2026-12-28T20:00:00-06:00",
       "url": "https://www.santosbar.com/tm-event/black-mass-karaoke-with-kjej-2026-12-28/"
+    },
+    {
+      "id": "76c819a2c62a",
+      "title": "THE ENGLISH CHANNELS and SUB DIVISION",
+      "start": "2027-01-09T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/the-english-channels-and-sub-division/"
     }
   ]
 }

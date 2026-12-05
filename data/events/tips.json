@@ -2,12 +2,6 @@
   "venue": "tips",
   "events": [
     {
-      "id": "fa6209edd420",
-      "title": "R.I.P. THC (Not if we can help it!) - A FREE SHOW to Protect Freedom and Stop The Ban",
-      "start": "2026-12-04T20:00:00-06:00",
-      "url": "https://tipitinas.com/event/15084303/r-i-p-thc-not-if-we-can-help-it-a-free-show-to-protect-freedom-and-stop-the-ban"
-    },
-    {
       "id": "23c2978e6cb8",
       "title": "Body Rock Volume 2 - With Mannie Fresh & DJ Soul Sister",
       "start": "2026-12-05T21:00:00-06:00",
@@ -150,6 +144,12 @@
       "title": "Rising Appalachia",
       "start": "2027-02-21T19:00:00-06:00",
       "url": "https://tipitinas.com/event/14252444/rising-appalachia"
+    },
+    {
+      "id": "28ae82693901",
+      "title": "Houndmouth",
+      "start": "2027-03-04T20:00:00-06:00",
+      "url": "https://tipitinas.com/event/14324744/houndmouth"
     }
   ]
 }

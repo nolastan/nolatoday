@@ -2,12 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "62ac7282a8b6",
-      "title": "The Afrodiziac's Jazz",
-      "start": "2026-12-04T21:00:00-06:00",
-      "url": "https://dosjefes.com/events/the-afrodiziacs-jazz/"
-    },
-    {
       "id": "4582dcd017c4",
       "title": "Sunpie & the La. Sunspots",
       "start": "2026-12-05T22:00:00-06:00",
@@ -164,16 +158,22 @@
       "url": "https://dosjefes.com/events/mr-kohl/"
     },
     {
+      "id": "adf93b1b8a77",
+      "title": "The Joe Krown Trio",
+      "start": "2027-01-02T21:00:00-06:00",
+      "url": "https://dosjefes.com/events/the-joe-krown-trio-2/"
+    },
+    {
       "id": "f35214008bfe",
       "title": "JOHN FOHL",
       "start": "2027-01-04T20:30:00-06:00",
       "url": "https://dosjefes.com/events/john-fohl-2-2027-01-04/"
     },
     {
-      "id": "d250c6c0475f",
-      "title": "JOHN FOHL",
-      "start": "2027-01-11T20:30:00-06:00",
-      "url": "https://dosjefes.com/events/john-fohl-2-2027-01-11/"
+      "id": "922205e0fad4",
+      "title": "TOM HOOK",
+      "start": "2027-01-05T20:30:00-06:00",
+      "url": "https://dosjefes.com/events/tom-hook-4-2027-01-05/"
     }
   ]
 }

@@ -2,13 +2,6 @@
   "venue": "joy-theater",
   "events": [
     {
-      "id": "d0ab7a92b526",
-      "title": "Kitchen Dwellers (Billy Strings After-Party)",
-      "start": "2026-12-04",
-      "allDay": true,
-      "url": "https://thejoytheater.com/event/kitchen-dwellers-billy-strings-after-party/"
-    },
-    {
       "id": "d20ecad3d932",
       "title": "Kitchen Dwellers (Billy Strings After-Party)",
       "start": "2026-12-05",
@@ -63,6 +56,13 @@
       "start": "2027-02-26",
       "allDay": true,
       "url": "https://thejoytheater.com/event/marcus-d-wiley/"
+    },
+    {
+      "id": "614b94a67d25",
+      "title": "Ms. Pat: The Raising Chaos Tour",
+      "start": "2027-03-05",
+      "allDay": true,
+      "url": "https://thejoytheater.com/event/ms-pat-the-raising-chaos-tour/"
     }
   ]
 }

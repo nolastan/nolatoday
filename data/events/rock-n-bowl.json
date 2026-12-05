@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "a7a286956164",
-      "title": "The Wiseguys",
-      "start": "2026-12-04T20:30:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/the-wiseguys-12-4-26"
-    },
-    {
       "id": "666a7886a11e",
       "title": "Troy Marks & No Idea",
       "start": "2026-12-05T20:30:00-06:00",
@@ -109,6 +103,12 @@
       "title": "Ryan Foret & Foret Tradition",
       "start": "2027-01-08T20:30:00-06:00",
       "url": "https://www.rocknbowl.com/event-details/ryan-foret-foret-tradition-1-8-27"
+    },
+    {
+      "id": "238f0d8dc4af",
+      "title": "Rockin' Dopsie Jr",
+      "start": "2027-01-09T20:30:00-06:00",
+      "url": "https://www.rocknbowl.com/event-details/rockin-dopsie-jr-1-9-27"
     }
   ]
 }

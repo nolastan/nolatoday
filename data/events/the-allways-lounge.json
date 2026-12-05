@@ -2,27 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "64d1da4def88",
-      "title": "Henrietta's Baudy Brothel Sing A-Long",
-      "start": "2026-12-04T17:00:00-06:00",
-      "end": "2026-12-04T18:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4429/1796425200000"
-    },
-    {
-      "id": "9ba25d26970e",
-      "title": "Bri & The Sparkling Diamonds “New Orleans Burlesque”",
-      "start": "2026-12-04T19:00:00-06:00",
-      "end": "2026-12-04T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3788/1796432400000/37"
-    },
-    {
-      "id": "d187070deab7",
-      "title": "Bayou Blues Burlesque",
-      "start": "2026-12-04T20:00:00-06:00",
-      "end": "2026-12-04T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3920/1796436000000"
-    },
-    {
       "id": "55be52a36904",
       "title": "Nouvelle Follies: Parisian Glamour Meets Underworld Burlesque",
       "start": "2026-12-04T22:30:00-06:00",
@@ -35,13 +14,6 @@
       "start": "2026-12-04T23:00:00-06:00",
       "end": "2026-12-05T01:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4137/1796446800000/23"
-    },
-    {
-      "id": "572ab52d0a35",
-      "title": "Happy Hour w/ Bri & The Sparkling Diamonds “New Orleans Burlesque”",
-      "start": "2026-12-05T18:00:00-06:00",
-      "end": "2026-12-05T19:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4228/1796515200000"
     },
     {
       "id": "bdea13d716f7",
@@ -2035,6 +2007,20 @@
       "start": "2027-03-03T21:00:00-06:00",
       "end": "2027-03-03T22:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/196/1804129200000"
+    },
+    {
+      "id": "5489c535ab2a",
+      "title": "Van Ella Bordella (burlesque)",
+      "start": "2027-03-04T19:00:00-06:00",
+      "end": "2027-03-04T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/1768/1804208400000"
+    },
+    {
+      "id": "8645ff7399ea",
+      "title": "CHAOTIC GOOD TIME: THE SELECT-YOUR-OWN-ADVENTURE BURLESQUE & VARIETY SHOW",
+      "start": "2027-03-04T22:00:00-06:00",
+      "end": "2027-03-04T23:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4395/1804219200000"
     }
   ]
 }

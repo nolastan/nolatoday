@@ -2,11 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "1d5ccef73bb7",
-      "title": "Paradise Jazz Band",
-      "start": "2026-12-04T14:00:00-06:00"
-    },
-    {
       "id": "4ec91c922f80",
       "title": "James Martin Band",
       "start": "2026-12-04T22:00:00-06:00"

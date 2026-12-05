@@ -2,25 +2,25 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "1b037a47f60d",
-      "title": "Bimbo-Oke",
-      "start": "2026-12-03T20:00:00-06:00",
-      "end": "2026-12-04T00:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/bimbo-oke-2026-12-03-20-00"
-    },
-    {
-      "id": "ca3a778a7c9a",
-      "title": "Honest Man Happy Hour with Domenic Fusca",
-      "start": "2026-12-04T13:00:00-06:00",
-      "end": "2026-12-04T15:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/honest-man-happy-hour-with-domenic-fusca-2026-12-04-13-00"
-    },
-    {
       "id": "7ecf9b27340f",
       "title": "Vet Jams",
       "start": "2026-12-08T19:00:00-06:00",
       "end": "2026-12-08T23:00:00-06:00",
       "url": "https://www.banksstreetbarnola.net/event-details/vet-jams-2026-12-08-19-00"
+    },
+    {
+      "id": "b14e0e1eceb6",
+      "title": "Bimbo-Oke",
+      "start": "2026-12-10T20:00:00-06:00",
+      "end": "2026-12-11T00:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/bimbo-oke-2026-12-10-20-00"
+    },
+    {
+      "id": "a39ee09b6267",
+      "title": "Honest Man Happy Hour with Domenic Fusca",
+      "start": "2026-12-11T13:00:00-06:00",
+      "end": "2026-12-11T15:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/honest-man-happy-hour-with-domenic-fusca-2026-12-11-13-00"
     }
   ]
 }

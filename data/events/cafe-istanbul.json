@@ -2,13 +2,6 @@
   "venue": "cafe-istanbul",
   "events": [
     {
-      "id": "9d329bdc920c",
-      "title": "Lavender & Velvet",
-      "start": "2026-12-04T21:00:00-06:00",
-      "end": "2026-12-04T22:00:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/lavender-velvet"
-    },
-    {
       "id": "f7b759bd68ac",
       "title": "The Moth",
       "start": "2026-12-08T19:00:00-06:00",
