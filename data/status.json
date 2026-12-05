@@ -115,32 +115,32 @@
     "bar-redux": {
       "ok": true,
       "firstSeen": "2026-11-09T17:58:39.821-06:00",
-      "count": 1,
-      "lastRun": "2026-12-05T02:07:35.974-06:00",
-      "lastSuccess": "2026-12-05T02:07:35.974-06:00",
-      "lastNonEmpty": "2026-12-05T02:07:35.974-06:00",
+      "count": 2,
+      "lastRun": "2026-12-05T12:26:28.514-06:00",
+      "lastSuccess": "2026-12-05T12:26:28.514-06:00",
+      "lastNonEmpty": "2026-12-05T12:26:28.514-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 1
+          "count": 2
         }
       ]
     },
     "bjs": {
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
-      "count": 24,
-      "lastRun": "2026-12-05T02:07:35.974-06:00",
-      "lastSuccess": "2026-12-05T02:07:35.974-06:00",
-      "lastNonEmpty": "2026-12-05T02:07:35.974-06:00",
+      "count": 23,
+      "lastRun": "2026-12-05T12:26:28.514-06:00",
+      "lastSuccess": "2026-12-05T12:26:28.514-06:00",
+      "lastNonEmpty": "2026-12-05T12:26:28.514-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 24
+          "count": 23
         }
       ]
     },
@@ -227,32 +227,32 @@
     "cafe-negril": {
       "ok": true,
       "firstSeen": "2026-11-15T13:41:23.420-06:00",
-      "count": 2,
-      "lastRun": "2026-12-05T02:07:35.974-06:00",
-      "lastSuccess": "2026-12-05T02:07:35.974-06:00",
-      "lastNonEmpty": "2026-12-05T02:07:35.974-06:00",
+      "count": 3,
+      "lastRun": "2026-12-05T12:26:28.514-06:00",
+      "lastSuccess": "2026-12-05T12:26:28.514-06:00",
+      "lastNonEmpty": "2026-12-05T12:26:28.514-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 2
+          "count": 3
         }
       ]
     },
     "carrollton-station": {
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
-      "count": 18,
-      "lastRun": "2026-12-05T02:07:35.974-06:00",
-      "lastSuccess": "2026-12-05T02:07:35.974-06:00",
-      "lastNonEmpty": "2026-12-05T02:07:35.974-06:00",
+      "count": 17,
+      "lastRun": "2026-12-05T12:26:28.514-06:00",
+      "lastSuccess": "2026-12-05T12:26:28.514-06:00",
+      "lastNonEmpty": "2026-12-05T12:26:28.514-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 18
+          "count": 17
         }
       ]
     },
@@ -323,16 +323,16 @@
     "domino": {
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
-      "count": 7,
-      "lastRun": "2026-12-05T02:07:35.974-06:00",
-      "lastSuccess": "2026-12-05T02:07:35.974-06:00",
-      "lastNonEmpty": "2026-12-05T02:07:35.974-06:00",
+      "count": 6,
+      "lastRun": "2026-12-05T12:26:28.514-06:00",
+      "lastSuccess": "2026-12-05T12:26:28.514-06:00",
+      "lastNonEmpty": "2026-12-05T12:26:28.514-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -618,9 +618,9 @@
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
       "count": 6,
-      "lastRun": "2026-12-05T02:07:35.974-06:00",
-      "lastSuccess": "2026-12-05T02:07:35.974-06:00",
-      "lastNonEmpty": "2026-12-05T02:07:35.974-06:00",
+      "lastRun": "2026-12-05T12:26:28.514-06:00",
+      "lastSuccess": "2026-12-05T12:26:28.514-06:00",
+      "lastNonEmpty": "2026-12-05T12:26:28.514-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -1047,5 +1047,5 @@
       ]
     }
   },
-  "generatedAt": "2026-12-05T02:07:35.974-06:00"
+  "generatedAt": "2026-12-05T12:26:28.514-06:00"
 }
