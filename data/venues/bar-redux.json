@@ -9,6 +9,6 @@
   "image": null,
   "aliases": [],
   "sources": [
-    { "type": "manual", "url": "https://www.instagram.com/barreduxnola/" }
+    { "type": "manual", "url": "https://www.instagram.com/barreduxnola/", "kinds": ["music", "dj"] }
   ]
 }
