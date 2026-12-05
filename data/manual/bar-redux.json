@@ -1,7 +1,7 @@
 {
   "venue": "bar-redux",
-  "updated": "2026-12-04",
-  "from": "https://www.instagram.com/p/Dgd2Jh0hIIj/",
+  "updated": "2026-12-05",
+  "from": "https://www.instagram.com/p/DgjECNTNofL/",
   "events": [
     {
       "date": "2026-12-05",
@@ -10,6 +10,23 @@
       "time": "21:00",
       "title": "Dirty Rotten Snake In The Grass, Stumps Duh Clown",
       "url": "https://www.instagram.com/p/Df8N_r9ogsw/"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "music",
+      "price": "Free",
+      "time": "21:00",
+      "title": "Hobo Gadget Junk",
+      "url": "https://www.instagram.com/p/DgjD3SsBUxE/"
+    },
+    {
+      "date": "2026-12-23",
+      "end": "00:00",
+      "kind": "dj",
+      "note": "Cool Cats: Xmas Cats edition",
+      "time": "20:00",
+      "title": "DJ Déjà Dû",
+      "url": "https://www.instagram.com/p/DgjECNTNofL/"
     }
   ]
 }

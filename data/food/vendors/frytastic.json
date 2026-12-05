@@ -2,21 +2,13 @@
   "description": "Smashed burger and loaded fries pop-up at New Orleans-area bars and breweries; posts a monthly schedule graphic.",
   "events": [
     {
-      "confirmedOn": "2026-12-04",
-      "date": "2026-12-04",
-      "end": null,
-      "place": "henry-s-uptown-bar",
-      "time": "18:00",
-      "url": "https://www.instagram.com/p/DgeMcudgiwB/",
-      "note": "Spicy Brycey fried chicken sandwich special (chili crisp, sriracha, Flamin' Cheetos dust, Swiss, burg sauce, pickles)"
-    },
-    {
-      "confirmedOn": "2026-11-28",
+      "confirmedOn": "2026-12-05",
       "date": "2026-12-05",
       "end": "19:00",
+      "note": "Meatloaf sandwich special (Swiss, tomato jam, Zapp's Crawtators, grilled onions, Japanese mayo, thick toasted bread)",
       "place": "the-kingpin",
       "time": "16:00",
-      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
+      "url": "https://www.instagram.com/p/DgeO3mTAEto/"
     },
     {
       "confirmedOn": "2026-11-28",
@@ -43,10 +35,10 @@
       "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
     }
   ],
-  "from": "https://www.instagram.com/p/DgeMcudgiwB/",
+  "from": "https://www.instagram.com/p/DgeO3mTAEto/",
   "icon": "burger",
   "name": "Frytastic!",
   "slug": "frytastic",
   "type": "Pop-up",
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }

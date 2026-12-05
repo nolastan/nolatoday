@@ -1,26 +1,8 @@
 {
   "venue": "domino",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "from": "https://www.instagram.com/p/DgbpQ4NpcuB/",
   "events": [
-    {
-      "date": "2026-12-04",
-      "kind": "music",
-      "time": "20:00",
-      "title": "Sam Vega, Fen Magus, Ben Bipolaroid",
-      "url": "https://www.instagram.com/p/DfkniSkJoMR/",
-      "price": "$10",
-      "note": "21+"
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "music",
-      "note": "Late set",
-      "price": "$10",
-      "time": "23:30",
-      "title": "Diz Ko, DJ Krewe, Mr. Lonely Who",
-      "url": "https://www.instagram.com/p/DgGkA_7CgpP/"
-    },
     {
       "date": "2026-12-05",
       "doors": "18:00",

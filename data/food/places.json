@@ -181,5 +181,11 @@
     "address": "640 Louisa St",
     "lat": 29.96302,
     "lng": -90.0438
+  },
+  "merchant-hall": {
+    "name": "Merchant Hall",
+    "address": "1152 Magazine St",
+    "lat": 29.93986,
+    "lng": -90.0707
   }
 }

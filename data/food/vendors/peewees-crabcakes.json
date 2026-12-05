@@ -6,18 +6,6 @@
   "description": "Crab cake truck: Wednesdays and Thursdays at home base on S Saratoga St, Fridays at Abita NOLA.",
   "website": "https://peeweescrabcakes.com/",
   "from": "https://www.instagram.com/p/DgiBn5RGk1P/",
-  "updated": "2026-12-04",
-  "events": [
-    {
-      "basis": "Single-stop announcement posted Dec 4",
-      "confirmedOn": "2026-12-04",
-      "date": "2026-12-04",
-      "end": "18:00",
-      "note": "Seafood Friday; Seafood Stuffed Potato, Stuffed Fish N Pasta, Seafood Pasta N Fried Fish",
-      "place": "peewees-saratoga",
-      "price": "$16.99 each",
-      "time": "12:00",
-      "url": "https://www.instagram.com/p/DgiBn5RGk1P/"
-    }
-  ]
+  "updated": "2026-12-05",
+  "events": []
 }
