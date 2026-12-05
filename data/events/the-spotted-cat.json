@@ -2,16 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "4ec91c922f80",
-      "title": "James Martin Band",
-      "start": "2026-12-04T22:00:00-06:00"
-    },
-    {
-      "id": "ff0321cbdf02",
-      "title": "New Orleans Cottonmouth Kings",
-      "start": "2026-12-04T22:00:00-06:00"
-    },
-    {
       "id": "ad87ff7d1612",
       "title": "Twerk Thomson Band",
       "start": "2026-12-05T14:00:00-06:00"

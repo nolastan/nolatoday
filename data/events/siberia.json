@@ -2,13 +2,6 @@
   "venue": "siberia",
   "events": [
     {
-      "id": "fcede82d23d3",
-      "title": "BOYFRIEND (Night One)",
-      "start": "2026-12-04T21:00:00-06:00",
-      "end": "2026-12-05T01:00:00-06:00",
-      "url": "https://dice.fm/event/69cb3b280a0d470001bf13a8"
-    },
-    {
       "id": "1acca5687dc7",
       "title": "BOYFRIEND (Night Two)",
       "start": "2026-12-05T21:00:00-06:00",
