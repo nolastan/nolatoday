@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "82085732edab",
-      "title": "Melvin Funkensteins Hannukah Funkstravaganza",
-      "start": "2026-12-05T23:00:00-06:00",
-      "end": "2026-12-06T02:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/melvin-funkensteins-hannukah-funkstravaganza"
-    },
-    {
       "id": "2a1482eb5187",
       "title": "Higher Ground",
       "start": "2026-12-06T20:00:00-06:00",
@@ -35,6 +28,20 @@
       "start": "2026-12-08T20:30:00-06:00",
       "end": "2026-12-09T00:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-evan-washington-ari-teitel-brandon-butler-alfred-jordan"
+    },
+    {
+      "id": "3bf3768b9bfd",
+      "title": "Happy Organ Hour with Joe Ashlar, Stanton Moore, & Danny Abel",
+      "start": "2026-12-09T19:00:00-06:00",
+      "end": "2026-12-09T22:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/happy-organ-hour-with-joe-ashlar-stanton-moore-danny-abel-2"
+    },
+    {
+      "id": "b043d31aeb19",
+      "title": "Booker & Beyond - Joe Krown",
+      "start": "2026-12-10T18:00:00-06:00",
+      "end": "2026-12-10T19:30:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/booker-beyond-joe-krown"
     }
   ]
 }
