@@ -1,0 +1,87 @@
+{
+  "slug": "sword-and-stone",
+  "name": "Sword & Stone",
+  "icon": "taco",
+  "type": "Pop-up",
+  "description": "Tacos, burritos and guacamole at Courtyard Brewery — Taco Tuesdays, weekend lunch and dinner hours.",
+  "from": "https://www.instagram.com/p/DgidJZqFoAV/",
+  "updated": "2026-12-06",
+  "events": [
+    {
+      "basis": "Standing hours restated Nov 23",
+      "confirmedOn": "2026-11-23",
+      "date": "2026-12-06",
+      "end": "21:00",
+      "place": "courtyard-brewery",
+      "time": "12:00",
+      "url": "https://www.instagram.com/reel/DgG1Sd_hVZt/"
+    },
+    {
+      "basis": "Standing hours restated Nov 23",
+      "confirmedOn": "2026-11-23",
+      "date": "2026-12-07",
+      "end": "21:00",
+      "place": "courtyard-brewery",
+      "time": "16:00",
+      "url": "https://www.instagram.com/reel/DgG1Sd_hVZt/"
+    },
+    {
+      "basis": "Standing hours restated Nov 23",
+      "confirmedOn": "2026-11-23",
+      "date": "2026-12-08",
+      "end": "21:00",
+      "place": "courtyard-brewery",
+      "time": "16:00",
+      "url": "https://www.instagram.com/reel/DgG1Sd_hVZt/",
+      "note": "Taco Tuesday"
+    },
+    {
+      "basis": "Standing hours restated Nov 23",
+      "confirmedOn": "2026-11-23",
+      "date": "2026-12-12",
+      "end": "21:00",
+      "place": "courtyard-brewery",
+      "time": "12:00",
+      "url": "https://www.instagram.com/reel/DgG1Sd_hVZt/",
+      "note": "Santa photos 11am–4pm + Fools Market"
+    },
+    {
+      "basis": "Standing hours restated Nov 23",
+      "confirmedOn": "2026-11-23",
+      "date": "2026-12-13",
+      "end": "21:00",
+      "place": "courtyard-brewery",
+      "time": "12:00",
+      "url": "https://www.instagram.com/reel/DgG1Sd_hVZt/"
+    },
+    {
+      "basis": "Standing hours restated Nov 23",
+      "confirmedOn": "2026-11-23",
+      "date": "2026-12-14",
+      "end": "21:00",
+      "place": "courtyard-brewery",
+      "time": "16:00",
+      "url": "https://www.instagram.com/reel/DgG1Sd_hVZt/"
+    },
+    {
+      "basis": "Standing hours restated Nov 23",
+      "confirmedOn": "2026-11-23",
+      "date": "2026-12-15",
+      "end": "21:00",
+      "place": "courtyard-brewery",
+      "time": "16:00",
+      "url": "https://www.instagram.com/reel/DgG1Sd_hVZt/",
+      "note": "Taco Tuesday"
+    },
+    {
+      "basis": "Standing hours restated Nov 23",
+      "confirmedOn": "2026-11-23",
+      "date": "2026-12-19",
+      "end": "21:00",
+      "place": "courtyard-brewery",
+      "time": "12:00",
+      "url": "https://www.instagram.com/reel/DgG1Sd_hVZt/",
+      "note": "Santa photos 11am–4pm"
+    }
+  ]
+}

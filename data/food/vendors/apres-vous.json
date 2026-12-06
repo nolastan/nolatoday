@@ -1,0 +1,20 @@
+{
+  "slug": "apres-vous",
+  "name": "Après Vous",
+  "icon": "fish",
+  "type": "Pop-up",
+  "description": "Small snacks and local food fare — oysters, shrimp tostada, crab dip; regular Sundays at Miel Brewery and stops at the Batture.",
+  "from": "https://www.instagram.com/reel/DgnERcsxf4i/",
+  "updated": "2026-12-06",
+  "events": [
+    {
+      "confirmedOn": "2026-12-06",
+      "date": "2026-12-06",
+      "end": "18:00",
+      "note": "Shrimp tostada returns",
+      "place": "miel-brewery",
+      "time": "12:00",
+      "url": "https://www.instagram.com/reel/DgnERcsxf4i/"
+    }
+  ]
+}

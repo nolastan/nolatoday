@@ -5,33 +5,8 @@
   "type": "Pop-up",
   "description": "Handmade sourdough soft pretzels (now vegan); weekly drop-offs Fri/Sat at Parleaux Beer Lab and Sat at Dan Stein's Deli.",
   "from": "https://www.instagram.com/p/DgiGtjwEQNe/",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
-    {
-      "basis": "Standing Fri/Sat drop-offs at Parleaux, restated Nov 21",
-      "confirmedOn": "2026-11-21",
-      "date": "2026-12-05",
-      "place": "parleaux",
-      "time": null,
-      "url": "https://www.instagram.com/p/DgAg2A0lYEp/"
-    },
-    {
-      "basis": "Standing Sat drop-offs at Dan Stein's Deli, restated Nov 21",
-      "confirmedOn": "2026-11-21",
-      "date": "2026-12-05",
-      "place": "dan-steins-deli",
-      "time": null,
-      "url": "https://www.instagram.com/p/DgAg2A0lYEp/"
-    },
-    {
-      "basis": "Bayou Brocante vendor list posted Dec 4; market runs Dec 5-6",
-      "confirmedOn": "2026-12-04",
-      "date": "2026-12-05",
-      "end": "17:00",
-      "place": "merchant-hall",
-      "time": "11:00",
-      "url": "https://www.instagram.com/p/DgiGtjwEQNe/"
-    },
     {
       "basis": "Bayou Brocante vendor list posted Dec 4; market runs Dec 5-6",
       "confirmedOn": "2026-12-04",

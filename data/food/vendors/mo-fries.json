@@ -5,18 +5,7 @@
   "type": "Food truck",
   "description": "Food truck based at its Terrytown restaurant at 1168 Terry Pkwy, Gretna; it posts a weekly schedule every Monday.",
   "website": "https://mofriesnola.com",
-  "from": "https://www.instagram.com/p/DgkdRGXsTZy/",
-  "updated": "2026-12-05",
-  "events": [
-    {
-      "date": "2026-12-05",
-      "time": "15:00",
-      "end": "20:00",
-      "place": "algiers-batture",
-      "url": "https://www.instagram.com/p/DgkdRGXsTZy/",
-      "confirmedOn": "2026-12-05",
-      "basis": "Same-day announcement posted Dec 5",
-      "note": "Algiers Bonfire & Concert"
-    }
-  ]
+  "from": "https://www.instagram.com/p/DgXnwWkhOIh/",
+  "updated": "2026-12-06",
+  "events": []
 }

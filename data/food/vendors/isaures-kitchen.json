@@ -1,0 +1,46 @@
+{
+  "slug": "isaures-kitchen",
+  "name": "Isaure's Kitchen",
+  "icon": "dish",
+  "type": "Pop-up",
+  "description": "Prairie Cajun cooking — gumbo, plate lunches and catering; regular pop-ups at Anna's and Parleaux.",
+  "from": "https://www.instagram.com/p/Dgkzu_-kXC_/",
+  "updated": "2026-12-06",
+  "events": [
+    {
+      "confirmedOn": "2026-12-05",
+      "date": "2026-12-06",
+      "end": "16:30",
+      "place": "annas",
+      "time": "12:00",
+      "url": "https://www.instagram.com/p/Dgkzu_-kXC_/"
+    },
+    {
+      "confirmedOn": "2026-12-05",
+      "date": "2026-12-07",
+      "end": "21:00",
+      "note": "Trivia Night",
+      "place": "parleaux",
+      "time": "18:00",
+      "url": "https://www.instagram.com/p/Dgkzu_-kXC_/"
+    },
+    {
+      "confirmedOn": "2026-12-01",
+      "date": "2026-12-13",
+      "end": "22:00",
+      "note": "NOLA for Palestine Benefit",
+      "place": "music-box-village",
+      "time": "14:00",
+      "url": "https://www.instagram.com/p/DgaXe4FER7f/"
+    },
+    {
+      "confirmedOn": "2026-12-01",
+      "date": "2026-12-14",
+      "end": "21:00",
+      "note": "Trivia Night",
+      "place": "parleaux",
+      "time": "18:00",
+      "url": "https://www.instagram.com/p/DgaXe4FER7f/"
+    }
+  ]
+}

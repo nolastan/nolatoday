@@ -187,5 +187,11 @@
     "address": "1152 Magazine St",
     "lat": 29.93986,
     "lng": -90.0707
+  },
+  "courtyard-brewery": {
+    "name": "Courtyard Brewery",
+    "address": "1160 Camp St",
+    "lat": 29.93992,
+    "lng": -90.07189
   }
 }

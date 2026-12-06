@@ -1,0 +1,19 @@
+{
+  "slug": "waska-nola",
+  "name": "WASKA",
+  "icon": "dish",
+  "type": "Food truck",
+  "description": "Colombian food — small-batch provisions, pickles, jam and hot sauce; food truck at the Batture plus pop-ups at markets and breweries around town.",
+  "from": "https://www.instagram.com/p/Dgc__MhSg11/",
+  "updated": "2026-12-06",
+  "events": [
+    {
+      "confirmedOn": "2026-12-02",
+      "date": "2026-12-19",
+      "note": "Holiday Gift Market",
+      "place": "music-box-village",
+      "time": null,
+      "url": "https://www.instagram.com/p/Dgc__MhSg11/"
+    }
+  ]
+}
