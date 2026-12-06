@@ -2,34 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "55be52a36904",
-      "title": "Nouvelle Follies: Parisian Glamour Meets Underworld Burlesque",
-      "start": "2026-12-04T22:30:00-06:00",
-      "end": "2026-12-05T00:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4385/1796445000000/15"
-    },
-    {
-      "id": "0fbe93610417",
-      "title": "Pearl of the Marigny: Burlesque, Drag & Variety Cabaret",
-      "start": "2026-12-04T23:00:00-06:00",
-      "end": "2026-12-05T01:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4137/1796446800000/23"
-    },
-    {
-      "id": "bdea13d716f7",
-      "title": "Pink Show (burlesque)",
-      "start": "2026-12-05T19:00:00-06:00",
-      "end": "2026-12-05T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4397/1796518800000/10"
-    },
-    {
-      "id": "3fce09ff6b6a",
-      "title": "The New Orleans High Society (live jazz & burlesque)",
-      "start": "2026-12-05T20:00:00-06:00",
-      "end": "2026-12-05T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3475/1796522400000"
-    },
-    {
       "id": "2ce0200adbb3",
       "title": "Christmas Evil: A Spooky Slutty Holigay Cabaret!",
       "start": "2026-12-05T22:30:00-06:00",
@@ -2021,6 +1993,41 @@
       "start": "2027-03-04T22:00:00-06:00",
       "end": "2027-03-04T23:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4395/1804219200000"
+    },
+    {
+      "id": "40a981ab2502",
+      "title": "Henrietta's Baudy Brothel Sing A-Long",
+      "start": "2027-03-05T17:00:00-06:00",
+      "end": "2027-03-05T18:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4429/1804287600000"
+    },
+    {
+      "id": "b2361e8a75bc",
+      "title": "Nouvelle Follies: Parisian Glamour Meets Underworld Burlesque",
+      "start": "2027-03-05T19:00:00-06:00",
+      "end": "2027-03-05T20:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4472/1804294800000"
+    },
+    {
+      "id": "fe14d4d8fc01",
+      "title": "Bayou Blues Burlesque",
+      "start": "2027-03-05T20:00:00-06:00",
+      "end": "2027-03-05T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3920/1804298400000"
+    },
+    {
+      "id": "3e4ffb33f0bd",
+      "title": "Vampyre Cabaret (burlesque,camp & live music)",
+      "start": "2027-03-05T22:30:00-06:00",
+      "end": "2027-03-06T00:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3705/1804307400000/43"
+    },
+    {
+      "id": "c0952f7942ba",
+      "title": "Variété DeVille* – New Orleans Cabaret & Variety",
+      "start": "2027-03-05T23:00:00-06:00",
+      "end": "2027-03-06T01:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3694/1804309200000/43"
     }
   ]
 }

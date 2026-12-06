@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "666a7886a11e",
-      "title": "Troy Marks & No Idea",
-      "start": "2026-12-05T20:30:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/troy-marks-no-idea-12-5-26"
-    },
-    {
       "id": "cf670aec2dac",
       "title": "Geno Delafose & French Rockin' Boogie",
       "start": "2026-12-10T20:00:00-06:00",
@@ -109,6 +103,12 @@
       "title": "Rockin' Dopsie Jr",
       "start": "2027-01-09T20:30:00-06:00",
       "url": "https://www.rocknbowl.com/event-details/rockin-dopsie-jr-1-9-27"
+    },
+    {
+      "id": "116a0baf1170",
+      "title": "Sunpie & the Louisiana Sunspots",
+      "start": "2027-01-14T20:00:00-06:00",
+      "url": "https://www.rocknbowl.com/event-details/sunpie-the-louisiana-sunspots-1-14-27"
     }
   ]
 }

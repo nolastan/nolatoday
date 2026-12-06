@@ -2,13 +2,6 @@
   "venue": "new-orleans-jazz-museum",
   "events": [
     {
-      "id": "8d84944b5d4c",
-      "title": "Improvisations Gala 2026: The Coolest Night in New Orleans",
-      "start": "2026-12-05T19:00:00-06:00",
-      "end": "2026-12-05T23:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/12/5/agwhucp5p13qr1flur0s1vfudxxp7j"
-    },
-    {
       "id": "edbcff95c86d",
       "title": "YALA Baby Artsplay!™ Workshop: Tiny Motor Scooters!",
       "start": "2026-12-06T10:30:00-06:00",

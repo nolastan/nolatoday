@@ -2,12 +2,6 @@
   "venue": "the-blue-crab",
   "events": [
     {
-      "id": "2e61bc8e2b7c",
-      "title": "Rock & Soul",
-      "start": "2026-12-05T15:00:00-06:00",
-      "end": "2026-12-05T19:00:00-06:00"
-    },
-    {
       "id": "53d961b6adb6",
       "title": "Rare Groove",
       "start": "2026-12-06T15:30:00-06:00",

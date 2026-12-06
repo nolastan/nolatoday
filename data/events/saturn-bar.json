@@ -2,13 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "3a935a465c50",
-      "title": "New Orleans Punk Weekend Vol. 2",
-      "start": "2026-12-05T21:00:00-06:00",
-      "end": "2026-12-06T03:00:00-06:00",
-      "url": "https://dice.fm/event/6af9f13a4b817300010e0fab"
-    },
-    {
       "id": "3b17c21a194b",
       "title": "Braizilian Night with Lapis",
       "start": "2026-12-06T21:00:00-06:00",

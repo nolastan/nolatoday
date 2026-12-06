@@ -2,12 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "55f9b15fb8ec",
-      "title": "Gavin Eckler Organ Trio",
-      "start": "2026-12-05T20:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/gavin-eckler-organ-trio-1"
-    },
-    {
       "id": "82085732edab",
       "title": "Melvin Funkensteins Hannukah Funkstravaganza",
       "start": "2026-12-05T23:00:00-06:00",

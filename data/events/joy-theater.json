@@ -2,13 +2,6 @@
   "venue": "joy-theater",
   "events": [
     {
-      "id": "d20ecad3d932",
-      "title": "Kitchen Dwellers (Billy Strings After-Party)",
-      "start": "2026-12-05",
-      "allDay": true,
-      "url": "https://thejoytheater.com/event/kitchen-dwellers-billy-strings-after-party-2/"
-    },
-    {
       "id": "1b096b52d93b",
       "title": "Nutcracker Erotique",
       "start": "2026-12-18",

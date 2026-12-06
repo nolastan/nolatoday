@@ -1,15 +1,7 @@
 {
   "vendor": "hatch-and-harvest",
-  "scrapedAt": "2026-12-05T14:44:12.202-06:00",
+  "scrapedAt": "2026-12-06T01:53:08.933-06:00",
   "events": [
-    {
-      "place": "miel-brewery",
-      "title": "Hatch+Harvest @ Miel Brewery",
-      "start": "2026-12-05T12:00:00-06:00",
-      "end": "2026-12-05T18:00:00-06:00",
-      "allDay": false,
-      "url": "https://hatchandharvest.net/"
-    },
     {
       "place": "miel-brewery",
       "title": "Hatch+Harvest @ Miel Brewery",

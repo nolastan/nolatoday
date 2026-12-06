@@ -36,36 +36,36 @@
     ],
     "30-90": [
       {
-        "id": "eed41fa25f2e",
-        "title": "Deltaphonic",
-        "start": "2026-12-04T23:00:00-06:00"
+        "id": "96b0d88fe0d3",
+        "title": "The Soulcial Club",
+        "start": "2026-12-05T23:00:00-06:00"
       },
       {
-        "id": "77fcc71c4a49",
-        "title": "Half Shell Boogie",
-        "start": "2026-12-04T20:00:00-06:00"
+        "id": "b7138e7fd848",
+        "title": "Hotline",
+        "start": "2026-12-05T20:00:00-06:00"
       },
       {
-        "id": "169cc536b269",
-        "title": "Sean Hobbes + The Hi Res",
-        "start": "2026-12-04T17:00:00-06:00"
+        "id": "1e170c28752d",
+        "title": "Scotty Yost & The Most",
+        "start": "2026-12-05T17:00:00-06:00"
       }
     ],
     "bacchanal": [
       {
+        "id": "0329c0060bde",
+        "title": "Pete Olynciw",
+        "start": "2026-12-05T19:00:00-06:00"
+      },
+      {
+        "id": "9f02b89394f2",
+        "title": "Miles Berry",
+        "start": "2026-12-05T13:00:00-06:00"
+      },
+      {
         "id": "3d507d74fc7b",
         "title": "Willie Green",
         "start": "2026-12-04T19:00:00-06:00"
-      },
-      {
-        "id": "14f597540008",
-        "title": "David Sigler",
-        "start": "2026-12-04T13:00:00-06:00"
-      },
-      {
-        "id": "fb947d716098",
-        "title": "Raphael Bas",
-        "start": "2026-12-03T18:00:00-06:00"
       }
     ],
     "balcony-music-club": [
@@ -87,19 +87,19 @@
     ],
     "bamboulas": [
       {
-        "id": "1bb1a389278e",
-        "title": "KAT KILEY EXPERIENCE",
-        "start": "2026-12-04T22:00:00-06:00"
+        "id": "db01f0b6a096",
+        "title": "DANA ABBOTT",
+        "start": "2026-12-05T22:00:00-06:00"
       },
       {
-        "id": "ad96ef2c1671",
-        "title": "LES GETREX AND CREOLE COOKIN'",
-        "start": "2026-12-04T18:30:00-06:00"
+        "id": "e63867212c33",
+        "title": "JOHNNY MASTRO BLUES",
+        "start": "2026-12-05T18:30:00-06:00"
       },
       {
-        "id": "57b3d04dc7b0",
-        "title": "FELIPE ANTONIO QUARTETO",
-        "start": "2026-12-04T14:15:00-06:00"
+        "id": "04814d36ee3a",
+        "title": "james mCclaskey & the rhythm band",
+        "start": "2026-12-05T13:30:00-06:00"
       }
     ],
     "banks-street-bar": [
@@ -121,6 +121,11 @@
     ],
     "bar-redux": [
       {
+        "id": "7c32eeb1550f",
+        "title": "Dirty Rotten Snake In The Grass, Stumps Duh Clown",
+        "start": "2026-12-05T21:00:00-06:00"
+      },
+      {
         "id": "f6f08601ed49",
         "title": "Stumps Birthday Bash",
         "start": "2026-12-03T20:00:00-06:00"
@@ -129,14 +134,14 @@
         "id": "6dab387bdfde",
         "title": "Grannia Griffith, Rosemary Wells",
         "start": "2026-11-29T21:00:00-06:00"
-      },
-      {
-        "id": "f899b33cdf26",
-        "title": "DJ Johnny Vista",
-        "start": "2026-11-28T21:00:00-06:00"
       }
     ],
     "bjs": [
+      {
+        "id": "44080faa8d2b",
+        "title": "Klezmer Allstars",
+        "start": "2026-12-05T21:00:00-06:00"
+      },
       {
         "id": "1108f6c0efb0",
         "title": "Ronnie, Dummy Plug, Avian TV",
@@ -146,32 +151,31 @@
         "id": "c520444e5beb",
         "title": "Sally Baby's Silver Dollars",
         "start": "2026-12-03T21:30:00-06:00"
-      },
-      {
-        "id": "e678a202603f",
-        "title": "Soft Opening",
-        "start": "2026-12-02",
-        "allDay": true
       }
     ],
     "blue-nile": [
       {
+        "id": "5f8f5147675a",
+        "title": "AFROBEAT NOLA",
+        "start": "2026-12-05T22:00:00-06:00"
+      },
+      {
+        "id": "e79b9b850ab3",
+        "title": "The Caesar Brothers' FunkBox",
+        "start": "2026-12-05T19:30:00-06:00"
+      },
+      {
         "id": "586e3f415385",
         "title": "DJ FTK",
         "start": "2026-12-04T22:00:00-06:00"
-      },
-      {
-        "id": "5956a23e6a2e",
-        "title": "Kermit Ruffins & The BBQ Swingers",
-        "start": "2026-12-04T22:00:00-06:00"
-      },
-      {
-        "id": "f22d71271bd2",
-        "title": "Reggae Night with DJ T-Roy (Balcony Room)",
-        "start": "2026-12-03T23:00:00-06:00"
       }
     ],
     "bontemps": [
+      {
+        "id": "5b69a61437ab",
+        "title": "Hash Cabbage",
+        "start": "2026-12-05T23:00:00-06:00"
+      },
       {
         "id": "560b10b07622",
         "title": "Basch Jernigan",
@@ -181,11 +185,6 @@
         "id": "72ebb72b125a",
         "title": "The Soul Rebels",
         "start": "2026-12-03T23:00:00-06:00"
-      },
-      {
-        "id": "5083fef2836f",
-        "title": "Wednesday Late Night Funbox Karaoke",
-        "start": "2026-12-02T22:00:00-06:00"
       }
     ],
     "bud-rips": [
@@ -197,6 +196,11 @@
     ],
     "buffa-s": [
       {
+        "id": "0ca253d82010",
+        "title": "Daniel Louis",
+        "start": "2026-12-05T20:00:00-06:00"
+      },
+      {
         "id": "37ad39c684d8",
         "title": "T Marie & Bayou Juju",
         "start": "2026-12-04T20:00:00-06:00"
@@ -205,11 +209,6 @@
         "id": "c5234134b844",
         "title": "Tom McDermott w/ Aurora Nealand",
         "start": "2026-12-03T20:00:00-06:00"
-      },
-      {
-        "id": "6b8172bad542",
-        "title": "Dylan James",
-        "start": "2026-12-02T19:00:00-06:00"
       }
     ],
     "cafe-istanbul": [
@@ -231,6 +230,11 @@
     ],
     "cafe-negril": [
       {
+        "id": "d1f566a5b7df",
+        "title": "The Rumpshakers",
+        "start": "2026-12-05T13:30:00-06:00"
+      },
+      {
         "id": "034433d27eb8",
         "title": "Jon Ridnell's Blackdog",
         "start": "2026-12-04T14:30:00-06:00"
@@ -239,14 +243,14 @@
         "id": "0defc1aa37e6",
         "title": "Preach & Righteous Wrong Reggae Band",
         "start": "2026-11-29T12:00:00-06:00"
-      },
-      {
-        "id": "43bf9ecb806e",
-        "title": "Ado Soul & The Tribe",
-        "start": "2026-11-26T20:00:00-06:00"
       }
     ],
     "carrollton-station": [
+      {
+        "id": "0956505d0bf9",
+        "title": "The Desert Nudes, Canción Franklin, The Asylum Chorus",
+        "start": "2026-12-05T20:00:00-06:00"
+      },
       {
         "id": "e0df3f4b5ce0",
         "title": "Dead Magnolia String Band",
@@ -256,11 +260,6 @@
         "id": "a39a1a78c10a",
         "title": "Mahmoud Chouki, Martin Masakowski",
         "start": "2026-12-03T20:00:00-06:00"
-      },
-      {
-        "id": "11f924e013d1",
-        "title": "Meryl Zimmerman & Friends",
-        "start": "2026-11-30T22:00:00-06:00"
       }
     ],
     "chickie-wah-wah": [
@@ -306,39 +305,44 @@
     ],
     "dba": [
       {
-        "id": "e686cb2bdf0e",
-        "title": "The Soul Rebels",
-        "start": "2026-12-04T22:00:00-06:00"
+        "id": "9cb2195de35d",
+        "title": "Zena Moses & Rue Fiya Allstars",
+        "start": "2026-12-05T21:30:00-06:00"
       },
       {
-        "id": "78ad802f1d66",
-        "title": "Michael Watson & The Alchemy",
-        "start": "2026-12-04T18:00:00-06:00"
+        "id": "997f07d97076",
+        "title": "Kortana",
+        "start": "2026-12-05T18:00:00-06:00"
       },
       {
-        "id": "93bdfbf955d5",
-        "title": "Vegas Cola Band",
-        "start": "2026-12-03T21:00:00-06:00"
+        "id": "feccca8805ff",
+        "title": "Young Lion Showcase",
+        "start": "2026-12-05T14:30:00-06:00"
       }
     ],
     "domino": [
       {
+        "id": "9b3f03355c8b",
+        "title": "Riverspell, Goodship Zoomst",
+        "start": "2026-12-05T23:00:00-06:00"
+      },
+      {
+        "id": "01770776a440",
+        "title": "Ciara Elise, Lizette C.L, Girlblonde",
+        "start": "2026-12-05T18:30:00-06:00"
+      },
+      {
         "id": "485b5cb8ef83",
         "title": "Diz Ko, DJ Krewe, Mr. Lonely Who",
         "start": "2026-12-04T23:30:00-06:00"
-      },
-      {
-        "id": "30e72cb3dd56",
-        "title": "Sam Vega, Fen Magus, Ben Bipolaroid",
-        "start": "2026-12-04T20:00:00-06:00"
-      },
-      {
-        "id": "274e51016ebe",
-        "title": "Naada, Pleasure Bay, Mystery DJ",
-        "start": "2026-12-03T22:00:00-06:00"
       }
     ],
     "dos-jefes": [
+      {
+        "id": "4582dcd017c4",
+        "title": "Sunpie & the La. Sunspots",
+        "start": "2026-12-05T22:00:00-06:00"
+      },
       {
         "id": "62ac7282a8b6",
         "title": "The Afrodiziac's Jazz",
@@ -348,11 +352,6 @@
         "id": "f99e0bb0d933",
         "title": "DALE SPALDING & TOM HOOK",
         "start": "2026-12-03T20:30:00-06:00"
-      },
-      {
-        "id": "90303c3cb391",
-        "title": "Kris Tokarski",
-        "start": "2026-12-02T20:30:00-06:00"
       }
     ],
     "fillmore-new-orleans": [
@@ -391,6 +390,11 @@
     ],
     "hi-ho": [
       {
+        "id": "de423bdad73c",
+        "title": "Emo E Birthday Bash Featuring: Karaoke By Trent, Superbloom, Emo E, Stef’s Buttons Pop Up",
+        "start": "2026-12-05T20:00:00-06:00"
+      },
+      {
         "id": "803885d0abe0",
         "title": "Well Played Sounds by Spin Griffey",
         "start": "2026-12-04T22:00:00-06:00"
@@ -399,11 +403,6 @@
         "id": "9142df213c9d",
         "title": "If Only Wednesdays",
         "start": "2026-12-02T21:00:00-06:00"
-      },
-      {
-        "id": "24dc2db45a9d",
-        "title": "No Skips - DJ Kelly Green",
-        "start": "2026-11-28T22:00:00-06:00"
       }
     ],
     "house-of-blues": [
@@ -442,6 +441,12 @@
     ],
     "joy-theater": [
       {
+        "id": "d20ecad3d932",
+        "title": "Kitchen Dwellers (Billy Strings After-Party)",
+        "start": "2026-12-05",
+        "allDay": true
+      },
+      {
         "id": "d0ab7a92b526",
         "title": "Kitchen Dwellers (Billy Strings After-Party)",
         "start": "2026-12-04",
@@ -451,12 +456,6 @@
         "id": "9f4205cbad23",
         "title": "Boogie T",
         "start": "2026-11-28",
-        "allDay": true
-      },
-      {
-        "id": "7d340799c797",
-        "title": "Kurt Vile & the Violators",
-        "start": "2026-11-18",
         "allDay": true
       }
     ],
@@ -496,19 +495,19 @@
     ],
     "maple-leaf-bar": [
       {
+        "id": "82085732edab",
+        "title": "Melvin Funkensteins Hannukah Funkstravaganza",
+        "start": "2026-12-05T23:00:00-06:00"
+      },
+      {
+        "id": "55f9b15fb8ec",
+        "title": "Gavin Eckler Organ Trio",
+        "start": "2026-12-05T20:00:00-06:00"
+      },
+      {
         "id": "ece9a6dc2583",
         "title": "Pollo Asado",
         "start": "2026-12-04T22:00:00-06:00"
-      },
-      {
-        "id": "1383b907863b",
-        "title": "Meow Funk",
-        "start": "2026-12-04T20:00:00-06:00"
-      },
-      {
-        "id": "d0a77223f20c",
-        "title": "Johnny Vidacovich Trio Ft. Lex Warhawsky & Brad Walker",
-        "start": "2026-12-03T20:00:00-06:00"
       }
     ],
     "marigny-brasserie": [
@@ -530,6 +529,11 @@
     ],
     "marigny-opera-house": [
       {
+        "id": "a8ae810d3848",
+        "title": "Marigny Opera Ballet 2026-2027 Encore Subscription",
+        "start": "2026-12-05T12:00:00-06:00"
+      },
+      {
         "id": "44a233af9b8e",
         "title": "Dane Harter Group",
         "start": "2026-12-04T20:00:00-06:00"
@@ -538,11 +542,6 @@
         "id": "980c84360a54",
         "title": "Marigny Opera Ballet 2026-2027 Encore Subscription",
         "start": "2026-12-04T12:00:00-06:00"
-      },
-      {
-        "id": "80c37909e3f7",
-        "title": "NEW ORLEANS IN HARMONY; A HOLIDAY CELEBRATION OF VOCAL MUSIC – NOLA VOX",
-        "start": "2026-12-03T19:30:00-06:00"
       }
     ],
     "neutral-ground-coffee-house": [
@@ -581,6 +580,11 @@
     ],
     "new-orleans-jazz-museum": [
       {
+        "id": "8d84944b5d4c",
+        "title": "Improvisations Gala 2026: The Coolest Night in New Orleans",
+        "start": "2026-12-05T19:00:00-06:00"
+      },
+      {
         "id": "f3d3c5ca4de5",
         "title": "Jazz Foundation of America presents: David Torkanowsky and Ricardo Pascal",
         "start": "2026-12-02T14:00:00-06:00"
@@ -589,31 +593,31 @@
         "id": "8adcecbb6916",
         "title": "YALA Baby Artsplay!™ Workshop: Express Yourself!",
         "start": "2026-11-22T10:30:00-06:00"
-      },
-      {
-        "id": "e777425a347f",
-        "title": "Friends of the Cabildo Concert Series Present The Walrus - New Orleans Beatles Tribute SOLD OUT",
-        "start": "2026-11-20T19:00:00-06:00"
       }
     ],
     "nola-brewing": [
       {
+        "id": "74a408e15eea",
+        "title": "Doctor Lo Faber & Friends Featuring Rurik Nunan & More",
+        "start": "2026-12-05T19:00:00-06:00"
+      },
+      {
+        "id": "fc7d47a3007b",
+        "title": "Mystery Meat",
+        "start": "2026-12-05T15:00:00-06:00"
+      },
+      {
         "id": "b8ee8873a176",
         "title": "Alex McMurray Band",
         "start": "2026-12-04T19:00:00-06:00"
-      },
-      {
-        "id": "e751d5ef0502",
-        "title": "NOLA Dukes Showcase",
-        "start": "2026-12-01T19:00:00-06:00"
-      },
-      {
-        "id": "b7daf42764f9",
-        "title": "The Bluegrass Pickin' Party",
-        "start": "2026-11-30T19:00:00-06:00"
       }
     ],
     "okay-bar": [
+      {
+        "id": "46c3dad0baad",
+        "title": "Sick Thoughts, Citric Dummies, Wesley and the Boys, Shrines, A Broken Dream, DJ Wax Casket",
+        "start": "2026-12-05T16:00:00-06:00"
+      },
       {
         "id": "3e88c4236f8e",
         "title": "Dawn Riding, Grape Candy Cherry, Meredith Edgar",
@@ -623,11 +627,6 @@
         "id": "beebca8d02fe",
         "title": "Gold Connections, Alejandro Skalany, Evie Richard",
         "start": "2026-12-03T20:00:00-06:00"
-      },
-      {
-        "id": "926e66b2bfac",
-        "title": "Upward Spiral",
-        "start": "2026-11-30T20:00:00-06:00"
       }
     ],
     "orpheum-theater": [
@@ -649,6 +648,11 @@
     ],
     "poor-boys-bar": [
       {
+        "id": "87adf6cede57",
+        "title": "The Ghetto Children, Tokidokihoe, Lord Chilla, Geno",
+        "start": "2026-12-05T23:00:00-06:00"
+      },
+      {
         "id": "f7918c835caf",
         "title": "Satanista",
         "start": "2026-12-03T22:00:00-06:00"
@@ -657,31 +661,31 @@
         "id": "2b602dd3c18c",
         "title": "Kilo Bauud, Negrolith, Legatron Prime, Bee Th3 Artist, Calvin Dunn",
         "start": "2026-11-28T22:00:00-06:00"
-      },
-      {
-        "id": "e906f80e9e9d",
-        "title": "Tymonie, Baby Daddy, Sweetness, Say Trell",
-        "start": "2026-11-27T23:00:00-06:00"
       }
     ],
     "preservation-hall": [
       {
+        "id": "00d3ce48943c",
+        "title": "Preservation All-Stars ft. Shannon Powell",
+        "start": "2026-12-05T17:00:00-06:00"
+      },
+      {
+        "id": "7ecf6bcd43a1",
+        "title": "Wendell Brunious and the Preservation Hall Legacy Band",
+        "start": "2026-12-05T14:30:00-06:00"
+      },
+      {
         "id": "6b53bf4d8763",
         "title": "Preservation All-Stars ft. Andrew Baham",
         "start": "2026-12-04T17:00:00-06:00"
-      },
-      {
-        "id": "fd0b190d500c",
-        "title": "Preservation All-Stars ft. Wendell Brunious",
-        "start": "2026-12-03T17:00:00-06:00"
-      },
-      {
-        "id": "803d8665e21c",
-        "title": "Preservation All-Stars ft Doyle Cooper",
-        "start": "2026-12-02T17:00:00-06:00"
       }
     ],
     "republic-nola": [
+      {
+        "id": "08341df14f5c",
+        "title": "GREY 5NIGHT",
+        "start": "2026-12-05T23:00:00-06:00"
+      },
       {
         "id": "4ddc5fb7eb6b",
         "title": "REWIND: REPUBLIC'S HISTORY",
@@ -691,14 +695,14 @@
         "id": "e97a15d4eb53",
         "title": "Ravenscoon",
         "start": "2026-11-25T22:00:00-06:00"
-      },
-      {
-        "id": "99f859bea616",
-        "title": "Emo Night: AN EMO THANKSGIVING",
-        "start": "2026-11-21T23:00:00-06:00"
       }
     ],
     "rock-n-bowl": [
+      {
+        "id": "666a7886a11e",
+        "title": "Troy Marks & No Idea",
+        "start": "2026-12-05T20:30:00-06:00"
+      },
       {
         "id": "a7a286956164",
         "title": "The Wiseguys",
@@ -708,14 +712,14 @@
         "id": "6e7d6ff58cb8",
         "title": "Latin Night with DJ Nayo",
         "start": "2026-12-01T19:00:00-06:00"
-      },
-      {
-        "id": "2783e65d3865",
-        "title": "Rock, Ride & Rescue with Bag of Donuts",
-        "start": "2026-11-28T20:30:00-06:00"
       }
     ],
     "saenger-theatre": [
+      {
+        "id": "935214b4fd62",
+        "title": "Lauren Daigle",
+        "start": "2026-12-05T19:30:00-06:00"
+      },
       {
         "id": "1ca7adc7b2b2",
         "title": "Billy Strings",
@@ -725,14 +729,14 @@
         "id": "e3353fea1dc9",
         "title": "Jodeci - 35th Anniversary Tour of Forever My Lady",
         "start": "2026-12-02T19:30:00-06:00"
-      },
-      {
-        "id": "a1d287d9dbd1",
-        "title": "Ali Siddiq",
-        "start": "2026-11-29T18:00:00-06:00"
       }
     ],
     "santos-bar": [
+      {
+        "id": "5d1880d9f5a0",
+        "title": "RESURRECTION GOTH NIGHT",
+        "start": "2026-12-05T22:00:00-06:00"
+      },
       {
         "id": "e23f8ee5e07e",
         "title": "NEW ORLEANS PUNK WEEKEND #2 featuring LA CHAT",
@@ -742,14 +746,14 @@
         "id": "33ffc8dc42a6",
         "title": "BLACK MASS KARAOKE with KJ*EJ",
         "start": "2026-11-30T20:00:00-06:00"
-      },
-      {
-        "id": "aa56ade3e710",
-        "title": "RAVE! BOTH FLOORS!",
-        "start": "2026-11-27T21:00:00-06:00"
       }
     ],
     "saturn-bar": [
+      {
+        "id": "3a935a465c50",
+        "title": "New Orleans Punk Weekend Vol. 2",
+        "start": "2026-12-05T21:00:00-06:00"
+      },
       {
         "id": "45b9a022f242",
         "title": "Yeah You Rite! Karaoke with Nicky Diamond",
@@ -759,14 +763,14 @@
         "id": "d0e48d89cd29",
         "title": "Wolves Don't Bark, dandelioness, Mira Lazuli",
         "start": "2026-12-02T21:00:00-06:00"
-      },
-      {
-        "id": "43222cca41dd",
-        "title": "MIDNIGHT MATSURI w/ Sana, Phlegm, Heelturn, & more",
-        "start": "2026-11-28T22:00:00-06:00"
       }
     ],
     "siberia": [
+      {
+        "id": "1acca5687dc7",
+        "title": "BOYFRIEND (Night Two)",
+        "start": "2026-12-05T21:00:00-06:00"
+      },
       {
         "id": "fcede82d23d3",
         "title": "BOYFRIEND (Night One)",
@@ -776,14 +780,14 @@
         "id": "57469243d51a",
         "title": "Stripper Funeral with Natrill Dizaster, No/Bodies, and Age Of Ouroboros",
         "start": "2026-12-03T21:00:00-06:00"
-      },
-      {
-        "id": "34f82ffb867c",
-        "title": "Taylor Mroski with Izzy Chase and Autumn Dominguez",
-        "start": "2026-12-01T21:00:00-06:00"
       }
     ],
     "sidneys-saloon": [
+      {
+        "id": "4ac5de52ad41",
+        "title": "PAPRIKA / ZERO SUM / ALL THE COLORS OF THE DARK / ATOMIC PREY / MEAN HABIT / DJ SAILOR HANK",
+        "start": "2026-12-05T23:45:00-06:00"
+      },
       {
         "id": "cd7e5c414536",
         "title": "PUNK WEEKEND VOL 2",
@@ -793,11 +797,6 @@
         "id": "4658b2da4e35",
         "title": "TRICKY YOUTH / DECIDE TODAY / THEFT / CORNHUSK DOLL",
         "start": "2026-11-23T21:00:00-06:00"
-      },
-      {
-        "id": "e8e41a9806ac",
-        "title": "COMMANDER AGARES (Fin) North American Tour 2026 New Orleans",
-        "start": "2026-11-18T21:00:00-06:00"
       }
     ],
     "snug-harbor": [
@@ -848,22 +847,27 @@
     ],
     "the-allways-lounge": [
       {
-        "id": "0fbe93610417",
-        "title": "Pearl of the Marigny: Burlesque, Drag & Variety Cabaret",
-        "start": "2026-12-04T23:00:00-06:00"
+        "id": "639d3927dc7f",
+        "title": "Secrets : Drag & Burlesque",
+        "start": "2026-12-05T23:00:00-06:00"
       },
       {
-        "id": "55be52a36904",
-        "title": "Nouvelle Follies: Parisian Glamour Meets Underworld Burlesque",
-        "start": "2026-12-04T22:30:00-06:00"
+        "id": "2ce0200adbb3",
+        "title": "Christmas Evil: A Spooky Slutty Holigay Cabaret!",
+        "start": "2026-12-05T22:30:00-06:00"
       },
       {
-        "id": "d187070deab7",
-        "title": "Bayou Blues Burlesque",
-        "start": "2026-12-04T20:00:00-06:00"
+        "id": "3fce09ff6b6a",
+        "title": "The New Orleans High Society (live jazz & burlesque)",
+        "start": "2026-12-05T20:00:00-06:00"
       }
     ],
     "the-blue-crab": [
+      {
+        "id": "2e61bc8e2b7c",
+        "title": "Rock & Soul",
+        "start": "2026-12-05T15:00:00-06:00"
+      },
       {
         "id": "da0b329ba1af",
         "title": "Redline",
@@ -873,31 +877,31 @@
         "id": "91d65f653f81",
         "title": "Rare Groove",
         "start": "2026-11-29T15:30:00-06:00"
-      },
-      {
-        "id": "d1d35d83ba8d",
-        "title": "Monster Crawfish",
-        "start": "2026-11-28T15:00:00-06:00"
       }
     ],
     "the-broadside": [
       {
+        "id": "0b9187b76afe",
+        "title": "Iceman Special - LATE SHOW",
+        "start": "2026-12-05T23:30:00-06:00"
+      },
+      {
+        "id": "a84b6381ec68",
+        "title": "HollyRock",
+        "start": "2026-12-05T20:00:00-06:00"
+      },
+      {
         "id": "9817c4a534e5",
         "title": "The Soul Rebels",
         "start": "2026-11-28T19:00:00-06:00"
-      },
-      {
-        "id": "ba03d01f37ad",
-        "title": "Big In The 90's",
-        "start": "2026-11-27T20:00:00-06:00"
-      },
-      {
-        "id": "9ebfaa22a913",
-        "title": "Thanksgiving with The Iguanas!",
-        "start": "2026-11-25T17:00:00-06:00"
       }
     ],
     "the-carousel-bar-lounge": [
+      {
+        "id": "37beed021169",
+        "title": "LENA PRIMA & BAND",
+        "start": "2026-12-05T21:00:00-06:00"
+      },
       {
         "id": "3dcb705e655d",
         "title": "NAYO JONES EXPERIENCE",
@@ -907,11 +911,6 @@
         "id": "b257f20e2bd6",
         "title": "ROYAL CARAVAN BRASS BAND",
         "start": "2026-12-04T12:30:00-06:00"
-      },
-      {
-        "id": "a415c8d7d014",
-        "title": "LENA PRIMA & BAND",
-        "start": "2026-12-03T21:00:00-06:00"
       }
     ],
     "the-columns": [
@@ -933,6 +932,11 @@
     ],
     "the-jazz-playhouse": [
       {
+        "id": "00149237f9ea",
+        "title": "The Nayo Jones Experience at The Jazz Playhouse",
+        "start": "2026-12-05T20:00:00-06:00"
+      },
+      {
         "id": "bc210e49e3d5",
         "title": "Trixie Minx's 'Tease the Season' Burlesque Ballroom at The Jazz Playhouse feat. Vocals by Romy Kaye",
         "start": "2026-12-04T20:00:00-06:00"
@@ -941,14 +945,14 @@
         "id": "cb7403b2c8c8",
         "title": "Brass-A-Holics at The Jazz Playhouse",
         "start": "2026-12-03T19:30:00-06:00"
-      },
-      {
-        "id": "5c325550e135",
-        "title": "Funkin' It Up with Big Sam at the Jazz Playhouse",
-        "start": "2026-12-02T19:30:00-06:00"
       }
     ],
     "the-kingpin": [
+      {
+        "id": "089149b3f884",
+        "title": "James Andrews, Crescent City All Stars",
+        "start": "2026-12-05T16:00:00-06:00"
+      },
       {
         "id": "8c2ca35b54ee",
         "title": "Panorama Land",
@@ -996,22 +1000,27 @@
     ],
     "the-spotted-cat": [
       {
-        "id": "4ec91c922f80",
-        "title": "James Martin Band",
-        "start": "2026-12-04T22:00:00-06:00"
+        "id": "b102d85f74da",
+        "title": "Stella Artois Presents — James Andrews Crescent City All-Stars Band",
+        "start": "2026-12-05T22:00:00-06:00"
       },
       {
-        "id": "ff0321cbdf02",
-        "title": "New Orleans Cottonmouth Kings",
-        "start": "2026-12-04T22:00:00-06:00"
+        "id": "5c6a15c895c0",
+        "title": "Panorama Jazz Band",
+        "start": "2026-12-05T18:00:00-06:00"
       },
       {
-        "id": "1d5ccef73bb7",
-        "title": "Paradise Jazz Band",
-        "start": "2026-12-04T14:00:00-06:00"
+        "id": "ad87ff7d1612",
+        "title": "Twerk Thomson Band",
+        "start": "2026-12-05T14:00:00-06:00"
       }
     ],
     "three-muses": [
+      {
+        "id": "83927403fcf6",
+        "title": "Johanna Rose",
+        "start": "2026-12-05T19:30:00-06:00"
+      },
       {
         "id": "a0012b1f5466",
         "title": "Jelly Roll Stompers",
@@ -1021,14 +1030,14 @@
         "id": "7c38356d1413",
         "title": "Johanna Rose",
         "start": "2026-12-03T19:30:00-06:00"
-      },
-      {
-        "id": "ff69a647314e",
-        "title": "Trombone Charlotte",
-        "start": "2026-11-30T20:00:00-06:00"
       }
     ],
     "tips": [
+      {
+        "id": "23c2978e6cb8",
+        "title": "Body Rock Volume 2 - With Mannie Fresh & DJ Soul Sister",
+        "start": "2026-12-05T21:00:00-06:00"
+      },
       {
         "id": "fa6209edd420",
         "title": "R.I.P. THC (Not if we can help it!) - A FREE SHOW to Protect Freedom and Stop The Ban",
@@ -1038,11 +1047,6 @@
         "id": "fabd73163cbd",
         "title": "Trombone Shorty's Tunes for Toys",
         "start": "2026-12-03T20:00:00-06:00"
-      },
-      {
-        "id": "c6cd1ad5120e",
-        "title": "Shakey Graves",
-        "start": "2026-12-02T20:00:00-06:00"
       }
     ],
     "vaughan-s-lounge": [
