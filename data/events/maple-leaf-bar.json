@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "2a1482eb5187",
-      "title": "Higher Ground",
-      "start": "2026-12-06T20:00:00-06:00",
-      "end": "2026-12-07T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/higher-ground-8"
-    },
-    {
       "id": "ecfb4c3f6473",
       "title": "George Porter Jr. Trio Ft. Chris Adkins (7pm)",
       "start": "2026-12-07T19:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-10T18:00:00-06:00",
       "end": "2026-12-10T19:30:00-06:00",
       "url": "https://www.mapleleafbar.com/events/booker-beyond-joe-krown"
+    },
+    {
+      "id": "f1a6ca916ef6",
+      "title": "Johnny Vidacovich Trio Ft. Joe Ashlar & Will Bernard",
+      "start": "2026-12-10T20:00:00-06:00",
+      "end": "2026-12-11T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/johnny-vidacovich-trio-ft-joe-ashlar-will-bernard"
     }
   ]
 }

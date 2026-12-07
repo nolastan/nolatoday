@@ -2,34 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "2ce0200adbb3",
-      "title": "Christmas Evil: A Spooky Slutty Holigay Cabaret!",
-      "start": "2026-12-05T22:30:00-06:00",
-      "end": "2026-12-06T00:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4647/1796531400000"
-    },
-    {
-      "id": "639d3927dc7f",
-      "title": "Secrets : Drag & Burlesque",
-      "start": "2026-12-05T23:00:00-06:00",
-      "end": "2026-12-06T01:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4209/1796533200000"
-    },
-    {
-      "id": "becdd3b12164",
-      "title": "ZOOMA ZOOMA Louis Prima Tribute (Live band and Burlesque)",
-      "start": "2026-12-06T19:00:00-06:00",
-      "end": "2026-12-06T21:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4463/1796605200000"
-    },
-    {
-      "id": "eaa885ea51c6",
-      "title": "Swing Night (live music & dance lessons)",
-      "start": "2026-12-06T20:00:00-06:00",
-      "end": "2026-12-06T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1860/1796608800000"
-    },
-    {
       "id": "0e27c12f295b",
       "title": "Rocky Horror Striptease Show",
       "start": "2026-12-06T22:30:00-06:00",
@@ -611,8 +583,8 @@
       "url": "https://tockify.com/allwayslounge/detail/4648/1798752600000"
     },
     {
-      "id": "4810b2f784ed",
-      "title": "High Society NYE",
+      "id": "1e0a41902013",
+      "title": "NYE Kickoff with High Society Hour: An evening of live Jazz and Burlesque!",
       "start": "2026-12-31T19:00:00-06:00",
       "end": "2026-12-31T21:00:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4507/1798765200000"
@@ -762,6 +734,13 @@
       "start": "2027-01-07T19:00:00-06:00",
       "end": "2027-01-07T21:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/1768/1799370000000"
+    },
+    {
+      "id": "0bdf3ebefc27",
+      "title": "Luke & Alex Duo",
+      "start": "2027-01-07T19:30:00-06:00",
+      "end": "2027-01-07T21:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4661/1799371800000"
     },
     {
       "id": "48f2fad31c95",
@@ -1170,6 +1149,13 @@
       "url": "https://tockify.com/allwayslounge/detail/4473/1800765000000"
     },
     {
+      "id": "69bf17d46c11",
+      "title": "STATIC SIGNAL Open Mic",
+      "start": "2027-01-24T19:00:00-06:00",
+      "end": "2027-01-24T23:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4662/1800838800000"
+    },
+    {
       "id": "086c47d385f6",
       "title": "Swing Night (live music & dance lessons)",
       "start": "2027-01-24T20:00:00-06:00",
@@ -1378,6 +1364,13 @@
       "start": "2027-02-04T19:00:00-06:00",
       "end": "2027-02-04T21:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/1768/1801789200000"
+    },
+    {
+      "id": "dd552c06b82d",
+      "title": "Luke & Alex Duo",
+      "start": "2027-02-04T19:30:00-06:00",
+      "end": "2027-02-04T21:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4661/1801791000000"
     },
     {
       "id": "3748e341e870",
@@ -1988,6 +1981,13 @@
       "url": "https://tockify.com/allwayslounge/detail/1768/1804208400000"
     },
     {
+      "id": "b60e79f38b77",
+      "title": "Luke & Alex Duo",
+      "start": "2027-03-04T19:30:00-06:00",
+      "end": "2027-03-04T21:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4661/1804210200000"
+    },
+    {
       "id": "8645ff7399ea",
       "title": "CHAOTIC GOOD TIME: THE SELECT-YOUR-OWN-ADVENTURE BURLESQUE & VARIETY SHOW",
       "start": "2027-03-04T22:00:00-06:00",
@@ -2028,6 +2028,41 @@
       "start": "2027-03-05T23:00:00-06:00",
       "end": "2027-03-06T01:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/3694/1804309200000/43"
+    },
+    {
+      "id": "7aba23308d20",
+      "title": "Happy Hour w/ Bri & The Sparkling Diamonds “New Orleans Burlesque”",
+      "start": "2027-03-06T18:00:00-06:00",
+      "end": "2027-03-06T19:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4228/1804377600000"
+    },
+    {
+      "id": "7bbef3e40e24",
+      "title": "Van Ella Bordella (burlesque)",
+      "start": "2027-03-06T19:00:00-06:00",
+      "end": "2027-03-06T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/1997/1804381200000/117"
+    },
+    {
+      "id": "e75680c625af",
+      "title": "The New Orleans High Society (live jazz & burlesque)",
+      "start": "2027-03-06T20:00:00-06:00",
+      "end": "2027-03-06T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3475/1804384800000"
+    },
+    {
+      "id": "e4ad305733a5",
+      "title": "CLASS: A Classic New Orleans Burlesque Show",
+      "start": "2027-03-06T22:30:00-06:00",
+      "end": "2027-03-07T01:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4307/1804393800000/28"
+    },
+    {
+      "id": "b1d95672552f",
+      "title": "The Grand Affair (burlesque/ variety)",
+      "start": "2027-03-06T23:00:00-06:00",
+      "end": "2027-03-07T01:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4658/1804395600000"
     }
   ]
 }

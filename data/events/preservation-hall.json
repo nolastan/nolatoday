@@ -2,18 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "dbc21d298d22",
-      "title": "Leroy Jones and the Preservation Jazz Masters",
-      "start": "2026-12-06T14:30:00-06:00",
-      "url": "https://www.preservationhall.com/events/leroy-jones-and-the-preservation-jazz-masters/"
-    },
-    {
-      "id": "bf849f585419",
-      "title": "Preservation Legacy Band ft. Gregg Stafford",
-      "start": "2026-12-06T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-legacy-band-ft-gregg-stafford/"
-    },
-    {
       "id": "9805d103faf3",
       "title": "Preservation Brass",
       "start": "2026-12-07T17:00:00-06:00",
