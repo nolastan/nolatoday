@@ -1,16 +1,63 @@
 {
   "alex-mcmurray": {
-    "image": "https://i.scdn.co/image/ab67616d0000b27332325c31fd7ca53b8822f710",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0232325c31fd7ca53b8822f710"
+    "image": "https://i.scdn.co/image/ab67616d0000b273498ea3eca6198d8eeeb8fef1",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02498ea3eca6198d8eeeb8fef1"
+  },
+  "amigo-the-devil": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb61442bf003fd4cb1399f1f81",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17861442bf003fd4cb1399f1f81",
+    "spotifyGenres": [
+      "southern gothic",
+      "folk punk",
+      "anti-folk",
+      "alt country"
+    ],
+    "musicbrainzGenres": [
+      "americana",
+      "folk",
+      "alternative country",
+      "dark folk"
+    ]
+  },
+  "andre-lovett-band": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273b0fb613d5808f9986274c037",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02b0fb613d5808f9986274c037"
+  },
+  "aurora-nealand": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb66b97fa90ba10e7b4bf5369c",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17866b97fa90ba10e7b4bf5369c",
+    "spotifyGenres": [
+      "free jazz"
+    ]
+  },
+  "bad-penny-pleasuremakers": {
+    "image": "https://i.scdn.co/image/ab67616d0000b27306e6e2f09b1d80c07096e2d5",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0206e6e2f09b1d80c07096e2d5"
+  },
+  "bag-of-donuts": {
+    "image": "https://i.scdn.co/image/ab67616d0000b27343213a3af71d2b0af379b487",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0243213a3af71d2b0af379b487",
+    "spotifyGenres": [
+      "cajun"
+    ]
+  },
+  "basch-jernigan": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb14227008ba810b88d17d6566",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17814227008ba810b88d17d6566"
   },
   "big-joe-kennedy": {
     "image": "https://i.scdn.co/image/ab67616d0000b273aadf1c1745b52c96a3d93bab",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02aadf1c1745b52c96a3d93bab",
-    "spotifyGenres": [
-      "blues"
-    ]
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02aadf1c1745b52c96a3d93bab"
   },
   "big-sams-funky-nation": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb12e8ec200e7b3a2749a32be9",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17812e8ec200e7b3a2749a32be9",
+    "spotifyGenres": [
+      "brass band",
+      "jazz funk",
+      "funk",
+      "cajun"
+    ],
     "musicbrainzGenres": [
       "funk",
       "jazz",
@@ -27,17 +74,55 @@
       "edm"
     ]
   },
+  "byron-asher": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebaa1e551357fec5aba0e06f24",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178aa1e551357fec5aba0e06f24",
+    "spotifyGenres": [
+      "desi hip hop"
+    ]
+  },
+  "caesar-brothers-funkbox": {
+    "image": "https://i.scdn.co/image/ab67616d0000b27306ba12ab2201db767ea5af53",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0206ba12ab2201db767ea5af53"
+  },
   "charmaine-neville": {
+    "image": "https://i.scdn.co/image/ab67616d0000b2730a76273af6a7cba9a54142cd",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e020a76273af6a7cba9a54142cd",
     "musicbrainzGenres": [
       "jazz"
     ]
   },
+  "cristina-kaminis": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb78cf164e7db162ec4fc5d14d",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17878cf164e7db162ec4fc5d14d"
+  },
+  "davell-crawford": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebd67094336ee96428812def53",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178d67094336ee96428812def53",
+    "spotifyGenres": [
+      "brass band"
+    ]
+  },
   "david-doucet": {
+    "image": "https://i.scdn.co/image/65e59b438d2fcc940622ab44fc891b4eab99f771",
+    "imageSmall": "https://i.scdn.co/image/9e0756ff1fdf866a5ded8647cfa53cc9d978d259",
+    "spotifyGenres": [
+      "cajun",
+      "zydeco"
+    ],
     "musicbrainzGenres": [
       "cajun"
     ]
   },
   "dirty-dozen-brass-band": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb49c83dc5436d05551b8e32f9",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17849c83dc5436d05551b8e32f9",
+    "spotifyGenres": [
+      "brass band",
+      "jam band",
+      "cajun",
+      "zydeco"
+    ],
     "musicbrainzGenres": [
       "jazz",
       "brass band",
@@ -64,12 +149,29 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb004732f2b38c3349047c73db",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178004732f2b38c3349047c73db"
   },
+  "giselle-anguizola": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273d60e3f7d00aa43f92c1a53b7",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02d60e3f7d00aa43f92c1a53b7"
+  },
   "hash-cabbage": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb7019f8efdd81e8727d3a2d97",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f1787019f8efdd81e8727d3a2d97",
+    "spotifyGenres": [
+      "soft pop"
+    ],
     "musicbrainzGenres": [
       "alternative folk",
       "alternative rock",
       "psychedelic rock",
       "rock"
+    ]
+  },
+  "hobo-gadget-junk-band": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebd96dfee62212a60978d0412b",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178d96dfee62212a60978d0412b",
+    "spotifyGenres": [
+      "ragtime",
+      "folk punk"
     ]
   },
   "hot-8-brass-band": {
@@ -98,14 +200,66 @@
       "rock"
     ]
   },
+  "james-mcmurtry": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebcdb24f2ab31c0739c346dacf",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178cdb24f2ab31c0739c346dacf",
+    "spotifyGenres": [
+      "alt country",
+      "americana",
+      "outlaw country",
+      "red dirt"
+    ],
+    "musicbrainzGenres": [
+      "americana",
+      "blues",
+      "folk rock",
+      "rock"
+    ]
+  },
+  "jeff-chaz": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273530c6f6a6b1a433be26711db",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02530c6f6a6b1a433be26711db",
+    "spotifyGenres": [
+      "blues",
+      "blues rock"
+    ]
+  },
+  "john-fohl": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273ca66da01bd2c20e9b68e1835",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02ca66da01bd2c20e9b68e1835",
+    "spotifyGenres": [
+      "modern blues"
+    ]
+  },
   "jon-cleary-and-the-absolute-monster-gentlemen": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebda1bceb9848506a31e161583",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178da1bceb9848506a31e161583",
+    "spotifyGenres": [
+      "jazz funk",
+      "cajun"
+    ],
     "musicbrainzGenres": [
       "blues"
     ]
   },
+  "jumbo-shrimp-jazz-band": {
+    "image": "https://i.scdn.co/image/ab67616d0000b2738ebdd1a8b0c353cc83723f29",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e028ebdd1a8b0c353cc83723f29",
+    "spotifyGenres": [
+      "cajun"
+    ]
+  },
+  "jump-hounds": {
+    "image": "https://i.scdn.co/image/ab67616d0000b2730847d664af3ba65f9cf3c9f5",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e020847d664af3ba65f9cf3c9f5"
+  },
+  "kat-kiley": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb52f499a6a944386163deb440",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17852f499a6a944386163deb440"
+  },
   "kermit-ruffins": {
-    "image": "https://i.scdn.co/image/ab67616d0000b2738f6b5bea93c2bc7122daa0f9",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e028f6b5bea93c2bc7122daa0f9",
+    "image": "https://i.scdn.co/image/ab67616d0000b27318ed6a13b45d60670785cd64",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0218ed6a13b45d60670785cd64",
     "spotifyGenres": [
       "brass band",
       "cajun"
@@ -119,6 +273,28 @@
   "kota-dosa": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb45c08a20be586024e71e64b2",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f17845c08a20be586024e71e64b2"
+  },
+  "kumasi": {
+    "musicbrainzGenres": [
+      "afrobeat"
+    ]
+  },
+  "lakecia-benjamin": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebf3a793003eec558931d843bd",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178f3a793003eec558931d843bd",
+    "spotifyGenres": [
+      "jazz"
+    ],
+    "musicbrainzGenres": [
+      "contemporary jazz",
+      "jazz",
+      "jazz fusion",
+      "jazz-funk"
+    ]
+  },
+  "laura-doyle": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebceb41df407c44c3bc89271d8",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178ceb41df407c44c3bc89271d8"
   },
   "lauren-daigle": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb14db2d3b15632705e2a11357",
@@ -150,6 +326,10 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb56009c94aaa495746dd00a1d",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f17856009c94aaa495746dd00a1d"
   },
+  "margie-perez": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273cf563105d14e50a4bb08766a",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02cf563105d14e50a4bb08766a"
+  },
   "mary-gauthier": {
     "image": "https://i.scdn.co/image/ab6761610000e5ebc6708af5301835351fb813fd",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178c6708af5301835351fb813fd",
@@ -164,10 +344,34 @@
       "folk"
     ]
   },
+  "miss-sophie-lee": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb11f5c8bf47b8591cb01293e1",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17811f5c8bf47b8591cb01293e1",
+    "spotifyGenres": [
+      "swing music"
+    ]
+  },
   "morning-40-federation": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273a92c47647dfffec5a1f43ce8",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02a92c47647dfffec5a1f43ce8",
+    "spotifyGenres": [
+      "cajun"
+    ],
     "musicbrainzGenres": [
       "jazz"
     ]
+  },
+  "nathan-and-the-zydeco-cha-chas": {
+    "image": "https://i.scdn.co/image/ab6772690000c46c1f54ed036daffd945b9ae634",
+    "imageSmall": "https://i.scdn.co/image/ab6772690000bac31f54ed036daffd945b9ae634",
+    "spotifyGenres": [
+      "zydeco",
+      "cajun"
+    ]
+  },
+  "nayo-jones": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebcbff35295b3adf4df3da723e",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178cbff35295b3adf4df3da723e"
   },
   "new-breed-brass-band": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb6033394f82f5ee73f80ecada",
@@ -176,6 +380,56 @@
       "brass band",
       "cajun"
     ]
+  },
+  "new-orleans-rug-cutters": {
+    "image": "https://i.scdn.co/image/ab67616d0000b2733302172f74488ba4f761d644",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e023302172f74488ba4f761d644"
+  },
+  "next-level-band": {
+    "image": "https://i.scdn.co/image/ab67616d0000b2735f2499c483c1dafe3a73b9ff",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e025f2499c483c1dafe3a73b9ff",
+    "spotifyGenres": [
+      "dub"
+    ]
+  },
+  "noah-young": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebbd57c5b04481261c2211f3fe",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178bd57c5b04481261c2211f3fe",
+    "spotifyGenres": [
+      "funk rock"
+    ]
+  },
+  "panorama-jazz-band": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebe20ea572d6b662f979d391f0",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178e20ea572d6b662f979d391f0",
+    "spotifyGenres": [
+      "brass band"
+    ]
+  },
+  "pat-casey-and-the-new-sound": {
+    "image": "https://i.scdn.co/image/ab67616d0000b2737fac4b86720fa10f4af74b00",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e027fac4b86720fa10f4af74b00"
+  },
+  "paul-sanchez": {
+    "musicbrainzGenres": [
+      "blues",
+      "rock"
+    ]
+  },
+  "pfister-sisters": {
+    "image": "https://i.scdn.co/image/93c2bb420bddda21d4552caae2781744947bf996",
+    "imageSmall": "https://i.scdn.co/image/1ec53b7f862622c6017c3bfbbb508920a20ba17b"
+  },
+  "preservation-brass": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273f86f523876db6208c7318a35",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02f86f523876db6208c7318a35",
+    "spotifyGenres": [
+      "brass band"
+    ]
+  },
+  "rainy-eyes": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb85424d2b952852aed91a8503",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17885424d2b952852aed91a8503"
   },
   "rebirth-brass-band": {
     "image": "https://i.scdn.co/image/0ea485197dec96d671340a52f05e1cc4f99a3d00",
@@ -201,9 +455,24 @@
       "folk"
     ]
   },
+  "sari-jordan": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebe509ccc2ebcffcb7737ffe09",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178e509ccc2ebcffcb7737ffe09",
+    "spotifyGenres": [
+      "bedroom pop",
+      "alternative r&b"
+    ]
+  },
   "sasha-masakowski": {
     "image": "https://i.scdn.co/image/ab6761610000e5ebdfb0175db121bd158592639b",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178dfb0175db121bd158592639b"
+  },
+  "secret-six-jazz-band": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb4986c574d6f3f2da85ac42d7",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f1784986c574d6f3f2da85ac42d7",
+    "spotifyGenres": [
+      "ragtime"
+    ]
   },
   "shotgun-jazz-band": {
     "image": "https://i.scdn.co/image/ab67616d0000b273c600b1d65c15063e50f3f420",
@@ -212,6 +481,10 @@
       "swing music",
       "ragtime"
     ]
+  },
+  "smoking-time-jazz-club": {
+    "image": "https://i.scdn.co/image/ab67616d0000b2734be7e0e890ead4c38e87f3ff",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e024be7e0e890ead4c38e87f3ff"
   },
   "soul-rebels": {
     "image": "https://i.scdn.co/image/ab6761610000e5ebb3a51831210bf818e2238a8a",
@@ -226,11 +499,24 @@
     ]
   },
   "stanton-moore": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb8221f4275ed371ef5fa38052",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f1788221f4275ed371ef5fa38052",
+    "spotifyGenres": [
+      "jazz funk"
+    ],
     "musicbrainzGenres": [
       "jazz fusion",
       "jazz rock",
       "jazz-funk"
     ]
+  },
+  "street-legends-brass-band": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273e3ee567bc2144f210a8be063",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02e3ee567bc2144f210a8be063"
+  },
+  "sweetie-pies-of-new-orleans": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb28957d17076daf46a5e9714c",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17828957d17076daf46a5e9714c"
   },
   "tank-and-the-bangas": {
     "image": "https://i.scdn.co/image/ab6761610000e5ebb86bc662a2f3d09834069c28",
@@ -249,12 +535,29 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb888c820bffcd7421c6f0bc41",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178888c820bffcd7421c6f0bc41"
   },
+  "tom-hook": {
+    "image": "https://i.scdn.co/image/ab67616d0000b273379223d696bb360f3f2203f1",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02379223d696bb360f3f2203f1"
+  },
   "tom-mcdermott": {
+    "image": "https://i.scdn.co/image/8cf17c2f49c77948155b5557db61cdfb5c8ee55b",
+    "imageSmall": "https://i.scdn.co/image/e7f13006ed8b51e9e6b2fd43e2a8164dbbb4dbd2",
+    "spotifyGenres": [
+      "ragtime",
+      "brass band"
+    ],
     "musicbrainzGenres": [
       "jazz"
     ]
   },
   "treme-brass-band": {
+    "image": "https://i.scdn.co/image/ab67616d0000b27341454ed87115432087bb788e",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0241454ed87115432087bb788e",
+    "spotifyGenres": [
+      "brass band",
+      "cajun",
+      "zydeco"
+    ],
     "musicbrainzGenres": [
       "jazz"
     ]
@@ -270,6 +573,13 @@
     "musicbrainzGenres": [
       "dixieland",
       "jazz"
+    ]
+  },
+  "uptown-jazz-orchestra": {
+    "image": "https://i.scdn.co/image/ab67616d0000b2737b49f1db5105553617c3384f",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e027b49f1db5105553617c3384f",
+    "spotifyGenres": [
+      "big band"
     ]
   }
 }
