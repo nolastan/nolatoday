@@ -1,21 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-06",
-      "kind": "music",
-      "time": "15:00",
-      "title": "James McClaskey and the Rhythm Band",
-      "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
-    },
-    {
-      "date": "2026-12-07",
-      "kind": "music",
-      "note": "Red Beans & Blues",
-      "time": "21:00",
-      "title": "Washboard Chaz, Jonathan Freilich",
-      "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
-    },
-    {
       "date": "2026-12-09",
       "kind": "music",
       "time": null,
@@ -166,7 +151,7 @@
       "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
     }
   ],
-  "from": "https://www.instagram.com/p/DgiSIkvBhNv/",
-  "updated": "2026-12-06",
+  "from": "https://www.instagram.com/p/DgiQ0wxhe_J/",
+  "updated": "2026-12-08",
   "venue": "bjs"
 }

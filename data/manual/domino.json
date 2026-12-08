@@ -1,17 +1,8 @@
 {
   "venue": "domino",
-  "updated": "2026-12-06",
-  "from": "https://www.instagram.com/p/DgYUDpfoGrg/",
+  "updated": "2026-12-08",
+  "from": "https://www.instagram.com/p/Dgp8RsPkeKl/",
   "events": [
-    {
-      "date": "2026-12-06",
-      "kind": "music",
-      "note": "Handbag house dance party",
-      "time": "21:00",
-      "title": "Prince Batrick, Vanity Pl8, Churchwiig",
-      "url": "https://www.instagram.com/p/DgI7vWsvFLi/",
-      "price": "$5–$10"
-    },
     {
       "date": "2026-12-10",
       "doors": "20:00",
@@ -21,6 +12,14 @@
       "time": "21:00",
       "title": "Mars God, Social Daze, Petits Choux",
       "url": "https://www.instagram.com/p/DgIfH3-pQvR/"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "dj",
+      "note": "Still Hungry",
+      "time": "22:00",
+      "title": "Rusty Lazer, Chore Boys, QBaby Worldwide",
+      "url": "https://www.instagram.com/p/Dgp8RsPkeKl/"
     },
     {
       "date": "2026-12-12",

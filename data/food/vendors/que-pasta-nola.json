@@ -5,26 +5,17 @@
   "type": "Pop-up",
   "description": "Latin street food pop-up; posts a weekly schedule graphic every Monday, with regular stops at the Crescent City Farmers Market and RBar.",
   "website": "https://quepastanola.com",
-  "from": "https://www.instagram.com/reel/DgdNj3SAsk7/",
-  "updated": "2026-12-05",
+  "from": "https://www.instagram.com/reel/DgqN2jcABcN/",
+  "updated": "2026-12-08",
   "events": [
     {
-      "date": "2026-12-06",
-      "time": null,
-      "place": "rbar",
-      "url": "https://www.instagram.com/reel/DgYkK4sgbw-/",
-      "confirmedOn": "2026-11-30",
-      "basis": "Weekly schedule posted Nov 30",
-      "note": "Saints game"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "08:00",
+      "basis": "Weekly schedule posted Dec 7",
+      "confirmedOn": "2026-12-07",
+      "date": "2026-12-08",
       "end": "12:00",
-      "place": "ccfm-city-park",
-      "url": "https://www.instagram.com/reel/DgYkK4sgbw-/",
-      "confirmedOn": "2026-11-30",
-      "basis": "Weekly schedule posted Nov 30"
+      "place": "the-batture",
+      "time": "08:00",
+      "url": "https://www.instagram.com/reel/DgqN2jcABcN/"
     },
     {
       "basis": "Single-stop announcement posted Dec 2",
@@ -35,6 +26,35 @@
       "place": "rbar",
       "time": "17:00",
       "url": "https://www.instagram.com/reel/DgdNj3SAsk7/"
+    },
+    {
+      "basis": "Weekly schedule posted Dec 7",
+      "confirmedOn": "2026-12-07",
+      "date": "2026-12-12",
+      "end": "16:00",
+      "note": "City Park Holiday Market",
+      "place": "ccfm-city-park",
+      "time": "10:00",
+      "url": "https://www.instagram.com/reel/DgqN2jcABcN/"
+    },
+    {
+      "basis": "Weekly schedule posted Dec 7",
+      "confirmedOn": "2026-12-07",
+      "date": "2026-12-13",
+      "note": "Saints game",
+      "place": "rbar",
+      "time": null,
+      "url": "https://www.instagram.com/reel/DgqN2jcABcN/"
+    },
+    {
+      "basis": "Weekly schedule posted Dec 7",
+      "confirmedOn": "2026-12-07",
+      "date": "2026-12-13",
+      "end": "16:00",
+      "note": "City Park Holiday Market",
+      "place": "ccfm-city-park",
+      "time": "10:00",
+      "url": "https://www.instagram.com/reel/DgqN2jcABcN/"
     }
   ]
 }

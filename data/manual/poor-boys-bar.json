@@ -1,8 +1,16 @@
 {
   "venue": "poor-boys-bar",
-  "updated": "2026-12-06",
-  "from": "https://www.instagram.com/p/DgY6309FbmC/",
+  "updated": "2026-12-08",
+  "from": "https://www.instagram.com/p/Dgqc7B_SBzz/",
   "events": [
+    {
+      "date": "2026-12-10",
+      "end": "03:00",
+      "kind": "dj",
+      "time": "23:00",
+      "title": "NUDE",
+      "url": "https://www.instagram.com/p/Dgqc7B_SBzz/"
+    },
     {
       "date": "2026-12-11",
       "kind": "music",

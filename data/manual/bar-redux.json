@@ -1,7 +1,7 @@
 {
   "venue": "bar-redux",
-  "updated": "2026-12-06",
-  "from": "https://www.instagram.com/p/DgjECNTNofL/",
+  "updated": "2026-12-08",
+  "from": "https://www.instagram.com/p/DgqmpKdBdpd/",
   "events": [
     {
       "date": "2026-12-11",
@@ -10,6 +10,15 @@
       "time": "21:00",
       "title": "Hobo Gadget Junk",
       "url": "https://www.instagram.com/p/DgjD3SsBUxE/"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "dj",
+      "note": "Cumbia Night",
+      "price": "No cover",
+      "time": "22:00",
+      "title": "DJ Vir Uz",
+      "url": "https://www.instagram.com/p/DgqmpKdBdpd/"
     },
     {
       "date": "2026-12-23",

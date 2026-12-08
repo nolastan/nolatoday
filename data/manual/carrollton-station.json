@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-06",
-      "doors": "19:00",
-      "kind": "music",
-      "price": "$10",
-      "time": "20:00",
-      "title": "Lily, Left Hook, The Cicadas",
-      "url": "https://www.instagram.com/p/Df-iCsvICCB/"
-    },
-    {
-      "date": "2026-12-07",
-      "kind": "music",
-      "note": "A night with Meryl Zimmerman & friends; jam follows",
-      "time": "22:00",
-      "title": "Biscuits N' Jam",
-      "url": "https://www.instagram.com/p/DgasMyUjqWC/"
-    },
-    {
       "date": "2026-12-09",
       "kind": "music",
       "note": "Hump Day Happy Hour Show; open mic comedy follows",
@@ -121,6 +104,6 @@
     }
   ],
   "from": "https://www.instagram.com/p/DgasMyUjqWC/",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "venue": "carrollton-station"
 }

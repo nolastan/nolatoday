@@ -9,6 +9,13 @@
   "image": "domino.jpg",
   "aliases": [],
   "sources": [
-    { "type": "manual", "url": "https://www.instagram.com/stclaudedomino/" }
+    {
+      "type": "manual",
+      "url": "https://www.instagram.com/stclaudedomino/",
+      "kinds": [
+        "music",
+        "dj"
+      ]
+    }
   ]
 }

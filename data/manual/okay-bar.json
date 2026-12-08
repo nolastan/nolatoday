@@ -1,15 +1,8 @@
 {
   "venue": "okay-bar",
-  "updated": "2026-12-06",
-  "from": "https://www.instagram.com/p/DggARy5Njg2/",
+  "updated": "2026-12-08",
+  "from": "https://www.instagram.com/p/Dgocg7TNhhq/",
   "events": [
-    {
-      "date": "2026-12-06",
-      "kind": "music",
-      "time": "20:00",
-      "title": "Panoramaland",
-      "url": "https://www.instagram.com/p/DgatuDDlrJt/"
-    },
     {
       "date": "2026-12-12",
       "kind": "music",
@@ -36,6 +29,14 @@
       "time": "20:00",
       "title": "Twin Sugar, Across Phoenix, The Bomb Pulse, DJ Madspinnz",
       "url": "https://www.instagram.com/p/DggARy5Njg2/"
+    },
+    {
+      "date": "2027-01-22",
+      "kind": "music",
+      "price": "$10",
+      "time": "21:00",
+      "title": "Ladyugly, Hard Fun, Punani Tsunami",
+      "url": "https://www.instagram.com/p/Dgocg7TNhhq/"
     },
     {
       "date": "2027-01-30",
