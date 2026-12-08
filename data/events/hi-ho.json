@@ -2,12 +2,6 @@
   "venue": "hi-ho",
   "events": [
     {
-      "id": "cc2a351e61ee",
-      "title": "Locals Night",
-      "start": "2026-12-07T19:00:00-06:00",
-      "end": "2026-12-07T22:00:00-06:00"
-    },
-    {
       "id": "b60c06b074da",
       "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
       "start": "2026-12-08T20:00:00-06:00",
@@ -86,9 +80,9 @@
       "end": "2026-12-29T23:00:00-06:00"
     },
     {
-      "id": "5a9cd7a7738b",
-      "title": "Locals Monday",
-      "start": "2027-01-04T19:30:00-06:00",
+      "id": "e4d85ac96070",
+      "title": "Locals Night",
+      "start": "2027-01-04T19:00:00-06:00",
       "end": "2027-01-04T22:00:00-06:00"
     },
     {
@@ -98,15 +92,21 @@
       "end": "2027-01-05T23:00:00-06:00"
     },
     {
+      "id": "e4692594fb30",
+      "title": "If Only Wednesdays",
+      "start": "2027-01-06T21:00:00-06:00",
+      "end": "2027-01-07T00:00:00-06:00"
+    },
+    {
       "id": "d4f5fc5d1fc8",
       "title": "80s night",
       "start": "2027-01-07T20:00:00-06:00",
       "end": "2027-01-07T23:00:00-06:00"
     },
     {
-      "id": "eff68425dc68",
-      "title": "Locals Monday",
-      "start": "2027-01-11T19:30:00-06:00",
+      "id": "153245b401bf",
+      "title": "Locals Night: Community Old Time Jam - Free Red beans and Rice + Drink Specials",
+      "start": "2027-01-11T19:00:00-06:00",
       "end": "2027-01-11T22:00:00-06:00"
     },
     {
@@ -128,9 +128,9 @@
       "end": "2027-01-15T22:00:00-06:00"
     },
     {
-      "id": "5ee8221f8024",
-      "title": "Locals Monday",
-      "start": "2027-01-18T19:30:00-06:00",
+      "id": "5a51f73b2fdd",
+      "title": "Red Beans and Rhymes - Hip Hop & Producer Night",
+      "start": "2027-01-18T19:00:00-06:00",
       "end": "2027-01-18T22:00:00-06:00"
     },
     {
@@ -140,15 +140,21 @@
       "end": "2027-01-19T23:00:00-06:00"
     },
     {
+      "id": "2d7424fed41c",
+      "title": "If Only Wednesdays",
+      "start": "2027-01-20T21:00:00-06:00",
+      "end": "2027-01-21T00:00:00-06:00"
+    },
+    {
       "id": "8a8756f9f61d",
       "title": "80s night",
       "start": "2027-01-21T20:00:00-06:00",
       "end": "2027-01-21T23:00:00-06:00"
     },
     {
-      "id": "27987ead36bf",
-      "title": "Locals Monday",
-      "start": "2027-01-25T19:30:00-06:00",
+      "id": "913b5a659740",
+      "title": "Locals Night: Community Old Time Jam - Free Red beans and Rice + Drink Specials",
+      "start": "2027-01-25T19:00:00-06:00",
       "end": "2027-01-25T22:00:00-06:00"
     },
     {
@@ -164,9 +170,9 @@
       "end": "2027-01-28T23:00:00-06:00"
     },
     {
-      "id": "28eac97c1b52",
-      "title": "Locals Monday",
-      "start": "2027-02-01T19:30:00-06:00",
+      "id": "b136d3c32fef",
+      "title": "Locals Night",
+      "start": "2027-02-01T19:00:00-06:00",
       "end": "2027-02-01T22:00:00-06:00"
     },
     {
@@ -176,15 +182,21 @@
       "end": "2027-02-02T23:00:00-06:00"
     },
     {
+      "id": "614177baf8ce",
+      "title": "If Only Wednesdays",
+      "start": "2027-02-03T21:00:00-06:00",
+      "end": "2027-02-04T00:00:00-06:00"
+    },
+    {
       "id": "933a4f823b50",
       "title": "80s night",
       "start": "2027-02-04T20:00:00-06:00",
       "end": "2027-02-04T23:00:00-06:00"
     },
     {
-      "id": "0077e645c351",
-      "title": "Locals Monday",
-      "start": "2027-02-08T19:30:00-06:00",
+      "id": "f69694fbe5df",
+      "title": "Locals Night: Community Old Time Jam - Free Red beans and Rice + Drink Specials",
+      "start": "2027-02-08T19:00:00-06:00",
       "end": "2027-02-08T22:00:00-06:00"
     },
     {
@@ -200,9 +212,9 @@
       "end": "2027-02-11T23:00:00-06:00"
     },
     {
-      "id": "9eba6098e190",
-      "title": "Locals Monday",
-      "start": "2027-02-15T19:30:00-06:00",
+      "id": "a883832da872",
+      "title": "Red Beans and Rhymes - Hip Hop & Producer Night",
+      "start": "2027-02-15T19:00:00-06:00",
       "end": "2027-02-15T22:00:00-06:00"
     },
     {
@@ -212,15 +224,21 @@
       "end": "2027-02-16T23:00:00-06:00"
     },
     {
+      "id": "68ea32815962",
+      "title": "If Only Wednesdays",
+      "start": "2027-02-17T21:00:00-06:00",
+      "end": "2027-02-18T00:00:00-06:00"
+    },
+    {
       "id": "99f901b83773",
       "title": "80s night",
       "start": "2027-02-18T20:00:00-06:00",
       "end": "2027-02-18T23:00:00-06:00"
     },
     {
-      "id": "ba38145b0784",
-      "title": "Locals Monday",
-      "start": "2027-02-22T19:30:00-06:00",
+      "id": "1d9568c0a122",
+      "title": "Locals Night: Community Old Time Jam - Free Red beans and Rice + Drink Specials",
+      "start": "2027-02-22T19:00:00-06:00",
       "end": "2027-02-22T22:00:00-06:00"
     },
     {
@@ -236,9 +254,9 @@
       "end": "2027-02-25T23:00:00-06:00"
     },
     {
-      "id": "ab7f15d7efc6",
-      "title": "Locals Monday",
-      "start": "2027-03-01T19:30:00-06:00",
+      "id": "ee2558e9e22c",
+      "title": "Locals Night",
+      "start": "2027-03-01T19:00:00-06:00",
       "end": "2027-03-01T22:00:00-06:00"
     },
     {
@@ -246,6 +264,12 @@
       "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
       "start": "2027-03-02T20:00:00-06:00",
       "end": "2027-03-02T23:00:00-06:00"
+    },
+    {
+      "id": "9f1963987eb3",
+      "title": "If Only Wednesdays",
+      "start": "2027-03-03T21:00:00-06:00",
+      "end": "2027-03-04T00:00:00-06:00"
     },
     {
       "id": "16c768157f3d",

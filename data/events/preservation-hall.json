@@ -2,12 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "9805d103faf3",
-      "title": "Preservation Brass",
-      "start": "2026-12-07T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-brass/"
-    },
-    {
       "id": "01565e9e37fb",
       "title": "Preservation All-Stars ft Aurélien Barnes",
       "start": "2026-12-08T17:00:00-06:00",

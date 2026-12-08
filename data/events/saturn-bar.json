@@ -2,20 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "543a3c016d9e",
-      "title": "Piano Night w BC Coogan",
-      "start": "2026-12-07T20:30:00-06:00",
-      "end": "2026-12-08T00:30:00-06:00",
-      "url": "https://dice.fm/event/6af3baece492660001cbb2f8"
-    },
-    {
-      "id": "09d7060eb4b6",
-      "title": "Baile Ritmo Presents: ¡CUMBIA! with Los Guiros and DJ C'est Funk",
-      "start": "2026-12-08T21:00:00-06:00",
-      "end": "2026-12-09T01:00:00-06:00",
-      "url": "https://dice.fm/event/6ac154f82aefc50001065cd9"
-    },
-    {
       "id": "dca0a8e57f46",
       "title": "Steady Company and Swingin' Doors",
       "start": "2026-12-09T21:00:00-06:00",
@@ -86,6 +72,13 @@
       "url": "https://dice.fm/event/6ac15557f2b2bf00011d05af"
     },
     {
+      "id": "4a5cd8a6e26d",
+      "title": "SOUP with Elliot from Earth and Heelturn",
+      "start": "2026-12-19T22:00:00-06:00",
+      "end": "2026-12-20T02:00:00-06:00",
+      "url": "https://dice.fm/event/6b18362e175d040001623202"
+    },
+    {
       "id": "ecbd52c57a90",
       "title": "Anna Laura Quinn presents Siren~Night",
       "start": "2026-12-20T20:00:00-06:00",
@@ -142,11 +135,46 @@
       "url": "https://dice.fm/event/6b12fc94bc7c9300016aa839"
     },
     {
+      "id": "923d6ab19886",
+      "title": "Jinaki & Co. featuring Kiana Tenille",
+      "start": "2027-01-05T21:00:00-06:00",
+      "end": "2027-01-06T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b1711c7ef956c0001bd58ad"
+    },
+    {
+      "id": "2cf51630002d",
+      "title": "Brookiecita's The Devils",
+      "start": "2027-01-06T22:00:00-06:00",
+      "end": "2027-01-07T02:00:00-06:00",
+      "url": "https://dice.fm/event/6b184597ef0b95000148c9d1"
+    },
+    {
+      "id": "faa368f2c933",
+      "title": "The Bottoms",
+      "start": "2027-01-07T21:00:00-06:00",
+      "end": "2027-01-08T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b1701d159ed130001c95052"
+    },
+    {
+      "id": "8a56ffe7ea77",
+      "title": "Mod Dance Party",
+      "start": "2027-01-09T22:00:00-06:00",
+      "end": "2027-01-10T02:00:00-06:00",
+      "url": "https://dice.fm/event/6b18382052e02e000111e4d3"
+    },
+    {
       "id": "0e5dfa44f0ca",
       "title": "El Jumbotron, Bomb pulse, Brucey, & Bored Shortz",
       "start": "2027-01-10T20:00:00-06:00",
       "end": "2027-01-11T00:00:00-06:00",
       "url": "https://dice.fm/event/6b12fd3882f23b0001a04589"
+    },
+    {
+      "id": "6bd35cd3d735",
+      "title": "Piano Night w BC Coogan",
+      "start": "2027-01-11T20:30:00-06:00",
+      "end": "2027-01-12T00:30:00-06:00",
+      "url": "https://dice.fm/event/6b183867f3bb360001861368"
     },
     {
       "id": "2e993b370f75",
@@ -156,25 +184,32 @@
       "url": "https://dice.fm/event/6b12fd726df7990001e81d06"
     },
     {
+      "id": "7c18c437c8b9",
+      "title": "Parallel Threads and Lotta Grafitti",
+      "start": "2027-01-13T21:00:00-06:00",
+      "end": "2027-01-14T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b184b4052e02e000158f8c8"
+    },
+    {
+      "id": "37d70b756136",
+      "title": "SLAAP Cabaret",
+      "start": "2027-01-15T21:00:00-06:00",
+      "end": "2027-01-16T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b18376eef0b950001b81e28"
+    },
+    {
+      "id": "03d15dff42b4",
+      "title": "Piano Night w BC Coogan",
+      "start": "2027-01-18T20:30:00-06:00",
+      "end": "2027-01-19T00:30:00-06:00",
+      "url": "https://dice.fm/event/6b183e453859080001286f61"
+    },
+    {
       "id": "cb5b0543963d",
       "title": "Ashley Virginia, Leonie Evans, Mira Lazuli",
       "start": "2027-01-19T21:00:00-06:00",
       "end": "2027-01-20T01:00:00-06:00",
       "url": "https://dice.fm/event/6b10936d5e12ec000185c20d"
-    },
-    {
-      "id": "5d781df42137",
-      "title": "gold connections, fiddler's green, the handgrenades",
-      "start": "2027-01-26T21:00:00-06:00",
-      "end": "2027-01-27T01:00:00-06:00",
-      "url": "https://dice.fm/event/6b10946ab8b37100019d92bc"
-    },
-    {
-      "id": "c5a9ff7434ae",
-      "title": "Willi Carlisle: Golden Dragon Buffet Tour",
-      "start": "2027-02-27T21:00:00-06:00",
-      "end": "2027-02-28T01:00:00-06:00",
-      "url": "https://dice.fm/event/6abc8a963c24480001ad06a3"
     }
   ]
 }

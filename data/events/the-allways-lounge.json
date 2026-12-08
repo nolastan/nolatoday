@@ -2,34 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "0e27c12f295b",
-      "title": "Rocky Horror Striptease Show",
-      "start": "2026-12-06T22:30:00-06:00",
-      "end": "2026-12-07T01:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3127/1796617800000/32"
-    },
-    {
-      "id": "04f98207716f",
-      "title": "Betsy Propane Smoke Show (live music & burlesque)",
-      "start": "2026-12-07T19:00:00-06:00",
-      "end": "2026-12-07T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2864/1796691600000"
-    },
-    {
-      "id": "3aa255654e70",
-      "title": "Trixie Minxs' ENCORE Graduate Showcase (burlesque)",
-      "start": "2026-12-07T20:00:00-06:00",
-      "end": "2026-12-07T22:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4582/1796695200000/3"
-    },
-    {
-      "id": "57b95dc2355e",
-      "title": "Almost Naked Karaoke",
-      "start": "2026-12-07T21:30:00-06:00",
-      "end": "2026-12-07T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2269/1796700600000"
-    },
-    {
       "id": "e904d94e2a0c",
       "title": "Sincerely, Fantasy. THE Thing to do in New Orleans’ On A Tuesday! (songs, theatre, sideshow)",
       "start": "2026-12-08T19:00:00-06:00",

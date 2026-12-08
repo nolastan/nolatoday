@@ -2,12 +2,6 @@
   "venue": "buffa-s",
   "events": [
     {
-      "id": "b5b8e0852881",
-      "title": "David Doucet",
-      "start": "2026-12-07T19:00:00-06:00",
-      "url": "https://www.buffasbar.com/events/david-doucet-260712"
-    },
-    {
       "id": "ca37b1f437ce",
       "title": "Christian Coleman and His Band",
       "start": "2026-12-09T19:00:00-06:00",
@@ -156,6 +150,12 @@
       "title": "David Doucet",
       "start": "2027-01-11T19:00:00-06:00",
       "url": "https://www.buffasbar.com/events/david-doucet-271101"
+    },
+    {
+      "id": "89e67dfa570e",
+      "title": "Black Dog",
+      "start": "2027-01-16T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/black-dog-271601"
     },
     {
       "id": "60fae11b7d6a",

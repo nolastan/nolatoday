@@ -2,12 +2,6 @@
   "venue": "blue-nile",
   "events": [
     {
-      "id": "3e239731c037",
-      "title": "Street Legends Brass Band",
-      "start": "2026-12-06T21:00:00-06:00",
-      "url": "https://www.bluenilelive.com/calendar-tickets-/crz3mtnyjlmsdmx-5k75k-9sskg-xd836-nfzjp-5s3kl-wm37a-wlx4f-wjdn2-35tbj-wlykm-kr92g-524mt-w3kb5-4s9t6-rlayb"
-    },
-    {
       "id": "8c96b65aba23",
       "title": "New Breed Brass Band",
       "start": "2026-12-09T21:00:00-06:00",
@@ -179,6 +173,34 @@
       "start": "2027-01-01T22:00:00-06:00",
       "end": "2027-01-02T00:01:00-06:00",
       "url": "https://www.bluenilelive.com/calendar-tickets-/dj-wbr-2026-9xydz-swl8k-tyr68-tyxp9-r5k8y-ldjam"
+    },
+    {
+      "id": "a0d6fe939d9b",
+      "title": "DJ FTK",
+      "start": "2027-01-08T22:00:00-06:00",
+      "end": "2027-01-09T00:01:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/dj-ftk-s2csm-9bx6m-b37nl-2ct9r-9r7rt-4zw3n-6w8e6-5ylkl-32arw-4nx58-wrrle-gp8np-49xx9"
+    },
+    {
+      "id": "4cf8d99ef947",
+      "title": "DJ FTK",
+      "start": "2027-01-15T22:00:00-06:00",
+      "end": "2027-01-16T00:01:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/dj-ftk-s2csm-9bx6m-b37nl-2ct9r-9r7rt-4zw3n-6w8e6-5ylkl-32arw-4nx58-wrrle-gp8np-49xx9-pzfpf"
+    },
+    {
+      "id": "eda35fe6af32",
+      "title": "DJ ChiNola (Balcony Room)",
+      "start": "2027-01-22T22:00:00-06:00",
+      "end": "2027-01-23T00:01:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/dj-chinola-2026-tjtrz-2tswb"
+    },
+    {
+      "id": "4c857e7c0f58",
+      "title": "DJ WestBankRed (Balcony Room)",
+      "start": "2027-01-29T22:00:00-06:00",
+      "end": "2027-01-30T00:01:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/dj-wbr-2026-9xydz-swl8k-tyr68-tyxp9-r5k8y-8kwk6"
     }
   ]
 }
