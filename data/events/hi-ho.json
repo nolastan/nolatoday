@@ -2,16 +2,22 @@
   "venue": "hi-ho",
   "events": [
     {
-      "id": "7a1582412c37",
-      "title": "Locals Monday",
-      "start": "2026-12-07T19:30:00-06:00",
+      "id": "cc2a351e61ee",
+      "title": "Locals Night",
+      "start": "2026-12-07T19:00:00-06:00",
       "end": "2026-12-07T22:00:00-06:00"
     },
     {
-      "id": "50ef81830e88",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2026-12-10T21:00:00-06:00",
-      "end": "2026-12-11T02:00:00-06:00"
+      "id": "b60c06b074da",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2026-12-08T20:00:00-06:00",
+      "end": "2026-12-08T23:00:00-06:00"
+    },
+    {
+      "id": "4d2c8a7973ea",
+      "title": "80s night",
+      "start": "2026-12-10T20:00:00-06:00",
+      "end": "2026-12-10T23:00:00-06:00"
     },
     {
       "id": "13d945da622a",
@@ -26,16 +32,22 @@
       "end": "2026-12-14T22:00:00-06:00"
     },
     {
+      "id": "451d1a6a4212",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2026-12-15T20:00:00-06:00",
+      "end": "2026-12-15T23:00:00-06:00"
+    },
+    {
       "id": "dafd93af19a7",
       "title": "If Only Wednesdays",
       "start": "2026-12-16T21:00:00-06:00",
       "end": "2026-12-17T00:00:00-06:00"
     },
     {
-      "id": "755a2052b5bf",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2026-12-17T21:00:00-06:00",
-      "end": "2026-12-18T02:00:00-06:00"
+      "id": "ca44509e94eb",
+      "title": "80s night",
+      "start": "2026-12-17T20:00:00-06:00",
+      "end": "2026-12-17T23:00:00-06:00"
     },
     {
       "id": "ab832710b6d4",
@@ -50,10 +62,16 @@
       "end": "2026-12-21T22:00:00-06:00"
     },
     {
-      "id": "8c132c602dcf",
-      "title": "Locals Monday",
-      "start": "2026-12-21T19:30:00-06:00",
-      "end": "2026-12-21T22:00:00-06:00"
+      "id": "3190f0aa3b66",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2026-12-22T20:00:00-06:00",
+      "end": "2026-12-22T23:00:00-06:00"
+    },
+    {
+      "id": "98efc8ab36b6",
+      "title": "80s night",
+      "start": "2026-12-24T20:00:00-06:00",
+      "end": "2026-12-24T23:00:00-06:00"
     },
     {
       "id": "097722d6acb3",
@@ -62,10 +80,10 @@
       "end": "2026-12-28T22:00:00-06:00"
     },
     {
-      "id": "11f63111e5df",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2026-12-31T21:00:00-06:00",
-      "end": "2027-01-01T02:00:00-06:00"
+      "id": "79f1df980c41",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2026-12-29T20:00:00-06:00",
+      "end": "2026-12-29T23:00:00-06:00"
     },
     {
       "id": "5a9cd7a7738b",
@@ -74,10 +92,16 @@
       "end": "2027-01-04T22:00:00-06:00"
     },
     {
-      "id": "43603f20b379",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-01-07T21:00:00-06:00",
-      "end": "2027-01-08T02:00:00-06:00"
+      "id": "5711aa8c52be",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-01-05T20:00:00-06:00",
+      "end": "2027-01-05T23:00:00-06:00"
+    },
+    {
+      "id": "d4f5fc5d1fc8",
+      "title": "80s night",
+      "start": "2027-01-07T20:00:00-06:00",
+      "end": "2027-01-07T23:00:00-06:00"
     },
     {
       "id": "eff68425dc68",
@@ -86,10 +110,16 @@
       "end": "2027-01-11T22:00:00-06:00"
     },
     {
-      "id": "5a7a8f1c7372",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-01-14T21:00:00-06:00",
-      "end": "2027-01-15T02:00:00-06:00"
+      "id": "d4b5cb5cd6ea",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-01-12T20:00:00-06:00",
+      "end": "2027-01-12T23:00:00-06:00"
+    },
+    {
+      "id": "e392918c857a",
+      "title": "80s night",
+      "start": "2027-01-14T20:00:00-06:00",
+      "end": "2027-01-14T23:00:00-06:00"
     },
     {
       "id": "56d6468f1a9e",
@@ -104,10 +134,16 @@
       "end": "2027-01-18T22:00:00-06:00"
     },
     {
-      "id": "82edb0a3615d",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-01-21T21:00:00-06:00",
-      "end": "2027-01-22T02:00:00-06:00"
+      "id": "ecb0444d3169",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-01-19T20:00:00-06:00",
+      "end": "2027-01-19T23:00:00-06:00"
+    },
+    {
+      "id": "8a8756f9f61d",
+      "title": "80s night",
+      "start": "2027-01-21T20:00:00-06:00",
+      "end": "2027-01-21T23:00:00-06:00"
     },
     {
       "id": "27987ead36bf",
@@ -116,10 +152,16 @@
       "end": "2027-01-25T22:00:00-06:00"
     },
     {
-      "id": "0a13164c52b5",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-01-28T21:00:00-06:00",
-      "end": "2027-01-29T02:00:00-06:00"
+      "id": "0f7b6e22d21b",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-01-26T20:00:00-06:00",
+      "end": "2027-01-26T23:00:00-06:00"
+    },
+    {
+      "id": "fa854eb33760",
+      "title": "80s night",
+      "start": "2027-01-28T20:00:00-06:00",
+      "end": "2027-01-28T23:00:00-06:00"
     },
     {
       "id": "28eac97c1b52",
@@ -128,10 +170,16 @@
       "end": "2027-02-01T22:00:00-06:00"
     },
     {
-      "id": "150beae67396",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-02-04T21:00:00-06:00",
-      "end": "2027-02-05T02:00:00-06:00"
+      "id": "adf69032534c",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-02-02T20:00:00-06:00",
+      "end": "2027-02-02T23:00:00-06:00"
+    },
+    {
+      "id": "933a4f823b50",
+      "title": "80s night",
+      "start": "2027-02-04T20:00:00-06:00",
+      "end": "2027-02-04T23:00:00-06:00"
     },
     {
       "id": "0077e645c351",
@@ -140,10 +188,16 @@
       "end": "2027-02-08T22:00:00-06:00"
     },
     {
-      "id": "c2cebcff26da",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-02-11T21:00:00-06:00",
-      "end": "2027-02-12T02:00:00-06:00"
+      "id": "1abfc7a92667",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-02-09T20:00:00-06:00",
+      "end": "2027-02-09T23:00:00-06:00"
+    },
+    {
+      "id": "8b618d4b2b7b",
+      "title": "80s night",
+      "start": "2027-02-11T20:00:00-06:00",
+      "end": "2027-02-11T23:00:00-06:00"
     },
     {
       "id": "9eba6098e190",
@@ -152,10 +206,16 @@
       "end": "2027-02-15T22:00:00-06:00"
     },
     {
-      "id": "eadd998f0c75",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-02-18T21:00:00-06:00",
-      "end": "2027-02-19T02:00:00-06:00"
+      "id": "2add20d28af0",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-02-16T20:00:00-06:00",
+      "end": "2027-02-16T23:00:00-06:00"
+    },
+    {
+      "id": "99f901b83773",
+      "title": "80s night",
+      "start": "2027-02-18T20:00:00-06:00",
+      "end": "2027-02-18T23:00:00-06:00"
     },
     {
       "id": "ba38145b0784",
@@ -164,10 +224,16 @@
       "end": "2027-02-22T22:00:00-06:00"
     },
     {
-      "id": "f195ae4ab58e",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-02-25T21:00:00-06:00",
-      "end": "2027-02-26T02:00:00-06:00"
+      "id": "e02f1e08ec25",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-02-23T20:00:00-06:00",
+      "end": "2027-02-23T23:00:00-06:00"
+    },
+    {
+      "id": "e8e30626eae5",
+      "title": "80s night",
+      "start": "2027-02-25T20:00:00-06:00",
+      "end": "2027-02-25T23:00:00-06:00"
     },
     {
       "id": "ab7f15d7efc6",
@@ -176,10 +242,16 @@
       "end": "2027-03-01T22:00:00-06:00"
     },
     {
-      "id": "1dfe1c2f3572",
-      "title": "80's Night with DJ Shane Love",
-      "start": "2027-03-04T21:00:00-06:00",
-      "end": "2027-03-05T02:00:00-06:00"
+      "id": "29b53e1a1328",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-03-02T20:00:00-06:00",
+      "end": "2027-03-02T23:00:00-06:00"
+    },
+    {
+      "id": "16c768157f3d",
+      "title": "80s night",
+      "start": "2027-03-04T20:00:00-06:00",
+      "end": "2027-03-04T23:00:00-06:00"
     }
   ]
 }

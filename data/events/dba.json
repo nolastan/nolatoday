@@ -2,11 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "ba4281b660e0",
-      "title": "The Jump Hounds",
-      "start": "2026-12-06T21:30:00-06:00"
-    },
-    {
       "id": "7ee02dd3408c",
       "title": "Secret Six Jazz Band",
       "start": "2026-12-07T18:00:00-06:00"
@@ -69,7 +64,8 @@
     {
       "id": "9bb751f9bef6",
       "title": "Dwayne Dopsie + the Zydeco Hellraisers",
-      "start": "2026-12-12T22:00:00-06:00"
+      "start": "2026-12-12T22:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/dwayne-dopsie-the-zydeco-hellraisers-tickets-2006093396351?aff=oddtdtcreator"
     },
     {
       "id": "b7f66b11b38a",

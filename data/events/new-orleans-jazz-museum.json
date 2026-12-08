@@ -44,8 +44,8 @@
       "url": "https://nolajazzmuseum.org/events/2026/12/13/yala-baby-artsplay-workshop-baby-balancing-acts"
     },
     {
-      "id": "beab85dd5fad",
-      "title": "Balcony Show sponsored by the Positive Vibrations Foundation presents the Carl LeBlanc Holiday Show with Connie Whitfield and Dwight Fitch, Sr.",
+      "id": "45efb525ef68",
+      "title": "Balcony Show sponsored by the Positive Vibrations Foundation presents the Carl LeBlanc Holiday Show with Connie Whitfield Fitch and Dwight Fitch, Sr.",
       "start": "2026-12-15T17:00:00-06:00",
       "end": "2026-12-15T18:00:00-06:00",
       "url": "https://nolajazzmuseum.org/events/2026/12/15/carl-leblance-holiday-show"
@@ -184,11 +184,32 @@
       "url": "https://nolajazzmuseum.org/events/2027/1/13/friends-of-the-cabildo-film-series-presents-norman-francis"
     },
     {
+      "id": "437bfa1fb2cf",
+      "title": "New Orleans Cigar Box Guitar Festival",
+      "start": "2027-01-14T15:00:00-06:00",
+      "end": "2027-01-14T22:00:00-06:00",
+      "url": "https://nolajazzmuseum.org/events/2027/1/14/cigar-box-guitar-festival"
+    },
+    {
+      "id": "45a10c68a35a",
+      "title": "New Orleans Cigar Box Guitar Festival",
+      "start": "2027-01-15T12:00:00-06:00",
+      "end": "2027-01-15T22:00:00-06:00",
+      "url": "https://nolajazzmuseum.org/events/2027/1/14/cigar-box-guitar-festival-l9fss"
+    },
+    {
       "id": "ae91f0f44359",
       "title": "Gallatin Street Fridays Presented by the Nathan and Priscilla Gordon Foundation",
       "start": "2027-01-15T14:00:00-06:00",
       "end": "2027-01-15T15:00:00-06:00",
       "url": "https://nolajazzmuseum.org/events/2026/12/18/gallatin-street-fridays-presented-by-the-nathan-and-priscilla-gordon-foundation-hzmxk-l42eg"
+    },
+    {
+      "id": "5570d5bba50f",
+      "title": "New Orleans Cigar Box Guitar Festival",
+      "start": "2027-01-16T12:00:00-06:00",
+      "end": "2027-01-16T22:00:00-06:00",
+      "url": "https://nolajazzmuseum.org/events/2027/1/14/cigar-box-guitar-festival-l9fss-5a7r3"
     },
     {
       "id": "39ad7047afd5",

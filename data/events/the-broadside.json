@@ -2,12 +2,6 @@
   "venue": "the-broadside",
   "events": [
     {
-      "id": "686c6300ed6b",
-      "title": "Beats to Eat Ramen ft Sasha Masakowski",
-      "start": "2026-12-07T17:00:00-06:00",
-      "url": "https://www.simpletix.com/e/beats-to-eat-ramen-ft-sasha-masakowski-tickets-304223"
-    },
-    {
       "id": "adc0dd39f7d1",
       "title": "Rough Drafts",
       "start": "2026-12-07T19:00:00-06:00",
@@ -48,6 +42,12 @@
       "title": "BAD SANTAS HOLIDAY COSTUME PARTY - With The Hunks Of Coal, Bakey's Brew, & Louisiana Surf Department",
       "start": "2026-12-12T19:00:00-06:00",
       "url": "https://www.simpletix.com/e/bad-santas-holiday-costume-party-with-the-tickets-300535"
+    },
+    {
+      "id": "757da36c3482",
+      "title": "Beats to Eat Ramen ft Sasha Masakowski",
+      "start": "2026-12-14T17:00:00-06:00",
+      "url": "https://www.simpletix.com/e/beats-to-eat-ramen-ft-sasha-masakowski-tickets-304223"
     },
     {
       "id": "08664f4f7da7",
@@ -96,6 +96,12 @@
       "title": "The Desert Nudes - FREE HAPPY NEW YEAR SHOW",
       "start": "2027-01-01T15:00:00-06:00",
       "url": "https://www.simpletix.com/e/the-desert-nudes-free-happy-new-year-show-tickets-304020"
+    },
+    {
+      "id": "c715115e670a",
+      "title": "Creole String Beans!",
+      "start": "2027-01-02T13:00:00-06:00",
+      "url": "https://www.simpletix.com/e/creole-string-beans-tickets-304718"
     },
     {
       "id": "a8381ce5589b",
