@@ -9,6 +9,13 @@
   "image": "poor-boys-bar.jpg",
   "aliases": [],
   "sources": [
-    { "type": "manual", "url": "https://www.instagram.com/poorboys.bar/" }
+    {
+      "type": "manual",
+      "url": "https://www.instagram.com/poorboys.bar/",
+      "kinds": [
+        "music",
+        "dj"
+      ]
+    }
   ]
 }
