@@ -138,6 +138,11 @@
     ],
     "bjs": [
       {
+        "id": "6cee7ff24af6",
+        "title": "Washboard Chaz, Jonathan Freilich",
+        "start": "2026-12-07T21:00:00-06:00"
+      },
+      {
         "id": "699b51cffd7e",
         "title": "James McClaskey and the Rhythm Band",
         "start": "2026-12-06T15:00:00-06:00"
@@ -146,11 +151,6 @@
         "id": "44080faa8d2b",
         "title": "Klezmer Allstars",
         "start": "2026-12-05T21:00:00-06:00"
-      },
-      {
-        "id": "1108f6c0efb0",
-        "title": "Ronnie, Dummy Plug, Avian TV",
-        "start": "2026-12-04T21:00:00-06:00"
       }
     ],
     "blue-nile": [
@@ -230,6 +230,11 @@
     ],
     "cafe-negril": [
       {
+        "id": "129343c63933",
+        "title": "Orphaned in Storyville",
+        "start": "2026-12-07T18:00:00-06:00"
+      },
+      {
         "id": "2a3e463a69eb",
         "title": "Alijah Jett The Musician",
         "start": "2026-12-06T21:00:00-06:00"
@@ -238,14 +243,14 @@
         "id": "d5b720f5c043",
         "title": "Preach & Righteous Wrong Reggae Band",
         "start": "2026-12-06T12:00:00-06:00"
-      },
-      {
-        "id": "d1f566a5b7df",
-        "title": "The Rumpshakers",
-        "start": "2026-12-05T13:30:00-06:00"
       }
     ],
     "carrollton-station": [
+      {
+        "id": "468fd9357c18",
+        "title": "Biscuits N' Jam",
+        "start": "2026-12-07T22:00:00-06:00"
+      },
       {
         "id": "693a4668da6e",
         "title": "Lily, Left Hook, The Cicadas",
@@ -255,11 +260,6 @@
         "id": "0956505d0bf9",
         "title": "The Desert Nudes, Canción Franklin, The Asylum Chorus",
         "start": "2026-12-05T20:00:00-06:00"
-      },
-      {
-        "id": "e0df3f4b5ce0",
-        "title": "Dead Magnolia String Band",
-        "start": "2026-12-04T22:00:00-06:00"
       }
     ],
     "chickie-wah-wah": [
