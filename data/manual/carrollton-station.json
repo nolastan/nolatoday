@@ -5,14 +5,14 @@
       "kind": "music",
       "note": "Hump Day Happy Hour Show; open mic comedy follows",
       "time": "21:00",
-      "title": "Lenny Zennith",
+      "title": "Lenny Zenith",
       "url": "https://www.instagram.com/p/DgasMyUjqWC/"
     },
     {
       "date": "2026-12-10",
       "kind": "music",
       "time": "20:00",
-      "title": "Kathryn Rosewood, Mikayla Braun, Joy Clark, Lily Lewis",
+      "title": "Kathryn Rose Wood, Mikayla Braun, Joy Clark, Lilli Lewis",
       "url": "https://www.instagram.com/p/DgasMyUjqWC/"
     },
     {
@@ -28,6 +28,15 @@
       "time": "20:00",
       "title": "CCBRC, Boxers & Bowties",
       "url": "https://www.instagram.com/p/DgasMyUjqWC/"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "music",
+      "note": "Giddy Up 2 Step",
+      "price": "$10",
+      "time": "19:30",
+      "title": "The Itchy Stitches",
+      "url": "https://www.instagram.com/p/DgsmXJUm8Zw/"
     },
     {
       "date": "2026-12-14",
@@ -103,7 +112,7 @@
       "url": "https://www.instagram.com/p/DgasMyUjqWC/"
     }
   ],
-  "from": "https://www.instagram.com/p/DgasMyUjqWC/",
-  "updated": "2026-12-08",
+  "from": "https://www.instagram.com/p/DgsmXJUm8Zw/",
+  "updated": "2026-12-09",
   "venue": "carrollton-station"
 }

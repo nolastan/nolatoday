@@ -1,6 +1,23 @@
 {
-  "events": [],
-  "from": "https://www.instagram.com/p/Dgna0E7mjlU/",
-  "updated": "2026-12-08",
+  "events": [
+    {
+      "date": "2026-12-13",
+      "kind": "music",
+      "note": "Soulful Sundays",
+      "time": "21:00",
+      "title": "Ado Soul",
+      "url": "https://www.instagram.com/reel/DgsTE-HhDvA/"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "music",
+      "note": "Stop, Shop & Jam",
+      "time": "19:00",
+      "title": "John Lisi, Delta Funk",
+      "url": "https://www.instagram.com/p/Dgs1ffNGinH/"
+    }
+  ],
+  "from": "https://www.instagram.com/p/Dgs1ffNGinH/",
+  "updated": "2026-12-09",
   "venue": "cafe-negril"
 }

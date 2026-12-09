@@ -1,8 +1,17 @@
 {
   "venue": "st-roch-tavern",
-  "updated": "2026-12-08",
-  "from": "https://www.instagram.com/p/DgpbxmuNaSQ/",
+  "updated": "2026-12-09",
+  "from": "https://www.instagram.com/p/DgsgFyBBxXk/",
   "events": [
+    {
+      "date": "2026-12-12",
+      "kind": "music",
+      "note": "Two sets of Western swing",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "The Itchy Stitches",
+      "url": "https://www.instagram.com/p/DgsgFyBBxXk/"
+    },
     {
       "date": "2026-12-14",
       "kind": "music",

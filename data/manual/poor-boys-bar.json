@@ -1,7 +1,7 @@
 {
   "venue": "poor-boys-bar",
-  "updated": "2026-12-08",
-  "from": "https://www.instagram.com/p/Dgqc7B_SBzz/",
+  "updated": "2026-12-09",
+  "from": "https://www.instagram.com/p/Dgq1woZJjke/",
   "events": [
     {
       "date": "2026-12-10",
@@ -45,6 +45,14 @@
       "time": "23:00",
       "title": "Michael Magnan, Fünke, Bouffant Bouffant",
       "url": "https://www.instagram.com/p/DgY6309FbmC/"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "dj",
+      "note": "Vicktrola birthday",
+      "time": null,
+      "title": "Set De Flo",
+      "url": "https://www.instagram.com/p/Dgq1woZJjke/"
     }
   ]
 }

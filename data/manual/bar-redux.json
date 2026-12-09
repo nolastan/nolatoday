@@ -1,7 +1,7 @@
 {
   "venue": "bar-redux",
-  "updated": "2026-12-08",
-  "from": "https://www.instagram.com/p/DgqmpKdBdpd/",
+  "updated": "2026-12-09",
+  "from": "https://www.instagram.com/p/DgtIN8LAci7/",
   "events": [
     {
       "date": "2026-12-11",
@@ -19,6 +19,14 @@
       "time": "22:00",
       "title": "DJ Vir Uz",
       "url": "https://www.instagram.com/p/DgqmpKdBdpd/"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "music",
+      "price": "$10",
+      "time": "21:00",
+      "title": "Mayberry, Blue Horse Blue Mountain, Grape Candy",
+      "url": "https://www.instagram.com/p/DgtIN8LAci7/"
     },
     {
       "date": "2026-12-23",

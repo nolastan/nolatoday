@@ -6,17 +6,8 @@
   "description": "Latin street food pop-up; posts a weekly schedule graphic every Monday, with regular stops at the Crescent City Farmers Market and RBar.",
   "website": "https://quepastanola.com",
   "from": "https://www.instagram.com/reel/DgqN2jcABcN/",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
-    {
-      "basis": "Weekly schedule posted Dec 7",
-      "confirmedOn": "2026-12-07",
-      "date": "2026-12-08",
-      "end": "12:00",
-      "place": "the-batture",
-      "time": "08:00",
-      "url": "https://www.instagram.com/reel/DgqN2jcABcN/"
-    },
     {
       "basis": "Single-stop announcement posted Dec 2",
       "confirmedOn": "2026-12-02",

@@ -1,7 +1,7 @@
 {
   "venue": "domino",
-  "updated": "2026-12-08",
-  "from": "https://www.instagram.com/p/Dgp8RsPkeKl/",
+  "updated": "2026-12-09",
+  "from": "https://www.instagram.com/p/Dgs-tGOoprV/",
   "events": [
     {
       "date": "2026-12-10",
@@ -32,11 +32,29 @@
       "url": "https://www.instagram.com/p/DgGLYU6IpGp/"
     },
     {
+      "date": "2026-12-12",
+      "kind": "dj",
+      "note": "Stereo",
+      "price": "$10",
+      "time": "23:30",
+      "title": "Maximowav, Zevyman, Say Trell",
+      "url": "https://www.instagram.com/p/Dgs-tGOoprV/"
+    },
+    {
       "date": "2026-12-17",
       "kind": "music",
       "time": null,
       "title": "Kidd Love, Otto, P. Filthy",
       "url": "https://www.instagram.com/p/DgYUDpfoGrg/"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "dj",
+      "note": "The Domino Effect",
+      "price": "$15",
+      "time": "23:00",
+      "title": "Elliot from Earth, Toki Doki Hoe, Made by Marco Alexander, Zevyman",
+      "url": "https://www.instagram.com/p/Dgssh8RogPe/"
     }
   ]
 }

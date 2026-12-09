@@ -1,6 +1,87 @@
 {
   "venue": "balcony-music-club",
-  "updated": "2026-11-30",
-  "from": "https://www.instagram.com/p/DgEGR1GzoFy/",
-  "events": []
+  "updated": "2026-12-09",
+  "from": "https://www.instagram.com/p/DgszN1JBVvc/",
+  "events": [
+    {
+      "date": "2026-12-10",
+      "kind": "music",
+      "price": "No cover",
+      "time": "18:00",
+      "title": "Dapper Dandies",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "music",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "Kat Kiley",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "music",
+      "price": "No cover",
+      "time": "18:00",
+      "title": "Parish Line",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "music",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "Big Mike & the R&B Kings",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "music",
+      "price": "No cover",
+      "time": "15:00",
+      "title": "Tropical Weather",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "music",
+      "price": "No cover",
+      "time": "18:00",
+      "title": "Bebe & The New Standards",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "music",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "Feral Housecats",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "music",
+      "price": "No cover",
+      "time": "15:00",
+      "title": "Deej Flava & Mother Ruckus",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "music",
+      "price": "No cover",
+      "time": "18:00",
+      "title": "Jam Brass Band",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "music",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "Funky Soles",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    }
+  ]
 }
