@@ -2,13 +2,6 @@
   "venue": "cafe-istanbul",
   "events": [
     {
-      "id": "f7b759bd68ac",
-      "title": "The Moth",
-      "start": "2026-12-08T19:00:00-06:00",
-      "end": "2026-12-08T23:00:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/4ca2kjh53js9nz8t879badakzejf22"
-    },
-    {
       "id": "337f3b2f912a",
       "title": "Poets on Poets",
       "start": "2026-12-09T22:00:00-06:00",

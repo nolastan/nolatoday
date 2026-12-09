@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "9605106e925b",
-      "title": "Very Good Tuesday Ft. Evan Washington, Ari Teitel, Brandon Butler, Alfred Jordan",
-      "start": "2026-12-08T20:30:00-06:00",
-      "end": "2026-12-09T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-evan-washington-ari-teitel-brandon-butler-alfred-jordan"
-    },
-    {
       "id": "3bf3768b9bfd",
       "title": "Happy Organ Hour with Joe Ashlar, Stanton Moore, & Danny Abel",
       "start": "2026-12-09T19:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-11T23:00:00-06:00",
       "end": "2026-12-12T01:30:00-06:00",
       "url": "https://www.mapleleafbar.com/events/the-rumble"
+    },
+    {
+      "id": "8baa84a99c5d",
+      "title": "Russell Batiste's Birthday Celebration",
+      "start": "2026-12-12T19:00:00-06:00",
+      "end": "2026-12-12T23:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/russell-batistes-birthday-celebration"
     }
   ]
 }

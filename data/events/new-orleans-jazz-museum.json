@@ -2,13 +2,6 @@
   "venue": "new-orleans-jazz-museum",
   "events": [
     {
-      "id": "1383fa656410",
-      "title": "George Corey’s Book Launch: Kiddos Save Jazz 2! Featuring a Balcony Concert from Tuba Skinny",
-      "start": "2026-12-08T17:00:00-06:00",
-      "end": "2026-12-08T19:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/11/3/kiddos-save-jazz-2-along-with-a-tuba-skinny-balcony-concert"
-    },
-    {
       "id": "0c61423f38af",
       "title": "Stanton Moore’s 14th Annual Spirit of New Orleans Drum Camp",
       "start": "2026-12-11T09:00:00-06:00",
@@ -224,6 +217,13 @@
       "start": "2027-01-20T14:00:00-06:00",
       "end": "2027-01-20T15:00:00-06:00",
       "url": "https://nolajazzmuseum.org/events/2027/1/6/jazz-foundation-of-america-jfa-presents-6fbkr"
+    },
+    {
+      "id": "fc82c771bc17",
+      "title": "Kateri Farrell",
+      "start": "2027-01-21T14:00:00-06:00",
+      "end": "2027-01-21T15:00:00-06:00",
+      "url": "https://nolajazzmuseum.org/events/2026/12/8/kateri-farrell"
     },
     {
       "id": "8a0cda3cda9a",

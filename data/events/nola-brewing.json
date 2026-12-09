@@ -2,12 +2,6 @@
   "venue": "nola-brewing",
   "events": [
     {
-      "id": "a2ee05ba55a7",
-      "title": "SINGO Bingo presented by The Disco Amigos",
-      "start": "2026-12-08T18:00:00-06:00",
-      "end": "2026-12-08T21:00:00-06:00"
-    },
-    {
       "id": "d4f0428bab98",
       "title": "LIVE MUSIC: School of Rock Winter Fest",
       "start": "2026-12-13T22:30:00-06:00"

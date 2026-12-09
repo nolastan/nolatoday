@@ -2,21 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "c0ea020160f9",
-      "title": "Chris Christy Band",
-      "start": "2026-12-08T14:00:00-06:00"
-    },
-    {
-      "id": "e7dfa475ac40",
-      "title": "Sweetie Pies of New Orleans",
-      "start": "2026-12-08T18:00:00-06:00"
-    },
-    {
-      "id": "255941cc9ed5",
-      "title": "Smoking Time Jazz Club",
-      "start": "2026-12-08T21:30:00-06:00"
-    },
-    {
       "id": "b9005f40d415",
       "title": "Chris Christy Band",
       "start": "2026-12-09T14:00:00-06:00"
@@ -646,6 +631,11 @@
       "id": "56830dffbb07",
       "title": "Aurora Nealand & the Inquiry Quintet",
       "start": "2027-03-01T21:30:00-06:00"
+    },
+    {
+      "id": "44462e86055e",
+      "title": "Aurora Nealand & the Inquiry Quintet",
+      "start": "2027-03-08T21:30:00-06:00"
     }
   ]
 }

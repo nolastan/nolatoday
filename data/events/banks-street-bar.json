@@ -2,13 +2,6 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "7ecf9b27340f",
-      "title": "Vet Jams",
-      "start": "2026-12-08T19:00:00-06:00",
-      "end": "2026-12-08T23:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/vet-jams-2026-12-08-19-00"
-    },
-    {
       "id": "b14e0e1eceb6",
       "title": "Bimbo-Oke",
       "start": "2026-12-10T20:00:00-06:00",
@@ -21,6 +14,13 @@
       "start": "2026-12-11T13:00:00-06:00",
       "end": "2026-12-11T15:00:00-06:00",
       "url": "https://www.banksstreetbarnola.net/event-details/honest-man-happy-hour-with-domenic-fusca-2026-12-11-13-00"
+    },
+    {
+      "id": "f19d2c744700",
+      "title": "Vet Jams",
+      "start": "2027-01-12T19:00:00-06:00",
+      "end": "2027-01-12T23:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/vet-jams-2027-01-12-19-00"
     }
   ]
 }

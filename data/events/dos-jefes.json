@@ -2,12 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "71923ff301e9",
-      "title": "TOM HOOK",
-      "start": "2026-12-08T20:30:00-06:00",
-      "url": "https://dosjefes.com/events/tom-hook-2-2026-08-04-2026-08-11/"
-    },
-    {
       "id": "a5df27f649bf",
       "title": "Joe Krown",
       "start": "2026-12-09T20:30:00-06:00",
@@ -174,6 +168,12 @@
       "title": "JOHN FOHL",
       "start": "2027-01-18T20:30:00-06:00",
       "url": "https://dosjefes.com/events/john-fohl-2-2027-01-18/"
+    },
+    {
+      "id": "31d48efc0c5b",
+      "title": "TOM HOOK",
+      "start": "2027-01-19T20:30:00-06:00",
+      "url": "https://dosjefes.com/events/tom-hook-4-2027-01-19/"
     }
   ]
 }

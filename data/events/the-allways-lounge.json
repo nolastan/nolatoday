@@ -2,27 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "e904d94e2a0c",
-      "title": "Sincerely, Fantasy. THE Thing to do in New Orleans’ On A Tuesday! (songs, theatre, sideshow)",
-      "start": "2026-12-08T19:00:00-06:00",
-      "end": "2026-12-08T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/959/1796778000000"
-    },
-    {
-      "id": "c1b266c1d7eb",
-      "title": "Blue Christmas",
-      "start": "2026-12-08T20:00:00-06:00",
-      "end": "2026-12-08T22:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4529/1796781600000/1"
-    },
-    {
-      "id": "a3ae75147377",
-      "title": "Nicolita Capdevielle (burlesque storytelling,dance,drag)",
-      "start": "2026-12-08T22:00:00-06:00",
-      "end": "2026-12-08T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4433/1796788800000"
-    },
-    {
       "id": "b57a85bc462e",
       "title": "Rhinestone Cowpoke (line dancing class)",
       "start": "2026-12-09T19:00:00-06:00",
@@ -2056,6 +2035,20 @@
       "start": "2027-03-07T20:00:00-06:00",
       "end": "2027-03-07T23:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/1860/1804471200000"
+    },
+    {
+      "id": "38cc384e6d40",
+      "title": "Betsy Propane Smoke Show (live music & burlesque)",
+      "start": "2027-03-08T19:00:00-06:00",
+      "end": "2027-03-08T20:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/2864/1804554000000"
+    },
+    {
+      "id": "36356d266ab2",
+      "title": "Almost Naked Karaoke",
+      "start": "2027-03-08T21:30:00-06:00",
+      "end": "2027-03-08T23:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/2269/1804563000000"
     }
   ]
 }

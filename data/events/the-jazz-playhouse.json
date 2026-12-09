@@ -2,12 +2,6 @@
   "venue": "the-jazz-playhouse",
   "events": [
     {
-      "id": "eaa6247d72bf",
-      "title": "The Sam Lobley Trio at The Jazz Playhouse",
-      "start": "2026-12-08T19:30:00-06:00",
-      "url": "https://www.eventbrite.com/e/the-sam-lobley-trio-at-the-jazz-playhouse-tickets-1981817757261"
-    },
-    {
       "id": "1c346e9b2817",
       "title": "Funkin' It Up with Big Sam at the Jazz Playhouse",
       "start": "2026-12-09T19:30:00-06:00",
@@ -36,6 +30,12 @@
       "title": "Richard 'Piano' Scott at The Jazz Playhouse",
       "start": "2026-12-13T19:30:00-06:00",
       "url": "https://www.eventbrite.com/e/richard-piano-scott-at-the-jazz-playhouse-tickets-1983991925256"
+    },
+    {
+      "id": "fa485f00e233",
+      "title": "The Sam Lobley Trio at The Jazz Playhouse",
+      "start": "2026-12-15T19:30:00-06:00",
+      "url": "https://www.eventbrite.com/e/the-sam-lobley-trio-at-the-jazz-playhouse-tickets-1981817757261"
     },
     {
       "id": "2c943f18caeb",
