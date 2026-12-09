@@ -2,6 +2,12 @@
   "venue": "st-roch-tavern",
   "events": [
     {
+      "id": "1e4539df4ae8",
+      "title": "The Itchy Stitches",
+      "start": "2026-12-12T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgsgFyBBxXk/"
+    },
+    {
       "id": "e5793494b111",
       "title": "Chicken Milk, Clover Valley Boys",
       "start": "2026-12-14T21:00:00-06:00",

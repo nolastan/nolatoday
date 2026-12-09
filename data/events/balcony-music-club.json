@@ -1,4 +1,65 @@
 {
   "venue": "balcony-music-club",
-  "events": []
+  "events": [
+    {
+      "id": "8acdd635c5d7",
+      "title": "Dapper Dandies",
+      "start": "2026-12-10T18:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "ce0fd2694842",
+      "title": "Kat Kiley",
+      "start": "2026-12-10T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "a6909d5a7101",
+      "title": "Parish Line",
+      "start": "2026-12-11T18:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "85091be42d38",
+      "title": "Big Mike & the R&B Kings",
+      "start": "2026-12-11T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "2912d11f2c08",
+      "title": "Tropical Weather",
+      "start": "2026-12-12T15:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "4ad9a940a9f4",
+      "title": "Bebe & The New Standards",
+      "start": "2026-12-12T18:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "2621c300b675",
+      "title": "Feral Housecats",
+      "start": "2026-12-12T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "39d049bbbe8d",
+      "title": "Deej Flava & Mother Ruckus",
+      "start": "2026-12-13T15:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "71fbe35d9038",
+      "title": "Jam Brass Band",
+      "start": "2026-12-13T18:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    },
+    {
+      "id": "a7b05c8dc582",
+      "title": "Funky Soles",
+      "start": "2026-12-13T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+    }
+  ]
 }

@@ -1,4 +1,17 @@
 {
   "venue": "cafe-negril",
-  "events": []
+  "events": [
+    {
+      "id": "f82e8a110fc0",
+      "title": "Ado Soul",
+      "start": "2026-12-13T21:00:00-06:00",
+      "url": "https://www.instagram.com/reel/DgsTE-HhDvA/"
+    },
+    {
+      "id": "19400e65b8cf",
+      "title": "John Lisi, Delta Funk",
+      "start": "2026-12-15T19:00:00-06:00",
+      "url": "https://www.instagram.com/p/Dgs1ffNGinH/"
+    }
+  ]
 }

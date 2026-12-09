@@ -67,16 +67,16 @@
     "balcony-music-club": {
       "ok": true,
       "firstSeen": "2026-11-23T13:41:28.492-06:00",
-      "count": 0,
-      "lastRun": "2026-12-09T05:44:49.429-06:00",
-      "lastSuccess": "2026-12-09T05:44:49.429-06:00",
-      "lastNonEmpty": "2026-11-30T02:45:31.804-06:00",
+      "count": 10,
+      "lastRun": "2026-12-09T14:47:41.403-06:00",
+      "lastSuccess": "2026-12-09T14:47:41.403-06:00",
+      "lastNonEmpty": "2026-12-09T14:47:41.403-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 0
+          "count": 10
         }
       ]
     },
@@ -115,32 +115,32 @@
     "bar-redux": {
       "ok": true,
       "firstSeen": "2026-11-09T17:58:39.821-06:00",
-      "count": 3,
-      "lastRun": "2026-12-09T05:44:49.429-06:00",
-      "lastSuccess": "2026-12-09T05:44:49.429-06:00",
-      "lastNonEmpty": "2026-12-09T05:44:49.429-06:00",
+      "count": 4,
+      "lastRun": "2026-12-09T14:47:41.403-06:00",
+      "lastSuccess": "2026-12-09T14:47:41.403-06:00",
+      "lastNonEmpty": "2026-12-09T14:47:41.403-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 3
+          "count": 4
         }
       ]
     },
     "bjs": {
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
-      "count": 20,
-      "lastRun": "2026-12-09T05:44:49.429-06:00",
-      "lastSuccess": "2026-12-09T05:44:49.429-06:00",
-      "lastNonEmpty": "2026-12-09T05:44:49.429-06:00",
+      "count": 21,
+      "lastRun": "2026-12-09T14:47:41.403-06:00",
+      "lastSuccess": "2026-12-09T14:47:41.403-06:00",
+      "lastNonEmpty": "2026-12-09T14:47:41.403-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 20
+          "count": 21
         }
       ]
     },
@@ -227,32 +227,32 @@
     "cafe-negril": {
       "ok": true,
       "firstSeen": "2026-11-15T13:41:23.420-06:00",
-      "count": 0,
-      "lastRun": "2026-12-09T05:44:49.429-06:00",
-      "lastSuccess": "2026-12-09T05:44:49.429-06:00",
-      "lastNonEmpty": "2026-12-07T20:22:40.114-06:00",
+      "count": 2,
+      "lastRun": "2026-12-09T14:47:41.403-06:00",
+      "lastSuccess": "2026-12-09T14:47:41.403-06:00",
+      "lastNonEmpty": "2026-12-09T14:47:41.403-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 0
+          "count": 2
         }
       ]
     },
     "carrollton-station": {
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
-      "count": 14,
-      "lastRun": "2026-12-09T05:44:49.429-06:00",
-      "lastSuccess": "2026-12-09T05:44:49.429-06:00",
-      "lastNonEmpty": "2026-12-09T05:44:49.429-06:00",
+      "count": 15,
+      "lastRun": "2026-12-09T14:47:41.403-06:00",
+      "lastSuccess": "2026-12-09T14:47:41.403-06:00",
+      "lastNonEmpty": "2026-12-09T14:47:41.403-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 14
+          "count": 15
         }
       ]
     },
@@ -323,16 +323,16 @@
     "domino": {
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
-      "count": 4,
-      "lastRun": "2026-12-09T05:44:49.429-06:00",
-      "lastSuccess": "2026-12-09T05:44:49.429-06:00",
-      "lastNonEmpty": "2026-12-09T05:44:49.429-06:00",
+      "count": 6,
+      "lastRun": "2026-12-09T14:47:41.403-06:00",
+      "lastSuccess": "2026-12-09T14:47:41.403-06:00",
+      "lastNonEmpty": "2026-12-09T14:47:41.403-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 4
+          "count": 6
         }
       ]
     },
@@ -649,16 +649,16 @@
     "poor-boys-bar": {
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
-      "count": 5,
-      "lastRun": "2026-12-09T05:44:49.429-06:00",
-      "lastSuccess": "2026-12-09T05:44:49.429-06:00",
-      "lastNonEmpty": "2026-12-09T05:44:49.429-06:00",
+      "count": 6,
+      "lastRun": "2026-12-09T14:47:41.403-06:00",
+      "lastSuccess": "2026-12-09T14:47:41.403-06:00",
+      "lastNonEmpty": "2026-12-09T14:47:41.403-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 5
+          "count": 6
         }
       ]
     },
@@ -825,16 +825,16 @@
     "st-roch-tavern": {
       "ok": true,
       "firstSeen": "2026-11-09T17:58:39.821-06:00",
-      "count": 3,
-      "lastRun": "2026-12-09T05:44:49.429-06:00",
-      "lastSuccess": "2026-12-09T05:44:49.429-06:00",
-      "lastNonEmpty": "2026-12-09T05:44:49.429-06:00",
+      "count": 4,
+      "lastRun": "2026-12-09T14:47:41.403-06:00",
+      "lastSuccess": "2026-12-09T14:47:41.403-06:00",
+      "lastNonEmpty": "2026-12-09T14:47:41.403-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -1047,5 +1047,5 @@
       ]
     }
   },
-  "generatedAt": "2026-12-09T05:44:49.429-06:00"
+  "generatedAt": "2026-12-09T14:47:41.403-06:00"
 }
