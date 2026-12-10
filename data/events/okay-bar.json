@@ -2,6 +2,12 @@
   "venue": "okay-bar",
   "events": [
     {
+      "id": "7c66050d4beb",
+      "title": "The Love Muscles, Henhouse Hotbox, The Good Time Medicine Show",
+      "start": "2026-12-10T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DgvpMMeFiSo/"
+    },
+    {
       "id": "042e25045cac",
       "title": "Tasche de la Rocha, Sabine Annamaryse, Strictly Brucey, Willy Gantrim",
       "start": "2026-12-12T18:00:00-06:00",
@@ -18,6 +24,12 @@
       "title": "Twin Sugar, Across Phoenix, The Bomb Pulse, DJ Madspinnz",
       "start": "2026-12-18T20:00:00-06:00",
       "url": "https://www.instagram.com/p/DggARy5Njg2/"
+    },
+    {
+      "id": "df287d8e583d",
+      "title": "Big Easy Stompers",
+      "start": "2026-12-19T20:00:00-06:00",
+      "url": "https://www.instagram.com/p/Dgvj0RMoQYB/"
     },
     {
       "id": "7c2aaebcc242",

@@ -323,16 +323,16 @@
     "domino": {
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
-      "count": 6,
-      "lastRun": "2026-12-09T21:23:32.716-06:00",
-      "lastSuccess": "2026-12-09T21:23:32.716-06:00",
-      "lastNonEmpty": "2026-12-09T21:23:32.716-06:00",
+      "count": 8,
+      "lastRun": "2026-12-10T12:41:42.267-06:00",
+      "lastSuccess": "2026-12-10T12:41:42.267-06:00",
+      "lastNonEmpty": "2026-12-10T12:41:42.267-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 6
+          "count": 8
         }
       ]
     },
@@ -618,16 +618,16 @@
     "okay-bar": {
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
-      "count": 5,
-      "lastRun": "2026-12-09T21:23:32.716-06:00",
-      "lastSuccess": "2026-12-09T21:23:32.716-06:00",
-      "lastNonEmpty": "2026-12-09T21:23:32.716-06:00",
+      "count": 7,
+      "lastRun": "2026-12-10T12:41:42.267-06:00",
+      "lastSuccess": "2026-12-10T12:41:42.267-06:00",
+      "lastNonEmpty": "2026-12-10T12:41:42.267-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 5
+          "count": 7
         }
       ]
     },
@@ -651,9 +651,9 @@
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
       "count": 6,
-      "lastRun": "2026-12-09T21:23:32.716-06:00",
-      "lastSuccess": "2026-12-09T21:23:32.716-06:00",
-      "lastNonEmpty": "2026-12-09T21:23:32.716-06:00",
+      "lastRun": "2026-12-10T12:41:42.267-06:00",
+      "lastSuccess": "2026-12-10T12:41:42.267-06:00",
+      "lastNonEmpty": "2026-12-10T12:41:42.267-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -1048,5 +1048,5 @@
       ]
     }
   },
-  "generatedAt": "2026-12-09T21:23:32.716-06:00"
+  "generatedAt": "2026-12-10T12:41:42.267-06:00"
 }
