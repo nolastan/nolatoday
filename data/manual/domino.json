@@ -1,7 +1,7 @@
 {
   "venue": "domino",
-  "updated": "2026-12-09",
-  "from": "https://www.instagram.com/p/Dgs-tGOoprV/",
+  "updated": "2026-12-10",
+  "from": "https://www.instagram.com/p/DgwWiT6JS5I/",
   "events": [
     {
       "date": "2026-12-10",
@@ -28,7 +28,7 @@
       "note": "18+",
       "price": "$10",
       "time": "21:00",
-      "title": "Donny's Demeanor, The Bomb Pulse, Committee",
+      "title": "Donny's Demeanor, The Bomb Pulse, Committeemen",
       "url": "https://www.instagram.com/p/DgGLYU6IpGp/"
     },
     {
@@ -41,11 +41,30 @@
       "url": "https://www.instagram.com/p/Dgs-tGOoprV/"
     },
     {
+      "date": "2026-12-15",
+      "kind": "music",
+      "note": "18+",
+      "price": "$10",
+      "time": "20:00",
+      "title": "Augusta Cowpunk Collective, Rare Seed, Dumbster",
+      "url": "https://www.instagram.com/p/DgvOXEYo6ly/"
+    },
+    {
       "date": "2026-12-17",
       "kind": "music",
       "time": null,
       "title": "Kidd Love, Otto, P. Filthy",
       "url": "https://www.instagram.com/p/DgYUDpfoGrg/"
+    },
+    {
+      "date": "2026-12-19",
+      "doors": "20:30",
+      "kind": "music",
+      "note": "Merry Mayhem",
+      "price": "$10",
+      "time": null,
+      "title": "Blood Lovely, Punani Tsunami",
+      "url": "https://www.instagram.com/p/DgoG3Z_xnp5/"
     },
     {
       "date": "2026-12-31",

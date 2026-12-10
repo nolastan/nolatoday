@@ -3,8 +3,19 @@
   "name": "DittDidIt",
   "icon": "dish",
   "type": "Food truck",
-  "description": "Loaded potatoes and more, Tue\u2013Fri 11am\u20132pm at rotating spots around town.",
-  "from": "https://www.instagram.com/p/Df7cRi7Buko/",
-  "updated": "2026-11-22",
-  "events": []
+  "description": "Loaded potatoes and more, Tue–Fri 11am–2pm at rotating spots around town.",
+  "from": "https://www.instagram.com/p/Dgxg_GMG246/",
+  "updated": "2026-12-10",
+  "events": [
+    {
+      "basis": "Same-day post Dec 10",
+      "confirmedOn": "2026-12-10",
+      "date": "2026-12-10",
+      "end": "14:00",
+      "note": "Loaded potatoes",
+      "place": "1515-poydras",
+      "time": "11:00",
+      "url": "https://www.instagram.com/p/Dgxg_GMG246/"
+    }
+  ]
 }

@@ -4,7 +4,26 @@
   "icon": "pizza",
   "type": "Pop-up",
   "description": "Pizza pop-up, most often at The Friendly Bar and Pepp's Pub. Posts a new schedule graphic each week.",
-  "from": "https://www.instagram.com/p/Dgd0j57RP5j/",
-  "updated": "2026-12-08",
-  "events": []
+  "from": "https://www.instagram.com/p/DgvWCZmzixD/",
+  "updated": "2026-12-10",
+  "events": [
+    {
+      "confirmedOn": "2026-12-09",
+      "date": "2026-12-11",
+      "end": "20:00",
+      "note": "Living Room Night",
+      "place": "skeeta-hawk-brewing",
+      "time": "17:00",
+      "url": "https://www.instagram.com/p/DgvWCZmzixD/"
+    },
+    {
+      "confirmedOn": "2026-12-09",
+      "date": "2026-12-13",
+      "end": "17:00",
+      "note": "Saints v Panthers",
+      "place": "pepps-pub",
+      "time": "12:00",
+      "url": "https://www.instagram.com/p/DgvWCZmzixD/"
+    }
+  ]
 }
