@@ -2,12 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "343751a4db63",
-      "title": "Preservation All-Stars ft Doyle Cooper",
-      "start": "2026-12-09T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-doyle-cooper/"
-    },
-    {
       "id": "e4e67c16070d",
       "title": "Preservation All-Stars ft. Wendell Brunious",
       "start": "2026-12-10T17:00:00-06:00",

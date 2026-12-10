@@ -2,12 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "a5df27f649bf",
-      "title": "Joe Krown",
-      "start": "2026-12-09T20:30:00-06:00",
-      "url": "https://dosjefes.com/events/joe-krown-2024-08-27/"
-    },
-    {
       "id": "dfc80e7d2532",
       "title": "THE MARK COLEMAN BAND",
       "start": "2026-12-10T20:30:00-06:00",
@@ -174,6 +168,12 @@
       "title": "TOM HOOK",
       "start": "2027-01-19T20:30:00-06:00",
       "url": "https://dosjefes.com/events/tom-hook-4-2027-01-19/"
+    },
+    {
+      "id": "98e3116aa7f0",
+      "title": "JOHN FOHL",
+      "start": "2027-01-25T20:30:00-06:00",
+      "url": "https://dosjefes.com/events/john-fohl-2-2027-01-25/"
     }
   ]
 }

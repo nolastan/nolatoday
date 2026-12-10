@@ -2,13 +2,6 @@
   "venue": "siberia",
   "events": [
     {
-      "id": "4496ec75ce37",
-      "title": "Saia Presents: COLD SWEAT",
-      "start": "2026-12-09T21:00:00-06:00",
-      "end": "2026-12-10T01:00:00-06:00",
-      "url": "https://dice.fm/event/6af3aa9af16e8f0001cd9cf2"
-    },
-    {
       "id": "d185a3a745e6",
       "title": "Labia Menorah & Krewe De' Li Present: a Hanukkah Show",
       "start": "2026-12-10T19:00:00-06:00",
@@ -65,11 +58,25 @@
       "url": "https://dice.fm/event/6b0f3c63de6e95000129f386"
     },
     {
+      "id": "8cfd86464a74",
+      "title": "Dummy Dumpster Christmas Party with Gacked and Meanderthal",
+      "start": "2026-12-25T21:00:00-06:00",
+      "end": "2026-12-26T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b1ae394f2e284000118c3cb"
+    },
+    {
       "id": "424b218d93ef",
       "title": "Nightmare After Christmas R A V E",
       "start": "2026-12-26T22:00:00-06:00",
       "end": "2026-12-27T02:00:00-06:00",
       "url": "https://dice.fm/event/6b19d63bc8cb5c000136eccf"
+    },
+    {
+      "id": "e35110b28f4d",
+      "title": "The Siberian Collection Presents: ETERNAL SUNSHINE OF THE SPOTLESS MIND Live Score",
+      "start": "2026-12-27T20:00:00-06:00",
+      "end": "2026-12-28T00:00:00-06:00",
+      "url": "https://dice.fm/event/6b1aea3c5362cc00014146a2"
     },
     {
       "id": "ad1d164df3ae",

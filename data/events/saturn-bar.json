@@ -2,20 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "dca0a8e57f46",
-      "title": "Steady Company and Swingin' Doors",
-      "start": "2026-12-09T21:00:00-06:00",
-      "end": "2026-12-10T01:00:00-06:00",
-      "url": "https://dice.fm/event/6afa3b1663a1510001ce766a"
-    },
-    {
-      "id": "050f4aef260a",
-      "title": "G-string with Boytoy and Sierra Carvalho",
-      "start": "2026-12-10T22:00:00-06:00",
-      "end": "2026-12-11T02:00:00-06:00",
-      "url": "https://dice.fm/event/6b1096d7604b7c0001e2aad1"
-    },
-    {
       "id": "4566da708b6b",
       "title": "Cam Honcho's B-day Tribute to Techno",
       "start": "2026-12-11T22:00:00-06:00",
@@ -210,6 +196,20 @@
       "start": "2027-01-18T20:30:00-06:00",
       "end": "2027-01-19T00:30:00-06:00",
       "url": "https://dice.fm/event/6b183e453859080001286f61"
+    },
+    {
+      "id": "cb5b0543963d",
+      "title": "Ashley Virginia, Leonie Evans, Mira Lazuli",
+      "start": "2027-01-19T21:00:00-06:00",
+      "end": "2027-01-20T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b10936d5e12ec000185c20d"
+    },
+    {
+      "id": "d34d2652d793",
+      "title": "Mardi Gras Market!",
+      "start": "2027-01-21T18:00:00-06:00",
+      "end": "2027-01-21T22:00:00-06:00",
+      "url": "https://dice.fm/event/6b183cebd76dec0001776428"
     }
   ]
 }

@@ -2,16 +2,16 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "adfdd4d029d9",
-      "title": "CHAMBRE NOIR",
-      "start": "2026-12-09T21:00:00-06:00",
-      "url": "https://www.santosbar.com/tm-event/chambre-noir/"
-    },
-    {
       "id": "cc166d7d0993",
       "title": "THE SUMMONING OF THE HEAUX HEAUX HEAUXS!",
       "start": "2026-12-11T21:00:00-06:00",
       "url": "https://www.santosbar.com/tm-event/the-summoning-of-the-heaux-heaux-heauxs/"
+    },
+    {
+      "id": "ae7baa1cd408",
+      "title": "OPEN DECK THE HALLS",
+      "start": "2026-12-12T22:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/open-deck-the-halls/"
     },
     {
       "id": "cdc2bf1f6365",
@@ -72,6 +72,12 @@
       "title": "CHAMBRE NOIR",
       "start": "2026-12-30T21:00:00-06:00",
       "url": "https://www.santosbar.com/tm-event/chambre-noir-2026-12-30/"
+    },
+    {
+      "id": "6096b65cb0e5",
+      "title": "4TH ANNUAL RETRO NYE PARTY!",
+      "start": "2026-12-31T20:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/4th-annual-retro-nye-party/"
     },
     {
       "id": "cb1e0c9933f7",

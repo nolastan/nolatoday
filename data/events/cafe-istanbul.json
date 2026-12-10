@@ -2,13 +2,6 @@
   "venue": "cafe-istanbul",
   "events": [
     {
-      "id": "337f3b2f912a",
-      "title": "Poets on Poets",
-      "start": "2026-12-09T22:00:00-06:00",
-      "end": "2026-12-09T23:59:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/eyf7jr3nmwxx9apztr3mbmk5mjgg58"
-    },
-    {
       "id": "8df67c473213",
       "title": "The Experience",
       "start": "2026-12-10T20:00:00-06:00",
@@ -98,6 +91,20 @@
       "start": "2027-01-06T22:00:00-06:00",
       "end": "2027-01-06T23:59:00-06:00",
       "url": "https://www.cafeistanbulnola.com/upcoming-events/3lcctjwb459a8yy6xkd58355xy442l"
+    },
+    {
+      "id": "932a4c1e098c",
+      "title": "Byrdie's Pottery",
+      "start": "2027-01-08T18:00:00-06:00",
+      "end": "2027-01-08T21:30:00-06:00",
+      "url": "https://www.cafeistanbulnola.com/upcoming-events/byrdies-pottery"
+    },
+    {
+      "id": "259bbde8a0be",
+      "title": "Talking Tangents Tour DAVID NIHILL",
+      "start": "2027-01-10T19:00:00-06:00",
+      "end": "2027-01-10T21:00:00-06:00",
+      "url": "https://www.cafeistanbulnola.com/upcoming-events/talking-tangents-tour-david-nihill"
     }
   ]
 }

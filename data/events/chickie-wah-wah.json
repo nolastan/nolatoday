@@ -2,12 +2,6 @@
   "venue": "chickie-wah-wah",
   "events": [
     {
-      "id": "fd9ece058b24",
-      "title": "Kendall Street Company",
-      "start": "2026-12-09T20:00:00-06:00",
-      "url": "https://www.jambase.com/show/kendall-street-company-chickie-wah-wah-20261209"
-    },
-    {
       "id": "42277458dace",
       "title": "Papa Mali",
       "start": "2026-12-12T21:00:00-06:00",
@@ -72,6 +66,12 @@
       "title": "Jon Spencer",
       "start": "2027-01-30T21:00:00-06:00",
       "url": "https://www.jambase.com/show/jon-spencer-chickie-wah-wah-20270130"
+    },
+    {
+      "id": "6ff8d062c592",
+      "title": "Eric Lindell",
+      "start": "2027-01-31T20:00:00-06:00",
+      "url": "https://www.jambase.com/show/eric-lindell-chickie-wah-wah-20270131"
     },
     {
       "id": "26fee5d1fc42",

@@ -2,20 +2,6 @@
   "venue": "30-90",
   "events": [
     {
-      "id": "c14b1b470404",
-      "title": "Quimbo Quimbumbia",
-      "start": "2026-12-09T18:00:00-06:00",
-      "end": "2026-12-09T21:00:00-06:00",
-      "url": "https://www.3090-nola.com/bands/quimbo-quimbumbia-xnl2b"
-    },
-    {
-      "id": "5ce9e4224acf",
-      "title": "The Magicians Band",
-      "start": "2026-12-09T21:00:00-06:00",
-      "end": "2026-12-09T23:59:00-06:00",
-      "url": "https://www.3090-nola.com/bands/magicians-band-bn546-sghl2-j98br-6xjhk"
-    },
-    {
       "id": "6d682d3633da",
       "title": "Richard Rourke & The Easy",
       "start": "2026-12-10T18:00:00-06:00",
@@ -219,6 +205,13 @@
       "url": "https://www.3090-nola.com/bands/kazzettes-6xz68-7j4bl-ys8ye-jg3ae-xwck7-2pta4"
     },
     {
+      "id": "bfbb7f153b07",
+      "title": "The Hoz Effect",
+      "start": "2026-12-20T15:00:00-06:00",
+      "end": "2026-12-20T18:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/hoz-effect-2ca44-gpnnj"
+    },
+    {
       "id": "a8844cc22283",
       "title": "The Andre Lovett Band",
       "start": "2026-12-20T18:00:00-06:00",
@@ -266,6 +259,13 @@
       "start": "2026-12-23T18:00:00-06:00",
       "end": "2026-12-23T21:00:00-06:00",
       "url": "https://www.3090-nola.com/bands/jeff-chaz101125-cyrpg-bj4mm-95wsa-8me48-rypyz-tpj2r-9f8en-b3yw2-pczjc-lb9ap-c6g95-x8zrl-fy59b-tshd6-bgr2n"
+    },
+    {
+      "id": "25c74bf2f413",
+      "title": "Gumbo Funk",
+      "start": "2026-12-23T21:00:00-06:00",
+      "end": "2026-12-23T23:59:00-06:00",
+      "url": "https://www.3090-nola.com/bands/gumbo-funk10025-nwlmn-7f997-lxxtp-prwrc-ahwr4-frhrx-er45s-kaj69-f9m48-bzp6x-npn8k-drcr5-p33e7-6l6tp"
     },
     {
       "id": "fb63a5e4d7d5",
@@ -420,6 +420,13 @@
       "start": "2027-01-01T23:00:00-06:00",
       "end": "2027-01-01T23:59:00-06:00",
       "url": "https://www.3090-nola.com/bands/kazzettes-6xz68-7j4bl-ys8ye-jg3ae-xwck7"
+    },
+    {
+      "id": "560e9162ac1a",
+      "title": "Big Mike & The R&B Kings",
+      "start": "2027-01-02T20:00:00-06:00",
+      "end": "2027-01-02T23:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/big-mike-rb-kings102325-z6sjh-rtbkh-e9lmx-6ect4"
     },
     {
       "id": "cfa65ccda748",

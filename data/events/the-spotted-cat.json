@@ -2,21 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "b9005f40d415",
-      "title": "Chris Christy Band",
-      "start": "2026-12-09T14:00:00-06:00"
-    },
-    {
-      "id": "50764349c640",
-      "title": "Shotgun Jazz Band",
-      "start": "2026-12-09T18:00:00-06:00"
-    },
-    {
-      "id": "3f0abfbcc6ce",
-      "title": "Marty Peters & The Party Meters",
-      "start": "2026-12-09T21:30:00-06:00"
-    },
-    {
       "id": "111a02a049c5",
       "title": "Chris Christy Band",
       "start": "2026-12-10T14:00:00-06:00"
