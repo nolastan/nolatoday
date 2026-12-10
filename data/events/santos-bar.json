@@ -2,10 +2,46 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "71d87e1ddf9a",
+      "id": "adfdd4d029d9",
+      "title": "CHAMBRE NOIR",
+      "start": "2026-12-09T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir/"
+    },
+    {
+      "id": "cc166d7d0993",
+      "title": "THE SUMMONING OF THE HEAUX HEAUX HEAUXS!",
+      "start": "2026-12-11T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/the-summoning-of-the-heaux-heaux-heauxs/"
+    },
+    {
+      "id": "cdc2bf1f6365",
       "title": "BLACK MASS KARAOKE with KJ*EJ",
-      "start": "2026-12-14T20:00:00-06:00",
+      "start": "2026-12-14T22:00:00-06:00",
       "url": "https://www.santosbar.com/tm-event/black-mass-karaoke-with-kjej-2026-12-14/"
+    },
+    {
+      "id": "feec627a38da",
+      "title": "SANTOS HOLIDAY PARTY",
+      "start": "2026-12-14T22:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/santos-holiday-party/"
+    },
+    {
+      "id": "6044409def33",
+      "title": "SWAMP MOVES with RUSSELL WELCH",
+      "start": "2026-12-16T20:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/swamp-moves-with-russell-welch/"
+    },
+    {
+      "id": "03a4761e3c51",
+      "title": "CHAMBRE NOIR",
+      "start": "2026-12-16T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2026-12-16/"
+    },
+    {
+      "id": "0ced452ce7be",
+      "title": "LIBERATION IN WAVS",
+      "start": "2026-12-18T22:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/liberation-in-wavs/"
     },
     {
       "id": "c3f67313ff58",
@@ -14,16 +50,82 @@
       "url": "https://www.santosbar.com/tm-event/black-mass-karaoke-with-kjej-2026-12-21/"
     },
     {
+      "id": "517d5aed8f01",
+      "title": "CHAMBRE NOIR",
+      "start": "2026-12-23T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2026-12-23/"
+    },
+    {
+      "id": "4ab5223a0132",
+      "title": "LOWER D DISCO",
+      "start": "2026-12-24T22:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/lower-d-disco/"
+    },
+    {
       "id": "0aae0416b308",
       "title": "BLACK MASS KARAOKE with KJ*EJ",
       "start": "2026-12-28T20:00:00-06:00",
       "url": "https://www.santosbar.com/tm-event/black-mass-karaoke-with-kjej-2026-12-28/"
     },
     {
+      "id": "8eb47b6c0e9d",
+      "title": "CHAMBRE NOIR",
+      "start": "2026-12-30T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2026-12-30/"
+    },
+    {
+      "id": "cb1e0c9933f7",
+      "title": "CHAMBRE NOIR",
+      "start": "2027-01-06T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2027-01-06/"
+    },
+    {
       "id": "76c819a2c62a",
       "title": "THE ENGLISH CHANNELS and SUB DIVISION",
       "start": "2027-01-09T21:00:00-06:00",
       "url": "https://www.santosbar.com/tm-event/the-english-channels-and-sub-division/"
+    },
+    {
+      "id": "26a329f738ad",
+      "title": "CHAMBRE NOIR",
+      "start": "2027-01-13T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2027-01-13/"
+    },
+    {
+      "id": "960427372a59",
+      "title": "CHAMBRE NOIR",
+      "start": "2027-01-20T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2027-01-20/"
+    },
+    {
+      "id": "46da3d49d757",
+      "title": "CHAMBRE NOIR",
+      "start": "2027-01-27T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2027-01-27/"
+    },
+    {
+      "id": "5f49b3908412",
+      "title": "CHAMBRE NOIR",
+      "start": "2027-02-03T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2027-02-03/"
+    },
+    {
+      "id": "0b340b1d4784",
+      "title": "CHAMBRE NOIR",
+      "start": "2027-02-10T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2027-02-10/"
+    },
+    {
+      "id": "346b045e4a11",
+      "title": "CHAMBRE NOIR",
+      "start": "2027-02-17T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2027-02-17/"
+    },
+    {
+      "id": "fd64698043f5",
+      "title": "CHAMBRE NOIR",
+      "start": "2027-02-24T21:00:00-06:00",
+      "url": "https://www.santosbar.com/tm-event/chambre-noir-2027-02-24/"
     }
   ]
 }
