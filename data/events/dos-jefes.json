@@ -2,12 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "dfc80e7d2532",
-      "title": "THE MARK COLEMAN BAND",
-      "start": "2026-12-10T20:30:00-06:00",
-      "url": "https://dosjefes.com/events/the-mark-coleman-band/"
-    },
-    {
       "id": "7834d3da8dd6",
       "title": "Sax and the City featuring Tom Fitzpatrick",
       "start": "2026-12-11T21:00:00-06:00",
@@ -174,6 +168,12 @@
       "title": "JOHN FOHL",
       "start": "2027-01-25T20:30:00-06:00",
       "url": "https://dosjefes.com/events/john-fohl-2-2027-01-25/"
+    },
+    {
+      "id": "5857e9299f7f",
+      "title": "TOM HOOK",
+      "start": "2027-01-26T20:30:00-06:00",
+      "url": "https://dosjefes.com/events/tom-hook-4-2027-01-26/"
     }
   ]
 }

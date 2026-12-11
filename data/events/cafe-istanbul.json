@@ -2,13 +2,6 @@
   "venue": "cafe-istanbul",
   "events": [
     {
-      "id": "8df67c473213",
-      "title": "The Experience",
-      "start": "2026-12-10T20:00:00-06:00",
-      "end": "2026-12-10T23:59:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/the-experience"
-    },
-    {
       "id": "b3290795c5f1",
       "title": "Brass & Bones Cabaret",
       "start": "2026-12-11T19:00:00-06:00",

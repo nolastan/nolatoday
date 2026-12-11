@@ -2,12 +2,6 @@
   "venue": "balcony-music-club",
   "events": [
     {
-      "id": "8acdd635c5d7",
-      "title": "Dapper Dandies",
-      "start": "2026-12-10T18:00:00-06:00",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
-    },
-    {
       "id": "ce0fd2694842",
       "title": "Kat Kiley",
       "start": "2026-12-10T21:00:00-06:00",

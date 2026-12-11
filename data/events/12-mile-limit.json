@@ -2,12 +2,6 @@
   "venue": "12-mile-limit",
   "events": [
     {
-      "id": "ebe87b667679",
-      "title": "Purrsday Karaoke!",
-      "start": "2026-12-10T21:00:00-06:00",
-      "url": "https://twelvemilelimit.com/events/purrsday-karaoke?date=2026-12-10"
-    },
-    {
       "id": "1f8399796531",
       "title": "Heatwave!",
       "start": "2026-12-12T21:00:00-06:00",
@@ -120,6 +114,12 @@
       "title": "Trivia Night!",
       "start": "2027-01-13T20:00:00-06:00",
       "url": "https://twelvemilelimit.com/events/trivia-night?date=2027-01-13"
+    },
+    {
+      "id": "c2ba9213bc6f",
+      "title": "Purrsday Karaoke!",
+      "start": "2027-01-14T21:00:00-06:00",
+      "url": "https://twelvemilelimit.com/events/purrsday-karaoke?date=2027-01-14"
     }
   ]
 }

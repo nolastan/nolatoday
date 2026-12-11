@@ -2,12 +2,6 @@
   "venue": "buffa-s",
   "events": [
     {
-      "id": "1c7849bdb7e9",
-      "title": "Tom McDermott w/ Aurora Nealand",
-      "start": "2026-12-10T20:00:00-06:00",
-      "url": "https://www.buffasbar.com/events/tom-mcdermott-w-aurora-nealand-261012"
-    },
-    {
       "id": "1da2b9813591",
       "title": "Tuba Skinny",
       "start": "2026-12-11T20:00:00-06:00",
@@ -48,6 +42,12 @@
       "title": "David Doucet",
       "start": "2026-12-14T19:00:00-06:00",
       "url": "https://www.buffasbar.com/events/david-doucet-261412"
+    },
+    {
+      "id": "0650397c40bf",
+      "title": "Your Art Is On",
+      "start": "2026-12-17T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/your-art-is-on-261712"
     },
     {
       "id": "b75add949777",

@@ -2,12 +2,6 @@
   "venue": "the-jazz-playhouse",
   "events": [
     {
-      "id": "c6a11462814d",
-      "title": "Brass-A-Holics at The Jazz Playhouse",
-      "start": "2026-12-10T19:30:00-06:00",
-      "url": "https://www.eventbrite.com/e/brass-a-holics-at-the-jazz-playhouse-tickets-1980262460326"
-    },
-    {
       "id": "65e4be724807",
       "title": "Trixie Minx's 'Tease the Season' Burlesque Ballroom at The Jazz Playhouse feat. Vocals by Romy Kaye",
       "start": "2026-12-11T20:00:00-06:00",
@@ -36,6 +30,12 @@
       "title": "Funkin' It Up with Big Sam at the Jazz Playhouse",
       "start": "2026-12-16T19:30:00-06:00",
       "url": "https://www.eventbrite.com/e/funkin-it-up-with-big-sam-at-the-jazz-playhouse-tickets-1721312755789"
+    },
+    {
+      "id": "53123aff4c7f",
+      "title": "Brass-A-Holics at The Jazz Playhouse",
+      "start": "2026-12-17T19:30:00-06:00",
+      "url": "https://www.eventbrite.com/e/brass-a-holics-at-the-jazz-playhouse-tickets-1980262460326"
     },
     {
       "id": "d26499517fba",
