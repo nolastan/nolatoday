@@ -1,16 +1,8 @@
 {
   "venue": "poor-boys-bar",
-  "updated": "2026-12-10",
-  "from": "https://www.instagram.com/p/DgvOCFolbnK/",
+  "updated": "2026-12-11",
+  "from": "https://www.instagram.com/p/DgxwEGkIJZE/",
   "events": [
-    {
-      "date": "2026-12-10",
-      "end": "03:00",
-      "kind": "dj",
-      "time": "23:00",
-      "title": "NUDE",
-      "url": "https://www.instagram.com/p/Dgqc7B_SBzz/"
-    },
     {
       "date": "2026-12-11",
       "kind": "music",
@@ -53,6 +45,14 @@
       "time": null,
       "title": "Set De Flo",
       "url": "https://www.instagram.com/p/Dgq1woZJjke/"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "music",
+      "note": "EVE; secret late night performance",
+      "time": "22:00",
+      "title": "Female Trouble, Father Figure",
+      "url": "https://www.instagram.com/p/DgxwEGkIJZE/"
     }
   ]
 }

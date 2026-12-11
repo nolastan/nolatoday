@@ -1,18 +1,8 @@
 {
   "venue": "domino",
-  "updated": "2026-12-10",
-  "from": "https://www.instagram.com/p/DgwWiT6JS5I/",
+  "updated": "2026-12-11",
+  "from": "https://www.instagram.com/p/DgyUc51osii/",
   "events": [
-    {
-      "date": "2026-12-10",
-      "doors": "20:00",
-      "kind": "music",
-      "note": "18+",
-      "price": "$10",
-      "time": "21:00",
-      "title": "Mars God, Social Daze, Petits Choux",
-      "url": "https://www.instagram.com/p/DgIfH3-pQvR/"
-    },
     {
       "date": "2026-12-11",
       "kind": "dj",
@@ -70,10 +60,17 @@
       "date": "2026-12-31",
       "kind": "dj",
       "note": "The Domino Effect",
-      "price": "$15",
-      "time": "23:00",
-      "title": "Elliot from Earth, Toki Doki Hoe, Made by Marco Alexander, Zevyman",
-      "url": "https://www.instagram.com/p/Dgssh8RogPe/"
+      "price": "$10",
+      "time": "22:00",
+      "title": "Elliot from Earth, Toki Doki Hoe, Made by Marco Alexander, Zevyman, Maximowav, Jake Ryan",
+      "url": "https://www.instagram.com/p/DgyUc51osii/"
+    },
+    {
+      "date": "2027-02-23",
+      "kind": "music",
+      "time": null,
+      "title": "Reed Turchi",
+      "url": "https://www.instagram.com/reel/Dgx3S4sTMR7/"
     }
   ]
 }

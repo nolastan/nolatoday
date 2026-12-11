@@ -4,7 +4,17 @@
   "icon": "fish",
   "type": "Pop-up",
   "description": "Small snacks and local food fare — oysters, shrimp tostada, crab dip; regular Sundays at Miel Brewery and stops at the Batture.",
-  "from": "https://www.instagram.com/reel/DgnERcsxf4i/",
-  "updated": "2026-12-08",
-  "events": []
+  "from": "https://www.instagram.com/reel/Dg0JbGcTPWu/",
+  "updated": "2026-12-11",
+  "events": [
+    {
+      "confirmedOn": "2026-12-11",
+      "date": "2026-12-11",
+      "end": "19:00",
+      "note": "Oysters and shrimp tostada",
+      "place": "the-batture",
+      "time": "16:00",
+      "url": "https://www.instagram.com/reel/Dg0JbGcTPWu/"
+    }
+  ]
 }

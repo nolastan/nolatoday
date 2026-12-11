@@ -1,7 +1,7 @@
 {
   "venue": "bar-redux",
-  "updated": "2026-12-09",
-  "from": "https://www.instagram.com/p/DgtIN8LAci7/",
+  "updated": "2026-12-11",
+  "from": "https://www.instagram.com/p/DgyU0yNoJXO/",
   "events": [
     {
       "date": "2026-12-11",
@@ -27,6 +27,15 @@
       "time": "21:00",
       "title": "Mayberry, Blue Horse Blue Mountain, Grape Candy",
       "url": "https://www.instagram.com/p/DgtIN8LAci7/"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "dj",
+      "note": "Christmas Party",
+      "price": "No cover",
+      "time": "20:00",
+      "title": "DJ Jumpcut",
+      "url": "https://www.instagram.com/p/DgyU0yNoJXO/"
     },
     {
       "date": "2026-12-23",

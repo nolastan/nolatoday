@@ -176,6 +176,12 @@
     "lat": 29.8933,
     "lng": -90.10937
   },
+  "margaret-place": {
+    "address": "1133 Margaret Pl",
+    "lat": 29.94081,
+    "lng": -90.07246,
+    "name": "Margaret Place"
+  },
   "markeys": {
     "name": "Markey's Bar",
     "address": "640 Louisa St",
