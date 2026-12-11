@@ -115,16 +115,16 @@
     "bar-redux": {
       "ok": true,
       "firstSeen": "2026-11-09T17:58:39.821-06:00",
-      "count": 4,
-      "lastRun": "2026-12-11T09:27:53.349-06:00",
-      "lastSuccess": "2026-12-11T09:27:53.349-06:00",
-      "lastNonEmpty": "2026-12-11T09:27:53.349-06:00",
+      "count": 5,
+      "lastRun": "2026-12-11T14:04:00.475-06:00",
+      "lastSuccess": "2026-12-11T14:04:00.475-06:00",
+      "lastNonEmpty": "2026-12-11T14:04:00.475-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -324,9 +324,9 @@
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
       "count": 8,
-      "lastRun": "2026-12-11T09:27:53.349-06:00",
-      "lastSuccess": "2026-12-11T09:27:53.349-06:00",
-      "lastNonEmpty": "2026-12-11T09:27:53.349-06:00",
+      "lastRun": "2026-12-11T14:04:00.475-06:00",
+      "lastSuccess": "2026-12-11T14:04:00.475-06:00",
+      "lastNonEmpty": "2026-12-11T14:04:00.475-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -618,16 +618,16 @@
     "okay-bar": {
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
-      "count": 7,
-      "lastRun": "2026-12-11T09:27:53.349-06:00",
-      "lastSuccess": "2026-12-11T09:27:53.349-06:00",
-      "lastNonEmpty": "2026-12-11T09:27:53.349-06:00",
+      "count": 6,
+      "lastRun": "2026-12-11T14:04:00.475-06:00",
+      "lastSuccess": "2026-12-11T14:04:00.475-06:00",
+      "lastNonEmpty": "2026-12-11T14:04:00.475-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -651,9 +651,9 @@
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
       "count": 6,
-      "lastRun": "2026-12-11T09:27:53.349-06:00",
-      "lastSuccess": "2026-12-11T09:27:53.349-06:00",
-      "lastNonEmpty": "2026-12-11T09:27:53.349-06:00",
+      "lastRun": "2026-12-11T14:04:00.475-06:00",
+      "lastSuccess": "2026-12-11T14:04:00.475-06:00",
+      "lastNonEmpty": "2026-12-11T14:04:00.475-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -1048,5 +1048,5 @@
       ]
     }
   },
-  "generatedAt": "2026-12-11T09:27:53.349-06:00"
+  "generatedAt": "2026-12-11T14:04:00.475-06:00"
 }
