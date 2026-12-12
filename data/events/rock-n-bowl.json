@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "494292672beb",
-      "title": "Stache Gordon: A Tribute to Queen",
-      "start": "2026-12-11T21:00:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/stache-gordon-a-tribute-to-queen-12-11-26"
-    },
-    {
       "id": "5b934470b709",
       "title": "The Mixed Nuts",
       "start": "2026-12-12T21:00:00-06:00",
@@ -109,6 +103,12 @@
       "title": "Nashville South",
       "start": "2027-01-16T20:30:00-06:00",
       "url": "https://www.rocknbowl.com/event-details/nashville-south-1-16-27"
+    },
+    {
+      "id": "e59d719fd206",
+      "title": "Leroy Thomas & the Zydeco Roadrunners",
+      "start": "2027-01-21T20:00:00-06:00",
+      "url": "https://www.rocknbowl.com/event-details/leroy-thomas-the-zydeco-roadrunners-1-21-27"
     }
   ]
 }

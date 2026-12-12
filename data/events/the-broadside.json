@@ -2,22 +2,10 @@
   "venue": "the-broadside",
   "events": [
     {
-      "id": "56ffd75b5688",
-      "title": "Willow's Symphonic Band Disney Fundraiser",
-      "start": "2026-12-11T18:00:00-06:00",
-      "url": "https://www.simpletix.com/e/willow-s-symphonic-band-disney-fundraiser-tickets-296152"
-    },
-    {
       "id": "8de1335ba7a0",
       "title": "BIG MONI LUV: Holiday Art & Gift Bizarre",
       "start": "2026-12-12T12:00:00-06:00",
       "url": "https://www.simpletix.com/e/big-moni-luv-holiday-art-gift-bizarre-tickets-301464"
-    },
-    {
-      "id": "3c6a996387b1",
-      "title": "Mr. Chris & The Blue House Band - POSTPONED, new date TBA",
-      "start": "2026-12-12T16:00:00-06:00",
-      "url": "https://www.simpletix.com/e/mr-chris-the-blue-house-band-postponed-new-tickets-300254"
     },
     {
       "id": "c52a0f9ffd92",
@@ -30,6 +18,12 @@
       "title": "Beats to Eat Ramen ft Sasha Masakowski",
       "start": "2026-12-14T17:00:00-06:00",
       "url": "https://www.simpletix.com/e/beats-to-eat-ramen-ft-sasha-masakowski-tickets-304223"
+    },
+    {
+      "id": "210b0004095d",
+      "title": "HOMEGROWN PRESENTS: RIDE IN MOVIE THEATER - How The Grinch Stole Christmas (Free Screening)",
+      "start": "2026-12-18T19:00:00-06:00",
+      "url": "https://www.simpletix.com/e/homegrown-presents-ride-in-movie-theater-h-tickets-305484"
     },
     {
       "id": "08664f4f7da7",
@@ -84,6 +78,12 @@
       "title": "Creole String Beans!",
       "start": "2027-01-02T13:00:00-06:00",
       "url": "https://www.simpletix.com/e/creole-string-beans-tickets-304718"
+    },
+    {
+      "id": "c3ee5959f60b",
+      "title": "Mr. Chris & The Blue House Band",
+      "start": "2027-01-02T16:00:00-06:00",
+      "url": "https://www.simpletix.com/e/mr-chris-the-blue-house-band-tickets-300254"
     },
     {
       "id": "a8381ce5589b",

@@ -2,11 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "b349b6d043af",
-      "title": "Paradise Jazz Band",
-      "start": "2026-12-11T14:00:00-06:00"
-    },
-    {
       "id": "6f2cf0ffc41c",
       "title": "Dirty Tuba",
       "start": "2026-12-11T22:00:00-06:00"

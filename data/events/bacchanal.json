@@ -2,18 +2,6 @@
   "venue": "bacchanal",
   "events": [
     {
-      "id": "b6239e3afe53",
-      "title": "David Sigler",
-      "start": "2026-12-11T13:00:00-06:00",
-      "end": "2026-12-11T16:00:00-06:00"
-    },
-    {
-      "id": "e02755828bd1",
-      "title": "Willie Green",
-      "start": "2026-12-11T19:00:00-06:00",
-      "end": "2026-12-11T22:00:00-06:00"
-    },
-    {
       "id": "3466fa244c3f",
       "title": "Charlie Halloran and The Tropicales",
       "start": "2026-12-12T14:00:00-06:00",
@@ -540,6 +528,12 @@
       "title": "Raphael Bas",
       "start": "2027-03-10T12:00:00-06:00",
       "end": "2027-03-10T15:00:00-06:00"
+    },
+    {
+      "id": "ae061fd40c83",
+      "title": "Raphael Bas",
+      "start": "2027-03-11T12:00:00-06:00",
+      "end": "2027-03-11T15:00:00-06:00"
     }
   ]
 }

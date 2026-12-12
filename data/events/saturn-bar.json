@@ -2,20 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "4566da708b6b",
-      "title": "Cam Honcho's B-day Tribute to Techno",
-      "start": "2026-12-11T22:00:00-06:00",
-      "end": "2026-12-12T02:00:00-06:00",
-      "url": "https://dice.fm/event/6b12fa75f545240001e6ad49"
-    },
-    {
-      "id": "7164f998de97",
-      "title": "Mod Dance Party",
-      "start": "2026-12-12T22:00:00-06:00",
-      "end": "2026-12-13T02:00:00-06:00",
-      "url": "https://dice.fm/event/6ac15519e1bbc200012375b1"
-    },
-    {
       "id": "62a1f87a2611",
       "title": "Halloween, Pope, Weird 1000",
       "start": "2026-12-13T21:00:00-06:00",
@@ -86,8 +72,8 @@
       "url": "https://dice.fm/event/6b038a4c8d6c820001ffbf24"
     },
     {
-      "id": "ec36d2954908",
-      "title": "POOR BOYS HEY CHAT EP RELEASE PARTY",
+      "id": "b535ecfd7969",
+      "title": "POOR BOYS EP RELEASE w/ Ila Van and Probably Fine",
       "start": "2026-12-23T21:00:00-06:00",
       "end": "2026-12-24T01:00:00-06:00",
       "url": "https://dice.fm/event/6b12fb87463e4f0001e50c35"
@@ -210,6 +196,20 @@
       "start": "2027-01-21T18:00:00-06:00",
       "end": "2027-01-21T22:00:00-06:00",
       "url": "https://dice.fm/event/6b183cebd76dec0001776428"
+    },
+    {
+      "id": "22226af7a0c3",
+      "title": "The Shitty Stones and She Would",
+      "start": "2027-01-23T21:00:00-06:00",
+      "end": "2027-01-24T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b185dbcf3bb360001b0b931"
+    },
+    {
+      "id": "5d781df42137",
+      "title": "gold connections, fiddler's green, the handgrenades",
+      "start": "2027-01-26T21:00:00-06:00",
+      "end": "2027-01-27T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b10946ab8b37100019d92bc"
     }
   ]
 }

@@ -2,20 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "b908809d4a4b",
-      "title": "Eric Johanson",
-      "start": "2026-12-11T20:00:00-06:00",
-      "end": "2026-12-11T22:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/eric-johanson-2"
-    },
-    {
-      "id": "79ae7b9b9259",
-      "title": "The Rumble",
-      "start": "2026-12-11T23:00:00-06:00",
-      "end": "2026-12-12T01:30:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/the-rumble"
-    },
-    {
       "id": "8baa84a99c5d",
       "title": "Russell Batiste's Birthday Celebration",
       "start": "2026-12-12T19:00:00-06:00",
@@ -42,6 +28,20 @@
       "start": "2026-12-14T19:00:00-06:00",
       "end": "2026-12-14T21:30:00-06:00",
       "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-7pm-9"
+    },
+    {
+      "id": "bcc17e00f9b6",
+      "title": "George Porter Jr. Trio Ft. Chris Adkins (10pm)",
+      "start": "2026-12-14T22:00:00-06:00",
+      "end": "2026-12-15T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-10pm-9"
+    },
+    {
+      "id": "207d9f0ccd34",
+      "title": "Very Good Tuesday Ft. Alvin Ford Jr, John Maestas, Yano, Chris Senac, Carter Wilkenson",
+      "start": "2026-12-15T20:30:00-06:00",
+      "end": "2026-12-16T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-alvin-ford-jr-john-maestas-yano-chris-senac-carter-wilkenson"
     }
   ]
 }

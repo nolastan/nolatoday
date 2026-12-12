@@ -2,12 +2,6 @@
   "venue": "hi-ho",
   "events": [
     {
-      "id": "13d945da622a",
-      "title": "Sassyfras Horny & Lazy Christmas Spectacular",
-      "start": "2026-12-11T19:00:00-06:00",
-      "end": "2026-12-11T22:00:00-06:00"
-    },
-    {
       "id": "01dbbb253e0d",
       "title": "DJ Jungle Joe",
       "start": "2026-12-12T22:00:00-06:00",
@@ -66,6 +60,12 @@
       "title": "80s night",
       "start": "2026-12-24T20:00:00-06:00",
       "end": "2026-12-24T23:00:00-06:00"
+    },
+    {
+      "id": "f6bfc242ba55",
+      "title": "Holiday Hangover",
+      "start": "2026-12-26T22:00:00-06:00",
+      "end": "2026-12-27T01:00:00-06:00"
     },
     {
       "id": "097722d6acb3",
@@ -294,6 +294,12 @@
       "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
       "start": "2027-03-09T20:00:00-06:00",
       "end": "2027-03-09T23:00:00-06:00"
+    },
+    {
+      "id": "f81c4788652e",
+      "title": "80s night",
+      "start": "2027-03-11T20:00:00-06:00",
+      "end": "2027-03-11T23:00:00-06:00"
     }
   ]
 }

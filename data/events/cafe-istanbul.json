@@ -2,20 +2,6 @@
   "venue": "cafe-istanbul",
   "events": [
     {
-      "id": "b3290795c5f1",
-      "title": "Brass & Bones Cabaret",
-      "start": "2026-12-11T19:00:00-06:00",
-      "end": "2026-12-11T21:30:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/cgapjdgrac3a2abwspn74mftxslgzn"
-    },
-    {
-      "id": "5c2074ca7030",
-      "title": "Latin Night",
-      "start": "2026-12-11T22:30:00-06:00",
-      "end": "2026-12-11T23:59:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/latin-night-5"
-    },
-    {
       "id": "206a83502a3f",
       "title": "The Spotlight Show",
       "start": "2026-12-12T20:00:00-06:00",
