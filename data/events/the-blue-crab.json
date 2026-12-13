@@ -2,24 +2,6 @@
   "venue": "the-blue-crab",
   "events": [
     {
-      "id": "357feef4c91f",
-      "title": "ASAP Band",
-      "start": "2026-12-12T12:00:00-06:00",
-      "end": "2026-12-12T16:00:00-06:00"
-    },
-    {
-      "id": "76a4cb2a1005",
-      "title": "Terrence and the Fortress",
-      "start": "2026-12-12T17:00:00-06:00",
-      "end": "2026-12-12T21:00:00-06:00"
-    },
-    {
-      "id": "b8a3331bff9d",
-      "title": "Time Zone Band",
-      "start": "2026-12-13T15:30:00-06:00",
-      "end": "2026-12-13T19:30:00-06:00"
-    },
-    {
       "id": "42a841616bf5",
       "title": "3rd Street",
       "start": "2026-12-18T17:00:00-06:00",

@@ -2,12 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "52b505c0d58c",
-      "title": "New Breed Brass Band",
-      "start": "2026-12-11T22:00:00-06:00",
-      "url": "https://www.eventbrite.com/e/new-breed-brass-band-tickets-2006135129175?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=es1-listing-t&aff=ebdsshcopyurl"
-    },
-    {
       "id": "6f541cdd727a",
       "title": "Young Lion Showcase",
       "start": "2026-12-12T14:30:00-06:00"
@@ -270,11 +264,6 @@
       "id": "9a0a7ce2107a",
       "title": "Vegas Cola Band",
       "start": "2027-01-07T21:00:00-06:00"
-    },
-    {
-      "id": "224b3c919bd9",
-      "title": "Michael Watson & The Alchemy",
-      "start": "2027-01-08T18:00:00-06:00"
     },
     {
       "id": "e8755ad9a458",

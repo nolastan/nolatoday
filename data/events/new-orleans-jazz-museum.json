@@ -2,20 +2,6 @@
   "venue": "new-orleans-jazz-museum",
   "events": [
     {
-      "id": "3fd17e36fc93",
-      "title": "Stanton Moore’s 14th Annual Spirit of New Orleans Drum Camp",
-      "start": "2026-12-12T09:00:00-06:00",
-      "end": "2026-12-12T17:30:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/12/12/spirit-of-new-orleans-drum-camp"
-    },
-    {
-      "id": "469e08175bad",
-      "title": "Cumbiafest",
-      "start": "2026-12-12T18:00:00-06:00",
-      "end": "2026-12-12T21:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/10/10/cumbiafest"
-    },
-    {
       "id": "66d7b3100ad8",
       "title": "Stanton Moore’s 14th Annual Spirit of New Orleans Drum Camp",
       "start": "2026-12-13T09:00:00-06:00",

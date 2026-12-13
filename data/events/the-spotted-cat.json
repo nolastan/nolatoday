@@ -2,16 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "6f2cf0ffc41c",
-      "title": "Dirty Tuba",
-      "start": "2026-12-11T22:00:00-06:00"
-    },
-    {
-      "id": "94f1b303dd00",
-      "title": "New Orleans Cottonmouth Kings",
-      "start": "2026-12-11T22:00:00-06:00"
-    },
-    {
       "id": "7448c140b6c1",
       "title": "Popcorn",
       "start": "2026-12-12T14:00:00-06:00"

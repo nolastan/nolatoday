@@ -100,6 +100,13 @@
       "url": "https://dice.fm/event/6aee0076bafdc50001d70d8e"
     },
     {
+      "id": "a43515ec7b01",
+      "title": "STAH Presents",
+      "start": "2027-01-22T21:00:00-06:00",
+      "end": "2027-01-23T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b1df1bdac71570001f07dc3"
+    },
+    {
       "id": "4cde6b8e6bcc",
       "title": "KDV Afterparty with Howling Giant, Carson, Gatsu, Fen Magus, and Totem",
       "start": "2027-01-23T21:00:00-06:00",
@@ -154,6 +161,13 @@
       "start": "2027-03-08T21:00:00-06:00",
       "end": "2027-03-09T01:00:00-06:00",
       "url": "https://dice.fm/event/6af5001e641a8600019e7693"
+    },
+    {
+      "id": "d40d4054cf81",
+      "title": "Fenne Lily with Sean Solomon and Early Day Miners",
+      "start": "2027-03-12T21:00:00-06:00",
+      "end": "2027-03-13T01:00:00-06:00",
+      "url": "https://dice.fm/event/6ad01624e12f1c0001240dc9"
     }
   ]
 }
