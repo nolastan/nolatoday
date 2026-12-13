@@ -4,17 +4,17 @@
   "icon": "dish",
   "type": "Pop-up",
   "description": "Grilled PNW-style teriyaki plates with rice and salad at New Orleans bars.",
-  "from": "https://www.instagram.com/p/DgxeiMUx7o6/",
-  "updated": "2026-12-10",
+  "from": "https://www.instagram.com/p/Dg5Qv-XxZBT/",
+  "updated": "2026-12-13",
   "events": [
     {
-      "basis": "Flyer: Friday 5 to 9 @ Parleaux",
-      "confirmedOn": "2026-12-10",
-      "date": "2026-12-11",
-      "end": "21:00",
-      "place": "parleaux",
-      "time": "17:00",
-      "url": "https://www.instagram.com/p/DgxeiMUx7o6/"
+      "basis": "Flyer: Markeys TODAY, no time stated",
+      "confirmedOn": "2026-12-13",
+      "date": "2026-12-13",
+      "note": "Philly v Indy",
+      "place": "markeys",
+      "time": null,
+      "url": "https://www.instagram.com/p/Dg5Qv-XxZBT/"
     }
   ]
 }

@@ -1,25 +1,8 @@
 {
   "venue": "bar-redux",
-  "updated": "2026-12-11",
-  "from": "https://www.instagram.com/p/DgyU0yNoJXO/",
+  "updated": "2026-12-13",
+  "from": "https://www.instagram.com/p/Dg4LX9zNuqO/",
   "events": [
-    {
-      "date": "2026-12-11",
-      "kind": "music",
-      "price": "Free",
-      "time": "21:00",
-      "title": "Hobo Gadget Junk",
-      "url": "https://www.instagram.com/p/DgjD3SsBUxE/"
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "dj",
-      "note": "Cumbia Night",
-      "price": "No cover",
-      "time": "22:00",
-      "title": "DJ Vir Uz",
-      "url": "https://www.instagram.com/p/DgqmpKdBdpd/"
-    },
     {
       "date": "2026-12-18",
       "kind": "music",
@@ -45,6 +28,15 @@
       "time": "20:00",
       "title": "DJ Déjà Dû",
       "url": "https://www.instagram.com/p/DgjECNTNofL/"
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "dj",
+      "note": "Box O' Punk",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "DJ Mange",
+      "url": "https://www.instagram.com/p/Dg4LX9zNuqO/"
     }
   ]
 }

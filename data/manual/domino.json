@@ -1,27 +1,8 @@
 {
   "venue": "domino",
-  "updated": "2026-12-12",
-  "from": "https://www.instagram.com/p/Dg0XbCgI36Y/",
+  "updated": "2026-12-13",
+  "from": "https://www.instagram.com/p/Dg3PfXdIA0B/",
   "events": [
-    {
-      "date": "2026-12-12",
-      "doors": "20:00",
-      "kind": "music",
-      "note": "18+",
-      "price": "$10",
-      "time": "21:00",
-      "title": "Donny's Demeanor, The Bomb Pulse, Committeemen",
-      "url": "https://www.instagram.com/p/DgGLYU6IpGp/"
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "dj",
-      "note": "Stereo",
-      "price": "$10",
-      "time": "23:30",
-      "title": "Maximowav, Zevyman, Say Trell",
-      "url": "https://www.instagram.com/p/Dgs-tGOoprV/"
-    },
     {
       "date": "2026-12-15",
       "kind": "music",
@@ -47,6 +28,16 @@
       "time": null,
       "title": "Blood Lovely, Punani Tsunami",
       "url": "https://www.instagram.com/p/DgoG3Z_xnp5/"
+    },
+    {
+      "date": "2026-12-25",
+      "end": "03:00",
+      "kind": "dj",
+      "note": "B2B-BELLS; food and toy drive",
+      "price": "Free",
+      "time": "21:00",
+      "title": "Sunnie, Its2Geek, Vantavega, Stinnxla, Smoove, Milla Boyz, Wattheellie, Dissociator, Naada, Horizen, Nvmconnie, Holly Jean, Snaxx, Magii, B7D, Tunebug",
+      "url": "https://www.instagram.com/p/Dg3PfXdIA0B/"
     },
     {
       "date": "2026-12-31",
