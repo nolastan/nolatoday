@@ -2,18 +2,6 @@
   "venue": "bar-redux",
   "events": [
     {
-      "id": "543834afc376",
-      "title": "Hobo Gadget Junk",
-      "start": "2026-12-11T21:00:00-06:00",
-      "url": "https://www.instagram.com/p/DgjD3SsBUxE/"
-    },
-    {
-      "id": "1c94d28aaac6",
-      "title": "DJ Vir Uz",
-      "start": "2026-12-12T22:00:00-06:00",
-      "url": "https://www.instagram.com/p/DgqmpKdBdpd/"
-    },
-    {
       "id": "3404deaba2a4",
       "title": "Mayberry, Blue Horse Blue Mountain, Grape Candy",
       "start": "2026-12-18T21:00:00-06:00",
@@ -31,6 +19,12 @@
       "start": "2026-12-23T20:00:00-06:00",
       "end": "2026-12-24T00:00:00-06:00",
       "url": "https://www.instagram.com/p/DgjECNTNofL/"
+    },
+    {
+      "id": "01c0c3a2d0f2",
+      "title": "DJ Mange",
+      "start": "2026-12-26T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/Dg4LX9zNuqO/"
     }
   ]
 }

@@ -2,18 +2,6 @@
   "venue": "domino",
   "events": [
     {
-      "id": "28927b838e79",
-      "title": "Donny's Demeanor, The Bomb Pulse, Committeemen",
-      "start": "2026-12-12T21:00:00-06:00",
-      "url": "https://www.instagram.com/p/DgGLYU6IpGp/"
-    },
-    {
-      "id": "e0de245013a8",
-      "title": "Maximowav, Zevyman, Say Trell",
-      "start": "2026-12-12T23:30:00-06:00",
-      "url": "https://www.instagram.com/p/Dgs-tGOoprV/"
-    },
-    {
       "id": "7de995c4966c",
       "title": "Augusta Cowpunk Collective, Rare Seed, Dumbster",
       "start": "2026-12-15T20:00:00-06:00",
@@ -31,6 +19,13 @@
       "title": "Blood Lovely, Punani Tsunami",
       "start": "2026-12-19T20:30:00-06:00",
       "url": "https://www.instagram.com/p/DgoG3Z_xnp5/"
+    },
+    {
+      "id": "2d9d36e9ee83",
+      "title": "Sunnie, Its2Geek, Vantavega, Stinnxla, Smoove, Milla Boyz, Wattheellie, Dissociator, Naada, Horizen, Nvmconnie, Holly Jean, Snaxx, Magii, B7D, Tunebug",
+      "start": "2026-12-25T21:00:00-06:00",
+      "end": "2026-12-26T03:00:00-06:00",
+      "url": "https://www.instagram.com/p/Dg3PfXdIA0B/"
     },
     {
       "id": "c80b42060632",

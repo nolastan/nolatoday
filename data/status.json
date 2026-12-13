@@ -115,16 +115,16 @@
     "bar-redux": {
       "ok": true,
       "firstSeen": "2026-11-09T17:58:39.821-06:00",
-      "count": 5,
-      "lastRun": "2026-12-12T22:44:03.066-06:00",
-      "lastSuccess": "2026-12-12T22:44:03.066-06:00",
-      "lastNonEmpty": "2026-12-12T22:44:03.066-06:00",
+      "count": 4,
+      "lastRun": "2026-12-13T12:05:53.415-06:00",
+      "lastSuccess": "2026-12-13T12:05:53.415-06:00",
+      "lastNonEmpty": "2026-12-13T12:05:53.415-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 5
+          "count": 4
         }
       ]
     },
@@ -227,16 +227,16 @@
     "cafe-negril": {
       "ok": true,
       "firstSeen": "2026-11-15T13:41:23.420-06:00",
-      "count": 2,
-      "lastRun": "2026-12-12T22:44:03.066-06:00",
-      "lastSuccess": "2026-12-12T22:44:03.066-06:00",
-      "lastNonEmpty": "2026-12-12T22:44:03.066-06:00",
+      "count": 3,
+      "lastRun": "2026-12-13T12:05:53.415-06:00",
+      "lastSuccess": "2026-12-13T12:05:53.415-06:00",
+      "lastNonEmpty": "2026-12-13T12:05:53.415-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -323,16 +323,16 @@
     "domino": {
       "ok": true,
       "firstSeen": "2026-11-09T18:16:00.481-06:00",
-      "count": 7,
-      "lastRun": "2026-12-12T22:44:03.066-06:00",
-      "lastSuccess": "2026-12-12T22:44:03.066-06:00",
-      "lastNonEmpty": "2026-12-12T22:44:03.066-06:00",
+      "count": 6,
+      "lastRun": "2026-12-13T12:05:53.415-06:00",
+      "lastSuccess": "2026-12-13T12:05:53.415-06:00",
+      "lastNonEmpty": "2026-12-13T12:05:53.415-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -1048,5 +1048,5 @@
       ]
     }
   },
-  "generatedAt": "2026-12-12T22:44:03.066-06:00"
+  "generatedAt": "2026-12-13T12:05:53.415-06:00"
 }
