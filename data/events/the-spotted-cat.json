@@ -2,21 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "7448c140b6c1",
-      "title": "Popcorn",
-      "start": "2026-12-12T14:00:00-06:00"
-    },
-    {
-      "id": "485a7e024000",
-      "title": "Shake'em Up Jazz Band",
-      "start": "2026-12-12T18:00:00-06:00"
-    },
-    {
-      "id": "7273ee92fe77",
-      "title": "Kid Chocolate & The Free POC",
-      "start": "2026-12-12T22:00:00-06:00"
-    },
-    {
       "id": "0bede15a891f",
       "title": "Jacky Blaire & The Hot Biscuits",
       "start": "2026-12-13T14:00:00-06:00"

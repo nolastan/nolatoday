@@ -2,12 +2,6 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "ae7baa1cd408",
-      "title": "OPEN DECK THE HALLS",
-      "start": "2026-12-12T22:00:00-06:00",
-      "url": "https://www.santosbar.com/tm-event/open-deck-the-halls/"
-    },
-    {
       "id": "cdc2bf1f6365",
       "title": "BLACK MASS KARAOKE with KJ*EJ",
       "start": "2026-12-14T22:00:00-06:00",

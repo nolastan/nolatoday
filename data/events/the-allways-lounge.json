@@ -2,41 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "75abdaba69c9",
-      "title": "Psychedelic Speakeasy (burlesque)",
-      "start": "2026-12-11T22:30:00-06:00",
-      "end": "2026-12-12T01:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2304/1797049800000/36"
-    },
-    {
-      "id": "fdcc64f24cc1",
-      "title": "Variété DeVille* – New Orleans Cabaret & Variety",
-      "start": "2026-12-11T23:00:00-06:00",
-      "end": "2026-12-12T01:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3694/1797051600000/38"
-    },
-    {
-      "id": "0cf42c58a7a4",
-      "title": "Diva presents: LADIES NIGHT! (burlesque)",
-      "start": "2026-12-12T17:00:00-06:00",
-      "end": "2026-12-12T18:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4333/1797116400000/12"
-    },
-    {
-      "id": "7a09ac96228b",
-      "title": "Van Ella Bordella (burlesque)",
-      "start": "2026-12-12T19:00:00-06:00",
-      "end": "2026-12-12T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1997/1797123600000/103"
-    },
-    {
-      "id": "e0df0fb0b6c0",
-      "title": "Ficheraz: Live Latin Band & Burlesque",
-      "start": "2026-12-12T20:00:00-06:00",
-      "end": "2026-12-12T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3680/1797127200000"
-    },
-    {
       "id": "aa154fcdcae3",
       "title": "Vampyre Cabaret (burlesque,camp & live music)",
       "start": "2026-12-12T22:30:00-06:00",
@@ -1028,6 +993,13 @@
       "start": "2027-01-23T22:30:00-06:00",
       "end": "2027-01-24T00:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4473/1800765000000"
+    },
+    {
+      "id": "0eaca85bf77f",
+      "title": "Sapphic Speakeasy",
+      "start": "2027-01-24T13:00:00-06:00",
+      "end": "2027-01-24T15:00:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4664/1800817200000"
     },
     {
       "id": "69bf17d46c11",

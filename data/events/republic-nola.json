@@ -2,12 +2,6 @@
   "venue": "republic-nola",
   "events": [
     {
-      "id": "e5e21ae392e8",
-      "title": "PEEKABOO",
-      "start": "2026-12-12T23:00:00-06:00",
-      "url": "https://republicnola.com/event/peekaboo-3/"
-    },
-    {
       "id": "565497adbc02",
       "title": "REWIND: 2000s + 2010s",
       "start": "2026-12-18T23:00:00-06:00",

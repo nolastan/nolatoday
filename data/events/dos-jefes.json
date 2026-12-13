@@ -2,12 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "c539966550f3",
-      "title": "BassX",
-      "start": "2026-12-12T21:00:00-06:00",
-      "url": "https://dosjefes.com/events/bassx-2/"
-    },
-    {
       "id": "0e3745ccd9be",
       "title": "Ethan Winograd",
       "start": "2026-12-13T20:00:00-06:00",

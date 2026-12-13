@@ -2,20 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "8baa84a99c5d",
-      "title": "Russell Batiste's Birthday Celebration",
-      "start": "2026-12-12T19:00:00-06:00",
-      "end": "2026-12-12T23:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/russell-batistes-birthday-celebration"
-    },
-    {
-      "id": "572d2ee69f58",
-      "title": "Flow Tribe Christmas Crunktacular",
-      "start": "2026-12-12T23:00:00-06:00",
-      "end": "2026-12-13T02:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/flow-tribe-christmas-crunktacular"
-    },
-    {
       "id": "22f6840d0c44",
       "title": "Tiago Guy Quartet",
       "start": "2026-12-13T20:00:00-06:00",
@@ -42,6 +28,20 @@
       "start": "2026-12-15T20:30:00-06:00",
       "end": "2026-12-16T00:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-alvin-ford-jr-john-maestas-yano-chris-senac-carter-wilkenson"
+    },
+    {
+      "id": "9da25623d44e",
+      "title": "James Jordan & the Situation",
+      "start": "2026-12-16T19:00:00-06:00",
+      "end": "2026-12-16T22:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/james-jordan-the-situation"
+    },
+    {
+      "id": "872c5d5ad105",
+      "title": "Bookers Birthday Bash",
+      "start": "2026-12-17T19:00:00-06:00",
+      "end": "2026-12-17T23:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/bookers-birthday-bash"
     }
   ]
 }

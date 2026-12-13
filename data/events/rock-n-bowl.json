@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "5b934470b709",
-      "title": "The Mixed Nuts",
-      "start": "2026-12-12T21:00:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/the-mixed-nuts-12-12-26-1"
-    },
-    {
       "id": "3c576ac270a1",
       "title": "Nathan & the Zydeco Cha Chas",
       "start": "2026-12-17T20:00:00-06:00",
@@ -109,6 +103,12 @@
       "title": "Leroy Thomas & the Zydeco Roadrunners",
       "start": "2027-01-21T20:00:00-06:00",
       "url": "https://www.rocknbowl.com/event-details/leroy-thomas-the-zydeco-roadrunners-1-21-27"
+    },
+    {
+      "id": "32e84b36464a",
+      "title": "Geno Delafose & French Rockin' Boogie",
+      "start": "2027-01-28T20:00:00-06:00",
+      "url": "https://www.rocknbowl.com/event-details/geno-delafose-french-rockin-boogie-1-28-27"
     }
   ]
 }

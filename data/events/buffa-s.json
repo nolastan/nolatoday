@@ -2,18 +2,6 @@
   "venue": "buffa-s",
   "events": [
     {
-      "id": "30613c1301de",
-      "title": "Happy Holigays Drag Brunch",
-      "start": "2026-12-12T11:00:00-06:00",
-      "url": "https://www.buffasbar.com/events/happy-holigays-drag-brunch-261212"
-    },
-    {
-      "id": "c4b0d2241d9f",
-      "title": "Matthew Marcus McDaniel",
-      "start": "2026-12-12T19:00:00-06:00",
-      "url": "https://www.buffasbar.com/events/matthew-marcus-mcdaniel-261212"
-    },
-    {
       "id": "faac37d0604e",
       "title": "Traditional Jazz Brunch w/ Some Like it Hot",
       "start": "2026-12-13T11:00:00-06:00",
@@ -102,6 +90,12 @@
       "title": "Tom McDermott w/ Seva Venet",
       "start": "2026-12-31T20:00:00-06:00",
       "url": "https://www.buffasbar.com/events/tom-mcdermott-w-seva-venet-263112"
+    },
+    {
+      "id": "9f3ead272e20",
+      "title": "Traditional Jazz Brunch w/ Some Like it Hot",
+      "start": "2027-01-01T11:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/traditional-jazz-brunch-w-some-like-it-hot270101"
     },
     {
       "id": "2100f0467ce2",

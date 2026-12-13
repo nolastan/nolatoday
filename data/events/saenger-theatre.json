@@ -2,12 +2,6 @@
   "venue": "saenger-theatre",
   "events": [
     {
-      "id": "88cd7a87b748",
-      "title": "Buena Vista Social Club",
-      "start": "2026-12-13T13:00:00-06:00",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-P-a"
-    },
-    {
       "id": "13b7fe7a064e",
       "title": "Buena Vista Social Club",
       "start": "2026-12-13T18:30:00-06:00",
