@@ -2,13 +2,6 @@
   "venue": "new-orleans-jazz-museum",
   "events": [
     {
-      "id": "66d7b3100ad8",
-      "title": "Stanton Moore’s 14th Annual Spirit of New Orleans Drum Camp",
-      "start": "2026-12-13T09:00:00-06:00",
-      "end": "2026-12-13T20:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/12/13/spirit-of-new-orleans-drum-camp"
-    },
-    {
       "id": "45efb525ef68",
       "title": "Balcony Show sponsored by the Positive Vibrations Foundation presents the Carl LeBlanc Holiday Show with Connie Whitfield Fitch and Dwight Fitch, Sr.",
       "start": "2026-12-15T17:00:00-06:00",

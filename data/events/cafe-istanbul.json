@@ -2,13 +2,6 @@
   "venue": "cafe-istanbul",
   "events": [
     {
-      "id": "011493c87d5d",
-      "title": "I Drag SZN 4",
-      "start": "2026-12-13T20:00:00-06:00",
-      "end": "2026-12-13T23:59:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/i-drag-szn-4"
-    },
-    {
       "id": "b042db4ca244",
       "title": "Sharon Martin & Friends",
       "start": "2026-12-15T18:30:00-06:00",

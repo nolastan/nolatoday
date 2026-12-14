@@ -2,12 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "0e3745ccd9be",
-      "title": "Ethan Winograd",
-      "start": "2026-12-13T20:00:00-06:00",
-      "url": "https://dosjefes.com/events/ethan-winogard-3/"
-    },
-    {
       "id": "ecd276bc2a3e",
       "title": "JOHN FOHL",
       "start": "2026-12-14T20:30:00-06:00",

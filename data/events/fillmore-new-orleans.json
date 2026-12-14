@@ -2,12 +2,6 @@
   "venue": "fillmore-new-orleans",
   "events": [
     {
-      "id": "2a3954fdfe4c",
-      "title": "A.J. Croce Presents CROCE PLAYS CROCE",
-      "start": "2026-12-13T19:00:00-06:00",
-      "url": "https://www.ticketmaster.com/aj-croce-presents-croce-plays-croce-new-orleans-louisiana-12-13-2026/event/1B00650DB435D08B"
-    },
-    {
       "id": "c74d31222cb2",
       "title": "Will Downing",
       "start": "2026-12-17T19:00:00-06:00",
@@ -48,6 +42,12 @@
       "title": "Lucky Daye - The ALOUD! Tour",
       "start": "2027-03-05T19:00:00-06:00",
       "url": "https://www.ticketmaster.com/lucky-daye-the-aloud-tour-new-orleans-louisiana-03-05-2027/event/1B00654BEDA39D3D"
+    },
+    {
+      "id": "994caebc42b5",
+      "title": "New Order",
+      "start": "2027-03-13T19:00:00-06:00",
+      "url": "https://www.ticketmaster.com/new-order-new-orleans-louisiana-03-13-2027/event/1B006562CD42E3A7"
     }
   ]
 }

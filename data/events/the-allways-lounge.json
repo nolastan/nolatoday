@@ -2,48 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "aa154fcdcae3",
-      "title": "Vampyre Cabaret (burlesque,camp & live music)",
-      "start": "2026-12-12T22:30:00-06:00",
-      "end": "2026-12-13T00:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3705/1797136200000/40"
-    },
-    {
-      "id": "7a6f9ef6479a",
-      "title": "Tears&Tassels (burlesque)",
-      "start": "2026-12-12T23:00:00-06:00",
-      "end": "2026-12-13T01:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4613/1797138000000"
-    },
-    {
-      "id": "92d8185e9be5",
-      "title": "Lords of Leather Royalty Announcement",
-      "start": "2026-12-13T17:00:00-06:00",
-      "end": "2026-12-13T18:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4617/1797202800000"
-    },
-    {
-      "id": "2bccb1a086d4",
-      "title": "Van Ella Bordella (burlesque)",
-      "start": "2026-12-13T19:00:00-06:00",
-      "end": "2026-12-13T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1997/1797210000000/104"
-    },
-    {
-      "id": "19fdf3918895",
-      "title": "Swing Night (live music & dance lessons)",
-      "start": "2026-12-13T20:00:00-06:00",
-      "end": "2026-12-13T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1860/1797213600000"
-    },
-    {
-      "id": "049c1f4c4889",
-      "title": "CAT-ASStrophe (burlesque)",
-      "start": "2026-12-13T22:30:00-06:00",
-      "end": "2026-12-13T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4469/1797222600000"
-    },
-    {
       "id": "38ded1773216",
       "title": "Betsy Propane Smoke Show (live music & burlesque)",
       "start": "2026-12-14T19:00:00-06:00",
@@ -2028,6 +1986,34 @@
       "start": "2027-03-12T22:30:00-06:00",
       "end": "2027-03-13T00:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4564/1804912200000"
+    },
+    {
+      "id": "d0564a64b27f",
+      "title": "Ladies Night (burlesque)",
+      "start": "2027-03-13T17:00:00-06:00",
+      "end": "2027-03-13T18:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4470/1804978800000"
+    },
+    {
+      "id": "ec9ecbc9cc03",
+      "title": "Van Ella Bordella (burlesque)",
+      "start": "2027-03-13T19:00:00-06:00",
+      "end": "2027-03-13T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/1997/1804986000000/118"
+    },
+    {
+      "id": "d08b9582b0a9",
+      "title": "Ficheraz: Live Latin Band & Burlesque",
+      "start": "2027-03-13T20:00:00-06:00",
+      "end": "2027-03-13T21:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/3680/1804989600000"
+    },
+    {
+      "id": "d8b05530219d",
+      "title": "CLASS: A Classic New Orleans Burlesque Show",
+      "start": "2027-03-13T22:30:00-06:00",
+      "end": "2027-03-14T00:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4307/1804912200000/29"
     }
   ]
 }

@@ -2,13 +2,6 @@
   "venue": "siberia",
   "events": [
     {
-      "id": "9f5753b96441",
-      "title": "The People's Note",
-      "start": "2026-12-13T19:30:00-06:00",
-      "end": "2026-12-13T23:30:00-06:00",
-      "url": "https://dice.fm/event/6b05d63dba3f0c0001e7e171"
-    },
-    {
       "id": "1614a9d8ca3c",
       "title": "Kazha with Soul Giant and Vedas",
       "start": "2026-12-17T21:00:00-06:00",
@@ -161,6 +154,13 @@
       "start": "2027-03-12T21:00:00-06:00",
       "end": "2027-03-13T01:00:00-06:00",
       "url": "https://dice.fm/event/6ad01624e12f1c0001240dc9"
+    },
+    {
+      "id": "e3094795d5c2",
+      "title": "Wild Pink with Why Bonnie",
+      "start": "2027-03-13T21:00:00-06:00",
+      "end": "2027-03-14T01:00:00-06:00",
+      "url": "https://dice.fm/event/6ae24b3c8294f2000163d2f5"
     }
   ]
 }

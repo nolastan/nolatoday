@@ -2,22 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "b7f66b11b38a",
-      "title": "Christmas Market Fundraiser",
-      "start": "2026-12-13T17:30:00-06:00",
-      "url": "https://www.eventbrite.com/e/asian-christmas-market-fundraiser-tickets-2005436041184?aff=oddtdtcreator"
-    },
-    {
-      "id": "abc5d01b14bf",
-      "title": "Paradise Jazz Band",
-      "start": "2026-12-13T18:00:00-06:00"
-    },
-    {
-      "id": "eb336845329a",
-      "title": "The Jump Hounds",
-      "start": "2026-12-13T21:30:00-06:00"
-    },
-    {
       "id": "b44d9c314c92",
       "title": "Secret Six Jazz Band",
       "start": "2026-12-14T18:00:00-06:00"
@@ -433,6 +417,11 @@
       "id": "289f6e4f69cf",
       "title": "Tuba Skinny",
       "start": "2027-02-20T18:00:00-06:00"
+    },
+    {
+      "id": "7c3ac710c9f1",
+      "title": "Tuba Skinny",
+      "start": "2027-03-13T18:00:00-06:00"
     }
   ]
 }
