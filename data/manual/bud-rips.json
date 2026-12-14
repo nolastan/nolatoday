@@ -1,6 +1,16 @@
 {
   "venue": "bud-rips",
-  "updated": "2026-11-29",
-  "from": "https://www.instagram.com/p/DgJGT0UBoS9/",
-  "events": []
+  "updated": "2026-12-14",
+  "from": "https://www.instagram.com/p/Dg5vVqMk-sh/",
+  "events": [
+    {
+      "date": "2026-12-18",
+      "end": "02:00",
+      "kind": "music",
+      "note": "Outer Orbit; all vinyl",
+      "time": "22:00",
+      "title": "Johnny Rocket",
+      "url": "https://www.instagram.com/p/Dg5vVqMk-sh/"
+    }
+  ]
 }
