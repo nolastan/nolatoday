@@ -4,16 +4,18 @@
   "icon": "dish",
   "type": "Food truck",
   "description": "Colombian food — small-batch provisions, pickles, jam and hot sauce; food truck at the Batture plus pop-ups at markets and breweries around town.",
-  "from": "https://www.instagram.com/p/DgydTBON0At/",
-  "updated": "2026-12-11",
+  "from": "https://www.instagram.com/p/Dg-iWhdSrzm/",
+  "updated": "2026-12-15",
   "events": [
     {
-      "confirmedOn": "2026-12-02",
+      "basis": "Host post Dec 15: Holiday Gift Market 11am-4pm, food by WASKA",
+      "confirmedOn": "2026-12-15",
       "date": "2026-12-19",
+      "end": "16:00",
       "note": "Holiday Gift Market",
       "place": "music-box-village",
-      "time": null,
-      "url": "https://www.instagram.com/p/Dgc__MhSg11/"
+      "time": "11:00",
+      "url": "https://www.instagram.com/p/Dg-iWhdSrzm/"
     },
     {
       "basis": "Host post: WASKA holiday menu at Velitas en Posada",

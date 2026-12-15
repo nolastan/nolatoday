@@ -1,26 +1,8 @@
 {
   "venue": "poor-boys-bar",
-  "updated": "2026-12-11",
-  "from": "https://www.instagram.com/p/DgxwEGkIJZE/",
+  "updated": "2026-12-15",
+  "from": "https://www.instagram.com/p/Dg8Yc0JEkce/",
   "events": [
-    {
-      "date": "2026-12-11",
-      "kind": "music",
-      "note": "Booty Bounce To This; hosted by Motha Nola",
-      "price": "$10",
-      "time": "23:00",
-      "title": "Hoodbabyblu, DJ Rakimbeau, Wannie Nextdoor, Kilo Bauud",
-      "url": "https://www.instagram.com/p/Df7k4j6oOmf/"
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "music",
-      "note": "Yelloww's 25th birthday party; performances by CSG, NBFL, Potnaz Worldwide",
-      "price": "$10",
-      "time": "22:00",
-      "title": "Wannie Online, Existencebyshel, Sunnie",
-      "url": "https://www.instagram.com/p/Df7yK5Bi1wd/"
-    },
     {
       "date": "2026-12-17",
       "kind": "music",
@@ -37,6 +19,15 @@
       "time": "23:00",
       "title": "Michael Magnan, Fünke, Bouffant Bouffant",
       "url": "https://www.instagram.com/p/DgY6309FbmC/"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "dj",
+      "note": "The next to last Xmas Party",
+      "price": "$8 presale",
+      "time": "22:30",
+      "title": "NOTSCAREDTOCRY, Jake Ryan, Marco Alexander",
+      "url": "https://www.instagram.com/p/Dg8Yc0JEkce/"
     },
     {
       "date": "2026-12-26",

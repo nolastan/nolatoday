@@ -1,51 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-09",
-      "kind": "music",
-      "note": "Hump Day Happy Hour Show; open mic comedy follows",
-      "time": "21:00",
-      "title": "Lenny Zenith",
-      "url": "https://www.instagram.com/p/DgasMyUjqWC/"
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "music",
-      "time": "20:00",
-      "title": "Kathryn Rose Wood, Mikayla Braun, Joy Clark, Lilli Lewis",
-      "url": "https://www.instagram.com/p/DgasMyUjqWC/"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "music",
-      "time": "21:00",
-      "title": "Cally Cole & The Cosmos, Fantasy Non Fiction",
-      "url": "https://www.instagram.com/p/DgasMyUjqWC/"
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "music",
-      "time": "20:00",
-      "title": "CCBRC, Boxers & Bowties",
-      "url": "https://www.instagram.com/p/DgasMyUjqWC/"
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "music",
-      "note": "Giddy Up 2 Step",
-      "price": "$10",
-      "time": "19:30",
-      "title": "The Itchy Stitches",
-      "url": "https://www.instagram.com/p/DgsmXJUm8Zw/"
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "music",
-      "time": "22:00",
-      "title": "Biscuits N' Jam",
-      "url": "https://www.instagram.com/p/DgasMyUjqWC/"
-    },
-    {
       "date": "2026-12-16",
       "kind": "music",
       "note": "Hump Day Happy Hour Show; open mic comedy follows",
@@ -110,9 +65,18 @@
       "time": "21:00",
       "title": "Uptown Hoedown: NOLA Allstar Bluegrass Jam",
       "url": "https://www.instagram.com/p/DgasMyUjqWC/"
+    },
+    {
+      "date": "2027-01-08",
+      "doors": "20:00",
+      "kind": "music",
+      "price": "$10",
+      "time": "21:00",
+      "title": "Big Red",
+      "url": "https://www.instagram.com/p/Dg8AjttkfBv/"
     }
   ],
-  "from": "https://www.instagram.com/p/DgsmXJUm8Zw/",
-  "updated": "2026-12-09",
+  "from": "https://www.instagram.com/p/Dg8AjttkfBv/",
+  "updated": "2026-12-15",
   "venue": "carrollton-station"
 }

@@ -4,18 +4,18 @@
   "icon": "dish",
   "type": "Food truck",
   "description": "Loaded potatoes and more, Tue–Fri 11am–2pm at rotating spots around town.",
-  "from": "https://www.instagram.com/p/Dgxg_GMG246/",
-  "updated": "2026-12-10",
+  "from": "https://www.instagram.com/p/Dg-ccv0B9i3/",
+  "updated": "2026-12-15",
   "events": [
     {
-      "basis": "Same-day post Dec 10",
-      "confirmedOn": "2026-12-10",
-      "date": "2026-12-10",
+      "basis": "Same-day post Dec 15",
+      "confirmedOn": "2026-12-15",
+      "date": "2026-12-15",
       "end": "14:00",
-      "note": "Loaded potatoes",
+      "note": "Taco Tuesday",
       "place": "1515-poydras",
       "time": "11:00",
-      "url": "https://www.instagram.com/p/Dgxg_GMG246/"
+      "url": "https://www.instagram.com/p/Dg-ccv0B9i3/"
     }
   ]
 }
