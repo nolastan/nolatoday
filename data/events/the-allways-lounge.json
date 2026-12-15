@@ -2,27 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "38ded1773216",
-      "title": "Betsy Propane Smoke Show (live music & burlesque)",
-      "start": "2026-12-14T19:00:00-06:00",
-      "end": "2026-12-14T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2864/1797296400000"
-    },
-    {
-      "id": "7cab134abbd2",
-      "title": "Everybody's Dead!",
-      "start": "2026-12-14T19:00:00-06:00",
-      "end": "2026-12-14T21:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4637/1797296400000"
-    },
-    {
-      "id": "ca5fe9cabeba",
-      "title": "Almost Naked Karaoke",
-      "start": "2026-12-14T21:30:00-06:00",
-      "end": "2026-12-14T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2269/1797305400000"
-    },
-    {
       "id": "5bad0b068824",
       "title": "Blast from the Past (burlesque)",
       "start": "2026-12-15T19:00:00-06:00",
@@ -953,6 +932,13 @@
       "url": "https://tockify.com/allwayslounge/detail/4473/1800765000000"
     },
     {
+      "id": "989dbe751020",
+      "title": "Tears&Tassels (An Emo Cabaret)",
+      "start": "2027-01-23T23:00:00-06:00",
+      "end": "2027-01-24T00:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4665/1800766800000"
+    },
+    {
       "id": "0eaca85bf77f",
       "title": "Sapphic Speakeasy",
       "start": "2027-01-24T13:00:00-06:00",
@@ -1534,6 +1520,13 @@
       "url": "https://tockify.com/allwayslounge/detail/4535/1803099600000"
     },
     {
+      "id": "3ddcca3f762b",
+      "title": "Tears&Tassels (An Emo Cabaret)",
+      "start": "2027-02-20T17:00:00-06:00",
+      "end": "2027-02-20T18:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4665/1803164400000/1"
+    },
+    {
       "id": "4a3fdde4806d",
       "title": "Hollywood Babylon",
       "start": "2027-02-20T19:00:00-06:00",
@@ -2014,6 +2007,41 @@
       "start": "2027-03-13T22:30:00-06:00",
       "end": "2027-03-14T00:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4307/1804912200000/29"
+    },
+    {
+      "id": "3eb3a2c6742e",
+      "title": "Tears&Tassels (An Emo Cabaret)",
+      "start": "2027-03-13T23:00:00-06:00",
+      "end": "2027-03-14T00:30:00-06:00",
+      "url": "https://tockify.com/allwayslounge/detail/4665/1805000400000/2"
+    },
+    {
+      "id": "9cbab92d381a",
+      "title": "DeVille+Musselwhite Salon (live music & burlesque)",
+      "start": "2027-03-14T17:00:00-05:00",
+      "end": "2027-03-14T18:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4559/1805061600000"
+    },
+    {
+      "id": "f91d431a88c6",
+      "title": "Van Ella Bordella (burlesque)",
+      "start": "2027-03-14T19:00:00-05:00",
+      "end": "2027-03-14T21:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/1997/1805068800000/119"
+    },
+    {
+      "id": "e416c16351fa",
+      "title": "Swing Night (live music & dance lessons)",
+      "start": "2027-03-14T20:00:00-05:00",
+      "end": "2027-03-14T23:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/1860/1805072400000"
+    },
+    {
+      "id": "a577301ced51",
+      "title": "Rocky Horror Striptease Show Shadowcast",
+      "start": "2027-03-14T22:30:00-05:00",
+      "end": "2027-03-15T01:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4651/1805081400000/2"
     }
   ]
 }

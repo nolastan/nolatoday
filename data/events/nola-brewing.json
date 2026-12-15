@@ -2,12 +2,6 @@
   "venue": "nola-brewing",
   "events": [
     {
-      "id": "881f40b0f783",
-      "title": "The Bluegrass Pickin' Party",
-      "start": "2026-12-14T19:00:00-06:00",
-      "end": "2026-12-14T21:00:00-06:00"
-    },
-    {
       "id": "bd64142a7ce5",
       "title": "Busted on Bourbon",
       "start": "2026-12-18T19:00:00-06:00",
@@ -24,6 +18,18 @@
       "title": "FREE LIVE SHOW: The Hunks of Coal",
       "start": "2026-12-20T17:00:00-06:00",
       "end": "2026-12-20T20:00:00-06:00"
+    },
+    {
+      "id": "eb3d77e26d40",
+      "title": "The Bluegrass Pickin' Party",
+      "start": "2026-12-21T19:00:00-06:00",
+      "end": "2026-12-21T21:00:00-06:00"
+    },
+    {
+      "id": "e67329f14084",
+      "title": "Jamie Bernstein and Zen Cowboys",
+      "start": "2026-12-26T19:00:00-06:00",
+      "end": "2026-12-26T22:00:00-06:00"
     },
     {
       "id": "585ec45a923e",

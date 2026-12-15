@@ -2,12 +2,6 @@
   "venue": "the-broadside",
   "events": [
     {
-      "id": "757da36c3482",
-      "title": "Beats to Eat Ramen ft Sasha Masakowski",
-      "start": "2026-12-14T17:00:00-06:00",
-      "url": "https://www.simpletix.com/e/beats-to-eat-ramen-ft-sasha-masakowski-tickets-304223"
-    },
-    {
       "id": "210b0004095d",
       "title": "HOMEGROWN PRESENTS: RIDE IN MOVIE THEATER - How The Grinch Stole Christmas (Free Screening)",
       "start": "2026-12-18T19:00:00-06:00",
@@ -30,6 +24,12 @@
       "title": "Free Screening - ELF!",
       "start": "2026-12-20T18:00:00-06:00",
       "url": "https://www.simpletix.com/e/free-screening-elf-tickets-303040"
+    },
+    {
+      "id": "72b8960bcdbf",
+      "title": "Beats to Eat Ramen ft Sasha Masakowski",
+      "start": "2026-12-21T17:00:00-06:00",
+      "url": "https://www.simpletix.com/e/beats-to-eat-ramen-ft-sasha-masakowski-tickets-304223"
     },
     {
       "id": "fe2f880418b8",

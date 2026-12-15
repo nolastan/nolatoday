@@ -2,20 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "e06fe2695ebc",
-      "title": "George Porter Jr. Trio Ft. Chris Adkins (7pm)",
-      "start": "2026-12-14T19:00:00-06:00",
-      "end": "2026-12-14T21:30:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-7pm-9"
-    },
-    {
-      "id": "bcc17e00f9b6",
-      "title": "George Porter Jr. Trio Ft. Chris Adkins (10pm)",
-      "start": "2026-12-14T22:00:00-06:00",
-      "end": "2026-12-15T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-10pm-9"
-    },
-    {
       "id": "207d9f0ccd34",
       "title": "Very Good Tuesday Ft. Alvin Ford Jr, John Maestas, Yano, Chris Senac, Carter Wilkenson",
       "start": "2026-12-15T20:30:00-06:00",
@@ -42,6 +28,20 @@
       "start": "2026-12-18T20:00:00-06:00",
       "end": "2026-12-18T22:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/walters-83rd-heavenly-birthday"
+    },
+    {
+      "id": "47cfb1fda9da",
+      "title": "The Quikening",
+      "start": "2026-12-19T22:00:00-06:00",
+      "end": "2026-12-20T01:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/the-quikening-1"
+    },
+    {
+      "id": "e752eb59a1a0",
+      "title": "Very Good Tuesday Ft. David Torkanowsky, Ari Teitel, Pat Casey, Brad Walker, & Peter Varnado",
+      "start": "2026-12-22T20:30:00-06:00",
+      "end": "2026-12-23T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-david-torkanowsky-ari-teitel-pat-casey-brad-walker-peter-varnado"
     }
   ]
 }

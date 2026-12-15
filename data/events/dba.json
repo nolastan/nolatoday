@@ -2,16 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "b44d9c314c92",
-      "title": "Secret Six Jazz Band",
-      "start": "2026-12-14T18:00:00-06:00"
-    },
-    {
-      "id": "6fbde67d001b",
-      "title": "Corey Henry & the Treme Funktet : Red Beans & Ricely Yours",
-      "start": "2026-12-14T21:30:00-06:00"
-    },
-    {
       "id": "2e163a6f1f63",
       "title": "T Marie + Bayou JuJu",
       "start": "2026-12-15T18:00:00-06:00"
@@ -244,6 +234,11 @@
       "start": "2027-01-09T18:00:00-06:00"
     },
     {
+      "id": "4b0c841286a6",
+      "title": "Dwayne Dopsie + the Zydeco Hellraisers",
+      "start": "2027-01-09T22:00:00-06:00"
+    },
+    {
       "id": "21b1f55da946",
       "title": "Paradise Jazz Band",
       "start": "2027-01-10T18:00:00-06:00"
@@ -407,6 +402,11 @@
       "id": "831f55f50f72",
       "title": "Tuba Skinny",
       "start": "2027-02-13T18:00:00-06:00"
+    },
+    {
+      "id": "bd8cae0781ca",
+      "title": "Dwayne Dopsie + the Zydeco Hellraisers",
+      "start": "2027-02-13T22:00:00-06:00"
     },
     {
       "id": "a28a3558e4bb",

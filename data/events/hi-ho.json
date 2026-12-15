@@ -2,12 +2,6 @@
   "venue": "hi-ho",
   "events": [
     {
-      "id": "4891ac471637",
-      "title": "Locals Night: Community Old Time Jam - Free Red beans and Rice + Drink Specials",
-      "start": "2026-12-14T19:00:00-06:00",
-      "end": "2026-12-14T22:00:00-06:00"
-    },
-    {
       "id": "451d1a6a4212",
       "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
       "start": "2026-12-15T20:00:00-06:00",
@@ -72,6 +66,18 @@
       "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
       "start": "2026-12-29T20:00:00-06:00",
       "end": "2026-12-29T23:00:00-06:00"
+    },
+    {
+      "id": "3aa12b8fd8a5",
+      "title": "The Beat Exchange - New Orleans Beat Scene - Hosted by Wino Willy",
+      "start": "2027-01-01T20:00:00-06:00",
+      "end": "2027-01-01T23:00:00-06:00"
+    },
+    {
+      "id": "0e472eba996f",
+      "title": "New Jack New Orleans – Smooth Entertainment",
+      "start": "2027-01-02T21:00:00-06:00",
+      "end": "2027-01-03T02:00:00-06:00"
     },
     {
       "id": "e4d85ac96070",
@@ -162,6 +168,12 @@
       "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
       "start": "2027-01-26T20:00:00-06:00",
       "end": "2027-01-26T23:00:00-06:00"
+    },
+    {
+      "id": "42ad28e2829e",
+      "title": "Odd Storyland Art Market",
+      "start": "2027-01-27",
+      "allDay": true
     },
     {
       "id": "fa854eb33760",
