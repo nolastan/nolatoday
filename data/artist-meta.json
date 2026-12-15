@@ -1,7 +1,7 @@
 {
   "alex-mcmurray": {
-    "image": "https://i.scdn.co/image/ab67616d0000b273498ea3eca6198d8eeeb8fef1",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02498ea3eca6198d8eeeb8fef1"
+    "image": "https://i.scdn.co/image/ab67616d0000b27332325c31fd7ca53b8822f710",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0232325c31fd7ca53b8822f710"
   },
   "amigo-the-devil": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb61442bf003fd4cb1399f1f81",
@@ -136,8 +136,7 @@
     "spotifyGenres": [
       "blues rock",
       "modern blues",
-      "blues",
-      "southern rock"
+      "blues"
     ],
     "musicbrainzGenres": [
       "blues rock",
@@ -148,6 +147,22 @@
   "ethan-santos": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb004732f2b38c3349047c73db",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178004732f2b38c3349047c73db"
+  },
+  "galactic": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb54e7fc68c40d93c96075db08",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17854e7fc68c40d93c96075db08",
+    "spotifyGenres": [
+      "jam band",
+      "jazz funk",
+      "funk rock",
+      "funk"
+    ],
+    "musicbrainzGenres": [
+      "jam band",
+      "jazz-funk",
+      "acid jazz",
+      "funk"
+    ]
   },
   "giselle-anguizola": {
     "image": "https://i.scdn.co/image/ab67616d0000b273d60e3f7d00aa43f92c1a53b7",
@@ -220,8 +235,7 @@
     "image": "https://i.scdn.co/image/ab67616d0000b273530c6f6a6b1a433be26711db",
     "imageSmall": "https://i.scdn.co/image/ab67616d00001e02530c6f6a6b1a433be26711db",
     "spotifyGenres": [
-      "blues",
-      "blues rock"
+      "blues"
     ]
   },
   "john-fohl": {
@@ -387,10 +401,7 @@
   },
   "next-level-band": {
     "image": "https://i.scdn.co/image/ab67616d0000b2735f2499c483c1dafe3a73b9ff",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e025f2499c483c1dafe3a73b9ff",
-    "spotifyGenres": [
-      "dub"
-    ]
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e025f2499c483c1dafe3a73b9ff"
   },
   "noah-young": {
     "image": "https://i.scdn.co/image/ab6761610000e5ebbd57c5b04481261c2211f3fe",
@@ -456,8 +467,8 @@
     ]
   },
   "sari-jordan": {
-    "image": "https://i.scdn.co/image/ab6761610000e5ebe509ccc2ebcffcb7737ffe09",
-    "imageSmall": "https://i.scdn.co/image/ab6761610000f178e509ccc2ebcffcb7737ffe09",
+    "image": "https://i.scdn.co/image/ab6761610000e5eb85a5b5cd007fca8c88f43bd9",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17885a5b5cd007fca8c88f43bd9",
     "spotifyGenres": [
       "bedroom pop",
       "alternative r&b"
@@ -514,6 +525,16 @@
     "image": "https://i.scdn.co/image/ab67616d0000b273e3ee567bc2144f210a8be063",
     "imageSmall": "https://i.scdn.co/image/ab67616d00001e02e3ee567bc2144f210a8be063"
   },
+  "sweet-crude": {
+    "image": "https://i.scdn.co/image/ab6761610000e5ebc9cbd1bed61e377b2e20ef95",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f178c9cbd1bed61e377b2e20ef95",
+    "spotifyGenres": [
+      "cajun"
+    ],
+    "musicbrainzGenres": [
+      "indie pop"
+    ]
+  },
   "sweetie-pies-of-new-orleans": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb28957d17076daf46a5e9714c",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f17828957d17076daf46a5e9714c"
@@ -536,8 +557,8 @@
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178888c820bffcd7421c6f0bc41"
   },
   "tom-hook": {
-    "image": "https://i.scdn.co/image/ab67616d0000b273379223d696bb360f3f2203f1",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02379223d696bb360f3f2203f1"
+    "image": "https://i.scdn.co/image/ab67616d0000b273f0ddb362ab0a6b6e99e58747",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02f0ddb362ab0a6b6e99e58747"
   },
   "tom-mcdermott": {
     "image": "https://i.scdn.co/image/8cf17c2f49c77948155b5557db61cdfb5c8ee55b",
@@ -567,8 +588,7 @@
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178cca3d46d53a0b4e34b49c0e0",
     "spotifyGenres": [
       "ragtime",
-      "swing music",
-      "jazz"
+      "swing music"
     ],
     "musicbrainzGenres": [
       "dixieland",
