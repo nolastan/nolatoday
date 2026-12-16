@@ -84,6 +84,11 @@
       "start": "2027-01-29T23:00:00-06:00"
     },
     {
+      "id": "30f6b7f47f7f",
+      "title": "Colin Davis & Night People",
+      "start": "2027-02-05T23:00:00-06:00"
+    },
+    {
       "id": "20f7395068be",
       "title": "Reverend Rob B. Mortimer",
       "start": "2027-02-20T23:00:00-06:00"
@@ -92,6 +97,11 @@
       "id": "a716e7d1d56f",
       "title": "Maw Maw",
       "start": "2027-02-27T23:00:00-06:00"
+    },
+    {
+      "id": "acbc21644a13",
+      "title": "Smoker's World",
+      "start": "2027-03-13T23:00:00-06:00"
     }
   ]
 }
