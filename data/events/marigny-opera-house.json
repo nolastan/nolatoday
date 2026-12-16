@@ -2,16 +2,16 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "066140dcd278",
+      "id": "60fc5e7b8ce9",
       "title": "Marigny Opera Ballet 2026-2027 Encore Subscription",
-      "start": "2026-12-15T12:00:00-06:00",
+      "start": "2026-12-16T12:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/marigny-opera-ballet-2026-2027-encore-subscription/"
     },
     {
-      "id": "497bc7bc95bc",
-      "title": "Fashion Design Masterclass: Magdalene Paris",
-      "start": "2026-12-15T18:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/fashion-design-masterclass-magdalene-paris/"
+      "id": "ffc83dc7327a",
+      "title": "BEYOND THE STAGE: A Winter’s Evening of Music",
+      "start": "2026-12-16T18:45:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/a-winters-evening-of-music/"
     },
     {
       "id": "0bc7891f7428",
@@ -50,28 +50,28 @@
       "url": "https://marignyoperahouse.org/upcoming-events/juice-presents-some-merry-music/"
     },
     {
+      "id": "6a6ed976e70a",
+      "title": "The Wonderful Wizard of Oz : A New Orleans Adaptation",
+      "start": "2027-01-03T14:30:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/the-wonderful-wizard-of-oz-a-new-orleans-adaptation/"
+    },
+    {
+      "id": "589d77c05bcc",
+      "title": "New Orleans All-day Sacred Harp Sing",
+      "start": "2027-01-09T10:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/new-orleans-all-day-sacred-harp-sing/"
+    },
+    {
+      "id": "38f01d763f23",
+      "title": "Friends of Sacred Harp Saturday Showcase",
+      "start": "2027-01-09T19:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/friends-of-sacred-harp-saturday-showcase/"
+    },
+    {
       "id": "0a42a73ab205",
       "title": "Piano Masterclass: Dr. Liliia Oliinyk",
       "start": "2027-01-19T18:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/piano-masterclass-dr-liliia-oliinyk/"
-    },
-    {
-      "id": "e5ab9bf91cc9",
-      "title": "The Damnation of Faust",
-      "start": "2027-03-05T20:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
-    },
-    {
-      "id": "c78c21db2052",
-      "title": "The Damnation of Faust",
-      "start": "2027-03-06T20:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
-    },
-    {
-      "id": "1dedff2401f3",
-      "title": "The Damnation of Faust",
-      "start": "2027-03-07T16:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
     }
   ]
 }

@@ -2,13 +2,6 @@
   "venue": "new-orleans-jazz-museum",
   "events": [
     {
-      "id": "45efb525ef68",
-      "title": "Balcony Show sponsored by the Positive Vibrations Foundation presents the Carl LeBlanc Holiday Show with Connie Whitfield Fitch and Dwight Fitch, Sr.",
-      "start": "2026-12-15T17:00:00-06:00",
-      "end": "2026-12-15T18:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/12/15/carl-leblance-holiday-show"
-    },
-    {
       "id": "8fd4e9a65524",
       "title": "Jazz Foundation of America presents: John Boutté Christmas Special featuring Herman LeBeaux,Nobu Ozaki, Caleb Tokarska, Oscar Rossignoli",
       "start": "2026-12-16T14:00:00-06:00",
@@ -58,18 +51,11 @@
       "url": "https://nolajazzmuseum.org/events/2026/12/21/breathe-and-fleaux"
     },
     {
-      "id": "bfb4c018f050",
-      "title": "Balcony Show sponsored by the Positive Vibrations Foundation",
+      "id": "4b77f8b9053e",
+      "title": "Balcony Show sponsored by the Positive Vibrations Foundation presents Chris Cotton, Stooges Brass Band, and Black Masking Indians",
       "start": "2026-12-22T17:00:00-06:00",
-      "end": "2026-12-22T18:00:00-06:00",
+      "end": "2026-12-22T19:00:00-06:00",
       "url": "https://nolajazzmuseum.org/events/2026/12/15/carl-leblance-holiday-show-7ahjf-zk6sc-bx8lt-nk895-lhm5n"
-    },
-    {
-      "id": "991e227a80c9",
-      "title": "Balcony Show sponsored by the Positive Vibrations Foundation",
-      "start": "2027-01-05T17:00:00-06:00",
-      "end": "2027-01-05T18:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/12/15/carl-leblance-holiday-show-7ahjf-zk6sc-bx8lt"
     },
     {
       "id": "1d23b29d2825",
@@ -191,8 +177,8 @@
       "url": "https://nolajazzmuseum.org/events/2026/12/8/kateri-farrell"
     },
     {
-      "id": "8a0cda3cda9a",
-      "title": "Gallatin Street Fridays Presented by the Nathan and Priscilla Gordon Foundation",
+      "id": "5efbf34218b8",
+      "title": "Gallatin Street Fridays Presented by the Nathan and Priscilla Gordon Foundation presents Giovanni Santos Tribute to Antonio Carlos Jobim",
       "start": "2027-01-22T14:00:00-06:00",
       "end": "2027-01-22T15:00:00-06:00",
       "url": "https://nolajazzmuseum.org/events/2026/12/18/gallatin-street-fridays-presented-by-the-nathan-and-priscilla-gordon-foundation-hzmxk-l42eg-2f9xr"

@@ -2,11 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "2e163a6f1f63",
-      "title": "T Marie + Bayou JuJu",
-      "start": "2026-12-15T18:00:00-06:00"
-    },
-    {
       "id": "40f64f9fe44b",
       "title": "Bras Band Brass Band",
       "start": "2026-12-15T21:00:00-06:00"
@@ -133,6 +128,12 @@
       "start": "2026-12-28T21:30:00-06:00"
     },
     {
+      "id": "72e71e7ead17",
+      "title": "REFILL 2027 — Dr. Alisha Reed",
+      "start": "2026-12-29T11:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/refill-2027-a-community-wellness-experience-tickets-2006913305722?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=es1-listing"
+    },
+    {
       "id": "2991b0e70637",
       "title": "Miss Martha & Her Good Time Gang",
       "start": "2026-12-29T18:00:00-06:00"
@@ -151,6 +152,12 @@
       "id": "d01a07079e2c",
       "title": "The Next Level Band",
       "start": "2026-12-30T21:00:00-06:00"
+    },
+    {
+      "id": "ceb51837da89",
+      "title": "Festin' on Frenchmen Second Line with Don Lemon and New Breed Brass Band",
+      "start": "2026-12-31T17:30:00-06:00",
+      "url": "https://www.eventbrite.com/e/festin-on-frenchmen-block-party-second-line-with-host-don-lemon-tickets-2006911749066?aff=oddtdtcreator"
     },
     {
       "id": "c7dc116c377c",

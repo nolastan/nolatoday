@@ -2,27 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "5bad0b068824",
-      "title": "Blast from the Past (burlesque)",
-      "start": "2026-12-15T19:00:00-06:00",
-      "end": "2026-12-15T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4633/1797382800000"
-    },
-    {
-      "id": "19ce0d146ec8",
-      "title": "Blue Christmas",
-      "start": "2026-12-15T20:00:00-06:00",
-      "end": "2026-12-15T22:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4529/1797386400000/3"
-    },
-    {
-      "id": "3e001543410d",
-      "title": "Sundown Striptease (burlesque)",
-      "start": "2026-12-15T21:30:00-06:00",
-      "end": "2026-12-15T23:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2404/1797391800000"
-    },
-    {
       "id": "a81a4f9e6db6",
       "title": "Lefty Lucy's Burlesque Bingo",
       "start": "2026-12-16T18:30:00-06:00",
@@ -2042,6 +2021,20 @@
       "start": "2027-03-14T22:30:00-05:00",
       "end": "2027-03-15T01:30:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/4651/1805081400000/2"
+    },
+    {
+      "id": "830bb429e78a",
+      "title": "Betsy Propane Smoke Show (live music & burlesque)",
+      "start": "2027-03-15T19:00:00-05:00",
+      "end": "2027-03-15T20:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/2864/1805155200000"
+    },
+    {
+      "id": "d2e80e161a54",
+      "title": "Almost Naked Karaoke",
+      "start": "2027-03-15T21:30:00-05:00",
+      "end": "2027-03-15T23:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/2269/1805164200000"
     }
   ]
 }

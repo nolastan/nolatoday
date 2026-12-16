@@ -2,12 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "8256707bce2d",
-      "title": "Preservation All-Stars ft Aurélien Barnes",
-      "start": "2026-12-15T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-aurelien-barnes/"
-    },
-    {
       "id": "87da4342d468",
       "title": "Preservation All-Stars ft Doyle Cooper",
       "start": "2026-12-16T17:00:00-06:00",
@@ -180,6 +174,282 @@
       "title": "Preservation All-Stars ft. Wendell Brunious",
       "start": "2026-12-31T17:00:00-06:00",
       "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-wendell-brunious/"
+    },
+    {
+      "id": "3b8efee26c06",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-01T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "96eee2003604",
+      "title": "Preservation All-Stars ft. Mark Braud",
+      "start": "2027-01-01T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-mark-braud/"
+    },
+    {
+      "id": "9ca8859f1d68",
+      "title": "Wendell Brunious and the Preservation Hall Legacy Band",
+      "start": "2027-01-02T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/a-celebration-of-allan-sandy-feat-wednell-brunious-and-the-preservation-hall-legacy-band/"
+    },
+    {
+      "id": "5aa94ceac0ef",
+      "title": "Preservation All-Stars ft. Shannon Powell",
+      "start": "2027-01-02T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-shannon-powell/"
+    },
+    {
+      "id": "58e17d14e947",
+      "title": "Leroy Jones and the Preservation Jazz Masters",
+      "start": "2027-01-03T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/leroy-jones-and-the-preservation-jazz-masters/"
+    },
+    {
+      "id": "3a22b38a6321",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-03T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "da45bd37e0fe",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-04T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "86ec796ae933",
+      "title": "Preservation Brass",
+      "start": "2027-01-04T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-brass/"
+    },
+    {
+      "id": "211b0bac0480",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-05T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "9b5e1626f08d",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-06T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "76eaca9e2ab0",
+      "title": "Preservation All-Stars ft. Branden Lewis",
+      "start": "2027-01-06T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-branden-lewis/"
+    },
+    {
+      "id": "950998bd2521",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-07T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "854c4466ba0f",
+      "title": "Preservation All-Stars ft. Wendell Brunious",
+      "start": "2027-01-07T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-wendell-brunious/"
+    },
+    {
+      "id": "0894297dc903",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-08T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "868f502aa685",
+      "title": "Preservation All-Stars ft. Mark Braud",
+      "start": "2027-01-08T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-mark-braud/"
+    },
+    {
+      "id": "792731cd0d8d",
+      "title": "Wendell Brunious and the Preservation Hall Legacy Band",
+      "start": "2027-01-09T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/a-celebration-of-allan-sandy-feat-wednell-brunious-and-the-preservation-hall-legacy-band/"
+    },
+    {
+      "id": "bccca2b7828c",
+      "title": "Preservation All-Stars ft. Shannon Powell",
+      "start": "2027-01-09T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-shannon-powell/"
+    },
+    {
+      "id": "7ad439f6aa73",
+      "title": "Leroy Jones and the Preservation Jazz Masters",
+      "start": "2027-01-10T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/leroy-jones-and-the-preservation-jazz-masters/"
+    },
+    {
+      "id": "7d9117620d1c",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-10T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "2854d5b7b287",
+      "title": "Preservation Brass",
+      "start": "2027-01-11T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-brass/"
+    },
+    {
+      "id": "5492ed3c64db",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-12T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "884997ee8e5f",
+      "title": "Preservation All-Stars ft. Branden Lewis",
+      "start": "2027-01-13T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-branden-lewis/"
+    },
+    {
+      "id": "adf2672b74be",
+      "title": "Preservation All-Stars ft. Wendell Brunious",
+      "start": "2027-01-14T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-wendell-brunious/"
+    },
+    {
+      "id": "a4dbe43e96bb",
+      "title": "Preservation All-Stars ft. Mark Braud",
+      "start": "2027-01-15T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-mark-braud/"
+    },
+    {
+      "id": "e0d52ac3cb0a",
+      "title": "Wendell Brunious and the Preservation Hall Legacy Band",
+      "start": "2027-01-16T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/a-celebration-of-allan-sandy-feat-wednell-brunious-and-the-preservation-hall-legacy-band/"
+    },
+    {
+      "id": "6d3b4d14a5e0",
+      "title": "Preservation All-Stars ft. Shannon Powell",
+      "start": "2027-01-16T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-shannon-powell/"
+    },
+    {
+      "id": "acfcf3b07e88",
+      "title": "Leroy Jones and the Preservation Jazz Masters",
+      "start": "2027-01-17T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/leroy-jones-and-the-preservation-jazz-masters/"
+    },
+    {
+      "id": "c4e5fdf0aa5c",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-17T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "48092c19cde9",
+      "title": "Preservation Brass",
+      "start": "2027-01-18T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-brass/"
+    },
+    {
+      "id": "6132fdd88dbb",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-19T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "be99ff78767d",
+      "title": "Preservation All-Stars ft. Branden Lewis",
+      "start": "2027-01-20T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-branden-lewis/"
+    },
+    {
+      "id": "bccc6e3e768b",
+      "title": "Preservation All-Stars ft. Wendell Brunious",
+      "start": "2027-01-21T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-wendell-brunious/"
+    },
+    {
+      "id": "2726202baa26",
+      "title": "Preservation All-Stars ft. Mark Braud",
+      "start": "2027-01-22T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-mark-braud/"
+    },
+    {
+      "id": "24ad08d37114",
+      "title": "Wendell Brunious and the Preservation Hall Legacy Band",
+      "start": "2027-01-23T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/a-celebration-of-allan-sandy-feat-wednell-brunious-and-the-preservation-hall-legacy-band/"
+    },
+    {
+      "id": "ed2c5aa3e0ec",
+      "title": "Preservation All-Stars ft. Shannon Powell",
+      "start": "2027-01-23T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-shannon-powell/"
+    },
+    {
+      "id": "7120370f4220",
+      "title": "Leroy Jones and the Preservation Jazz Masters",
+      "start": "2027-01-24T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/leroy-jones-and-the-preservation-jazz-masters/"
+    },
+    {
+      "id": "485f26997907",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-24T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "69d95514147d",
+      "title": "Preservation Brass",
+      "start": "2027-01-25T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-brass/"
+    },
+    {
+      "id": "d892b676bee3",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-26T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
+    },
+    {
+      "id": "12a380c5d9e4",
+      "title": "Preservation All-Stars ft. Branden Lewis",
+      "start": "2027-01-27T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-branden-lewis/"
+    },
+    {
+      "id": "2c7a9fcb97cb",
+      "title": "Preservation All-Stars ft. Wendell Brunious",
+      "start": "2027-01-28T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-wendell-brunious/"
+    },
+    {
+      "id": "6269bacb88f3",
+      "title": "Preservation All-Stars ft. Mark Braud",
+      "start": "2027-01-29T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-mark-braud/"
+    },
+    {
+      "id": "c61f0d7d6d29",
+      "title": "Wendell Brunious and the Preservation Hall Legacy Band",
+      "start": "2027-01-30T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/a-celebration-of-allan-sandy-feat-wednell-brunious-and-the-preservation-hall-legacy-band/"
+    },
+    {
+      "id": "4b128b9f63a1",
+      "title": "Preservation All-Stars ft. Shannon Powell",
+      "start": "2027-01-30T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-shannon-powell/"
+    },
+    {
+      "id": "c893020a003e",
+      "title": "Leroy Jones and the Preservation Jazz Masters",
+      "start": "2027-01-31T14:30:00-06:00",
+      "url": "https://www.preservationhall.com/events/leroy-jones-and-the-preservation-jazz-masters/"
+    },
+    {
+      "id": "11db317aa445",
+      "title": "Preservation All-Stars",
+      "start": "2027-01-31T17:00:00-06:00",
+      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
     }
   ]
 }

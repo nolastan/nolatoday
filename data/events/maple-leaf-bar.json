@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "207d9f0ccd34",
-      "title": "Very Good Tuesday Ft. Alvin Ford Jr, John Maestas, Yano, Chris Senac, Carter Wilkenson",
-      "start": "2026-12-15T20:30:00-06:00",
-      "end": "2026-12-16T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-alvin-ford-jr-john-maestas-yano-chris-senac-carter-wilkenson"
-    },
-    {
       "id": "9da25623d44e",
       "title": "James Jordan & the Situation",
       "start": "2026-12-16T19:00:00-06:00",
@@ -30,18 +23,25 @@
       "url": "https://www.mapleleafbar.com/events/walters-83rd-heavenly-birthday"
     },
     {
-      "id": "47cfb1fda9da",
-      "title": "The Quikening",
+      "id": "108da1a2c62c",
+      "title": "The Quickening",
       "start": "2026-12-19T22:00:00-06:00",
       "end": "2026-12-20T01:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/the-quikening-1"
+      "url": "https://www.mapleleafbar.com/events/the-quickening-1"
     },
     {
-      "id": "e752eb59a1a0",
-      "title": "Very Good Tuesday Ft. David Torkanowsky, Ari Teitel, Pat Casey, Brad Walker, & Peter Varnado",
-      "start": "2026-12-22T20:30:00-06:00",
-      "end": "2026-12-23T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-david-torkanowsky-ari-teitel-pat-casey-brad-walker-peter-varnado"
+      "id": "f4ecb735fc48",
+      "title": "Pastor J and the Funky Revival",
+      "start": "2026-12-20T20:00:00-06:00",
+      "end": "2026-12-20T23:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/pastor-j-and-the-funky-revival-1"
+    },
+    {
+      "id": "15ab2aef3c3d",
+      "title": "Whose on Bass? Tony Hall?",
+      "start": "2026-12-21T20:00:00-06:00",
+      "end": "2026-12-22T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/whose-on-bass-tony-hall"
     }
   ]
 }

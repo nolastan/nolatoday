@@ -2,16 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "3753a018147f",
-      "title": "Chris Christy Band",
-      "start": "2026-12-15T14:00:00-06:00"
-    },
-    {
-      "id": "15fec5dbfbb8",
-      "title": "Sweetie Pies of New Orleans",
-      "start": "2026-12-15T18:00:00-06:00"
-    },
-    {
       "id": "6b4c6668d3d5",
       "title": "Smoking Time Jazz Club",
       "start": "2026-12-15T21:30:00-06:00"
