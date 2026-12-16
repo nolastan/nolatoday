@@ -1,23 +1,16 @@
 {
   "venue": "domino",
-  "updated": "2026-12-14",
-  "from": "https://www.instagram.com/p/Dg5Z0x3PLVs/",
+  "updated": "2026-12-16",
+  "from": "https://www.instagram.com/p/Dg_j8SqpaFF/",
   "events": [
-    {
-      "date": "2026-12-15",
-      "kind": "music",
-      "note": "18+",
-      "price": "$10",
-      "time": "20:00",
-      "title": "Augusta Cowpunk Collective, Rare Seed, Dumbster",
-      "url": "https://www.instagram.com/p/DgvOXEYo6ly/"
-    },
     {
       "date": "2026-12-17",
       "kind": "music",
-      "time": null,
+      "time": "21:00",
       "title": "Kidd Love, Otto, P. Filthy",
-      "url": "https://www.instagram.com/p/DgYUDpfoGrg/"
+      "url": "https://www.instagram.com/p/DgYUDpfoGrg/",
+      "price": "$8.08–$9.09",
+      "note": "Holy Trinity; 21+"
     },
     {
       "date": "2026-12-19",

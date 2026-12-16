@@ -4,7 +4,16 @@
   "icon": "sandwich",
   "type": "Pop-up",
   "description": "Occasional pop-up at Pete's Out in the Cold — sloppy joes, phorittos and boudin breakfast bombs.",
-  "from": "https://www.instagram.com/p/DgOdVJWMsZw/",
-  "updated": "2026-12-04",
-  "events": []
+  "from": "https://www.instagram.com/p/Dg_tgbQJRax/",
+  "updated": "2026-12-16",
+  "events": [
+    {
+      "confirmedOn": "2026-12-15",
+      "date": "2026-12-18",
+      "note": "6pm till sell out",
+      "place": "petes-out-in-the-cold",
+      "time": "18:00",
+      "url": "https://www.instagram.com/p/Dg_tgbQJRax/"
+    }
+  ]
 }
