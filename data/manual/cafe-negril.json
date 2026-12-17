@@ -1,32 +1,48 @@
 {
   "events": [
     {
-      "date": "2026-12-13",
+      "date": "2026-12-17",
       "kind": "music",
-      "note": "Sunday N The Red Zone",
       "price": "No cover",
-      "time": "12:00",
-      "title": "Preach & Righteous Wrong Reggae Band",
-      "url": "https://www.instagram.com/p/Dg5OxiYj5WG/"
+      "time": "18:30",
+      "title": "Dana Abbott Band",
+      "url": "https://www.instagram.com/reel/DhDtxBSDcSc/"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-25",
       "kind": "music",
-      "note": "Soulful Sundays",
-      "time": "21:00",
-      "title": "Ado Soul",
-      "url": "https://www.instagram.com/reel/DgsTE-HhDvA/"
+      "note": "Christmas Day holiday show",
+      "time": "22:00",
+      "title": "Ado Soul & The Tribe",
+      "url": "https://www.instagram.com/reel/DhA2FurBkzc/"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-31",
+      "end": "21:30",
       "kind": "music",
-      "note": "Stop, Shop & Jam",
-      "time": "19:00",
-      "title": "John Lisi, Delta Funk",
-      "url": "https://www.instagram.com/p/Dgs1ffNGinH/"
+      "note": "New Year's Eve",
+      "time": "18:30",
+      "title": "2nd Lion",
+      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "music",
+      "note": "New Year's Eve",
+      "time": "22:00",
+      "title": "Funk Box",
+      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "music",
+      "note": "New Year's Eve after-party",
+      "time": "00:30",
+      "title": "Ado Soul & The Tribe",
+      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
     }
   ],
-  "from": "https://www.instagram.com/p/Dg5OxiYj5WG/",
-  "updated": "2026-12-13",
+  "from": "https://www.instagram.com/reel/DhDtxBSDcSc/",
+  "updated": "2026-12-17",
   "venue": "cafe-negril"
 }

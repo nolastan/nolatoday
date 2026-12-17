@@ -1,51 +1,21 @@
 {
-  "slug": "que-pasta-nola",
-  "name": "Que Pasta Nola",
-  "icon": "noodles",
-  "type": "Pop-up",
   "description": "Latin street food pop-up; posts a weekly schedule graphic every Monday, with regular stops at the Crescent City Farmers Market and RBar.",
-  "website": "https://quepastanola.com",
-  "from": "https://www.instagram.com/reel/DgqN2jcABcN/",
-  "updated": "2026-12-09",
   "events": [
     {
-      "basis": "Single-stop announcement posted Dec 2",
-      "confirmedOn": "2026-12-02",
-      "date": "2026-12-11",
+      "confirmedOn": "2026-12-17",
+      "date": "2026-12-18",
       "end": "21:00",
-      "note": "8th annual Gremlins dinner",
+      "note": "Sopa de Res",
       "place": "rbar",
       "time": "17:00",
-      "url": "https://www.instagram.com/reel/DgdNj3SAsk7/"
-    },
-    {
-      "basis": "Weekly schedule posted Dec 7",
-      "confirmedOn": "2026-12-07",
-      "date": "2026-12-12",
-      "end": "16:00",
-      "note": "City Park Holiday Market",
-      "place": "ccfm-city-park",
-      "time": "10:00",
-      "url": "https://www.instagram.com/reel/DgqN2jcABcN/"
-    },
-    {
-      "basis": "Weekly schedule posted Dec 7",
-      "confirmedOn": "2026-12-07",
-      "date": "2026-12-13",
-      "note": "Saints game",
-      "place": "rbar",
-      "time": null,
-      "url": "https://www.instagram.com/reel/DgqN2jcABcN/"
-    },
-    {
-      "basis": "Weekly schedule posted Dec 7",
-      "confirmedOn": "2026-12-07",
-      "date": "2026-12-13",
-      "end": "16:00",
-      "note": "City Park Holiday Market",
-      "place": "ccfm-city-park",
-      "time": "10:00",
-      "url": "https://www.instagram.com/reel/DgqN2jcABcN/"
+      "url": "https://www.instagram.com/p/DhDkteqA3-B/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhDkteqA3-B/",
+  "icon": "noodles",
+  "name": "Que Pasta Nola",
+  "slug": "que-pasta-nola",
+  "type": "Pop-up",
+  "updated": "2026-12-17",
+  "website": "https://quepastanola.com/"
 }

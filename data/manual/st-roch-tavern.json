@@ -1,16 +1,12 @@
 {
-  "venue": "st-roch-tavern",
-  "updated": "2026-12-14",
-  "from": "https://www.instagram.com/p/Dg5x4RgBkoG/",
   "events": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-17",
+      "end": "00:00",
       "kind": "music",
-      "note": "St. Roch Mondays",
-      "price": "Free",
-      "time": "21:00",
-      "title": "Chicken Milk, Clover Valley Boys",
-      "url": "https://www.instagram.com/p/DgpbxmuNaSQ/"
+      "time": "21:30",
+      "title": "Ecko Gecko",
+      "url": "https://www.instagram.com/p/DhCbmZiByNo/"
     },
     {
       "date": "2026-12-20",
@@ -48,5 +44,8 @@
       "title": "Red Freeman, Spoonfed Jr",
       "url": "https://www.instagram.com/p/DgpbxmuNaSQ/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhCbmZiByNo/",
+  "updated": "2026-12-17",
+  "venue": "st-roch-tavern"
 }
