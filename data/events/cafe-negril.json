@@ -1,4 +1,36 @@
 {
   "venue": "cafe-negril",
-  "events": []
+  "events": [
+    {
+      "id": "ad694dcec031",
+      "title": "Dana Abbott Band",
+      "start": "2026-12-17T18:30:00-06:00",
+      "url": "https://www.instagram.com/reel/DhDtxBSDcSc/"
+    },
+    {
+      "id": "38dee0a6c2bc",
+      "title": "Ado Soul & The Tribe",
+      "start": "2026-12-25T22:00:00-06:00",
+      "url": "https://www.instagram.com/reel/DhA2FurBkzc/"
+    },
+    {
+      "id": "f1afc8006b90",
+      "title": "2nd Lion",
+      "start": "2026-12-31T18:30:00-06:00",
+      "end": "2026-12-31T21:30:00-06:00",
+      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+    },
+    {
+      "id": "9da4363eb3d7",
+      "title": "Funk Box",
+      "start": "2026-12-31T22:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+    },
+    {
+      "id": "11e77cdcca1b",
+      "title": "Ado Soul & The Tribe",
+      "start": "2027-01-01T00:30:00-06:00",
+      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+    }
+  ]
 }

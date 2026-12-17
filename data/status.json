@@ -227,16 +227,16 @@
     "cafe-negril": {
       "ok": true,
       "firstSeen": "2026-11-15T13:41:23.420-06:00",
-      "count": 0,
-      "lastRun": "2026-12-17T07:32:37.773-06:00",
-      "lastSuccess": "2026-12-17T07:32:37.773-06:00",
-      "lastNonEmpty": "2026-12-15T08:13:06.225-06:00",
+      "count": 5,
+      "lastRun": "2026-12-17T12:07:05.670-06:00",
+      "lastSuccess": "2026-12-17T12:07:05.670-06:00",
+      "lastNonEmpty": "2026-12-17T12:07:05.670-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 0
+          "count": 5
         }
       ]
     },
@@ -826,16 +826,16 @@
     "st-roch-tavern": {
       "ok": true,
       "firstSeen": "2026-11-09T17:58:39.821-06:00",
-      "count": 4,
-      "lastRun": "2026-12-17T07:32:37.773-06:00",
-      "lastSuccess": "2026-12-17T07:32:37.773-06:00",
-      "lastNonEmpty": "2026-12-17T07:32:37.773-06:00",
+      "count": 5,
+      "lastRun": "2026-12-17T12:07:05.670-06:00",
+      "lastSuccess": "2026-12-17T12:07:05.670-06:00",
+      "lastNonEmpty": "2026-12-17T12:07:05.670-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -1048,5 +1048,5 @@
       ]
     }
   },
-  "generatedAt": "2026-12-17T07:32:37.773-06:00"
+  "generatedAt": "2026-12-17T12:07:05.670-06:00"
 }
