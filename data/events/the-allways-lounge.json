@@ -2,27 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "a81a4f9e6db6",
-      "title": "Lefty Lucy's Burlesque Bingo",
-      "start": "2026-12-16T18:30:00-06:00",
-      "end": "2026-12-16T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3097/1797467400000"
-    },
-    {
-      "id": "f15e06836967",
-      "title": "Kate Fagan's HoHOHO Show",
-      "start": "2026-12-16T19:00:00-06:00",
-      "end": "2026-12-16T22:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4468/1797469200000"
-    },
-    {
-      "id": "4fecbee133d2",
-      "title": "Esoterotica (original erotic readings)",
-      "start": "2026-12-16T21:00:00-06:00",
-      "end": "2026-12-16T22:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/196/1797476400000"
-    },
-    {
       "id": "52f05e1470dc",
       "title": "Ballet for all Bodies",
       "start": "2026-12-17T15:30:00-06:00",
@@ -2035,6 +2014,20 @@
       "start": "2027-03-15T21:30:00-05:00",
       "end": "2027-03-15T23:30:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/2269/1805164200000"
+    },
+    {
+      "id": "d4f6ca4098e0",
+      "title": "SAPPHIC SPEAKEASY",
+      "start": "2027-03-16T19:00:00-05:00",
+      "end": "2027-03-16T20:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4622/1805241600000/1"
+    },
+    {
+      "id": "0b2cd838b613",
+      "title": "Sundown Striptease (burlesque)",
+      "start": "2027-03-16T21:30:00-05:00",
+      "end": "2027-03-16T23:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/2404/1805250600000"
     }
   ]
 }

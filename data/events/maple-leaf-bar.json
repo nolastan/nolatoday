@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "9da25623d44e",
-      "title": "James Jordan & the Situation",
-      "start": "2026-12-16T19:00:00-06:00",
-      "end": "2026-12-16T22:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/james-jordan-the-situation"
-    },
-    {
       "id": "872c5d5ad105",
       "title": "Bookers Birthday Bash",
       "start": "2026-12-17T19:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-21T20:00:00-06:00",
       "end": "2026-12-22T00:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/whose-on-bass-tony-hall"
+    },
+    {
+      "id": "e752eb59a1a0",
+      "title": "Very Good Tuesday Ft. David Torkanowsky, Ari Teitel, Pat Casey, Brad Walker, & Peter Varnado",
+      "start": "2026-12-22T20:30:00-06:00",
+      "end": "2026-12-23T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-david-torkanowsky-ari-teitel-pat-casey-brad-walker-peter-varnado"
     }
   ]
 }

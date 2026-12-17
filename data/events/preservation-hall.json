@@ -2,12 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "87da4342d468",
-      "title": "Preservation All-Stars ft Doyle Cooper",
-      "start": "2026-12-16T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-doyle-cooper/"
-    },
-    {
       "id": "89fe4ae6cbb8",
       "title": "Preservation All-Stars ft. Wendell Brunious",
       "start": "2026-12-17T17:00:00-06:00",
@@ -50,10 +44,10 @@
       "url": "https://www.preservationhall.com/events/preservation-legacy-band-ft-gregg-stafford/"
     },
     {
-      "id": "f64b8d8c0336",
-      "title": "Preservation All-Stars ft Aurélien Barnes",
+      "id": "c42bcb2a054a",
+      "title": "Preservation All-Stars ft. Kevin Louis",
       "start": "2026-12-21T14:30:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-aurelien-barnes/"
+      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-kevin-louis/"
     },
     {
       "id": "92e7f38e0048",

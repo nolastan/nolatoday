@@ -2,12 +2,6 @@
   "venue": "southport-hall",
   "events": [
     {
-      "id": "f7b2d19097c8",
-      "title": "The Bunny The Bear",
-      "start": "2026-12-16T19:00:00-06:00",
-      "url": "https://www.eventbrite.com/e/the-bunny-the-bear-tickets-2004636923000"
-    },
-    {
       "id": "7541ef107e05",
       "title": "Ugly Christmas Sweater Throwdown",
       "start": "2026-12-23T20:00:00-06:00",
@@ -30,6 +24,12 @@
       "title": "Undertow: NOLA Tool Tribute performs AEnima",
       "start": "2026-12-30T19:00:00-06:00",
       "url": "https://www.eventbrite.com/e/undertow-nola-tool-tribute-performs-aenima-tickets-2004637179768"
+    },
+    {
+      "id": "76b8f19e150d",
+      "title": "Nu Balance w/ Guest - Nevermind The Noise (Nirvana Tribute)",
+      "start": "2027-01-02T20:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/nu-balance-w-guest-nevermind-the-noise-nirvana-tribute-tickets-2006983349224"
     },
     {
       "id": "37586efd77fe",

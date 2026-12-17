@@ -2,12 +2,6 @@
   "venue": "hi-ho",
   "events": [
     {
-      "id": "dafd93af19a7",
-      "title": "If Only Wednesdays",
-      "start": "2026-12-16T21:00:00-06:00",
-      "end": "2026-12-17T00:00:00-06:00"
-    },
-    {
       "id": "ca44509e94eb",
       "title": "80s night",
       "start": "2026-12-17T20:00:00-06:00",
@@ -306,6 +300,12 @@
       "title": "Red Beans and Rhymes - Hip Hop & Producer Night",
       "start": "2027-03-15T19:00:00-05:00",
       "end": "2027-03-15T22:00:00-05:00"
+    },
+    {
+      "id": "7ab0a934ae14",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-03-16T20:00:00-05:00",
+      "end": "2027-03-16T23:00:00-05:00"
     }
   ]
 }

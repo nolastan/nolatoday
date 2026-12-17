@@ -2,11 +2,6 @@
   "venue": "bontemps",
   "events": [
     {
-      "id": "a929bf6694ea",
-      "title": "Wednesday Late Night Funbox Karaoke",
-      "start": "2026-12-16T22:00:00-06:00"
-    },
-    {
       "id": "0168b77cd248",
       "title": "The Soul Rebels",
       "start": "2026-12-17T23:00:00-06:00"
@@ -21,6 +16,11 @@
       "id": "9c85826d1c6d",
       "title": "Lee Yankie & Friends",
       "start": "2026-12-19T23:00:00-06:00"
+    },
+    {
+      "id": "4125b239aa51",
+      "title": "Wednesday Late Night Funbox Karaoke",
+      "start": "2026-12-23T22:00:00-06:00"
     },
     {
       "id": "659377be1864",

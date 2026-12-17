@@ -2,16 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "edd4979f9065",
-      "title": "Chris Christy Band",
-      "start": "2026-12-16T14:00:00-06:00"
-    },
-    {
-      "id": "4d02afc78345",
-      "title": "Shotgun Jazz Band",
-      "start": "2026-12-16T18:00:00-06:00"
-    },
-    {
       "id": "f05536434b73",
       "title": "Marty Peters & The Party Meters",
       "start": "2026-12-16T21:30:00-06:00"
@@ -231,6 +221,11 @@
       "id": "87580d04e9b2",
       "title": "Panorama Jazz Band",
       "start": "2027-01-02T18:00:00-06:00"
+    },
+    {
+      "id": "014535a3d282",
+      "title": "Kid Chocolate & The Free POC",
+      "start": "2027-01-02T22:00:00-06:00"
     },
     {
       "id": "7a315f8f48f7",
@@ -521,6 +516,11 @@
       "id": "03f09256b91a",
       "title": "Jumbo Shrimp",
       "start": "2027-02-18T22:00:00-06:00"
+    },
+    {
+      "id": "24ce37f8d973",
+      "title": "Kid Chocolate & The Free POC",
+      "start": "2027-02-20T22:00:00-06:00"
     },
     {
       "id": "56830dffbb07",
