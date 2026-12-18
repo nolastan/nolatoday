@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "872c5d5ad105",
-      "title": "Bookers Birthday Bash",
-      "start": "2026-12-17T19:00:00-06:00",
-      "end": "2026-12-17T23:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/bookers-birthday-bash"
-    },
-    {
       "id": "9d2b2a6a1fbd",
       "title": "Walter's 83rd Heavenly Birthday",
       "start": "2026-12-18T20:00:00-06:00",

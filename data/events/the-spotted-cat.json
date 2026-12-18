@@ -2,21 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "48601c097fd2",
-      "title": "Chris Christy Band",
-      "start": "2026-12-17T14:00:00-06:00"
-    },
-    {
-      "id": "d4776214ce6f",
-      "title": "Jenavieve Cooke & The Winding Boys",
-      "start": "2026-12-17T18:00:00-06:00"
-    },
-    {
-      "id": "961157e1ea0e",
-      "title": "Jumbo Shrimp",
-      "start": "2026-12-17T22:00:00-06:00"
-    },
-    {
       "id": "cc8cd8d5c03a",
       "title": "Paradise Jazz Band",
       "start": "2026-12-18T14:00:00-06:00"

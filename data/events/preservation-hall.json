@@ -2,12 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "89fe4ae6cbb8",
-      "title": "Preservation All-Stars ft. Wendell Brunious",
-      "start": "2026-12-17T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-wendell-brunious/"
-    },
-    {
       "id": "07ded61e4aec",
       "title": "Preservation All-Stars ft Aurélien Barnes",
       "start": "2026-12-18T14:30:00-06:00",

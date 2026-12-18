@@ -2,20 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "52f05e1470dc",
-      "title": "Ballet for all Bodies",
-      "start": "2026-12-17T15:30:00-06:00",
-      "end": "2026-12-17T16:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4648/1797543000000"
-    },
-    {
-      "id": "bfe6959c6478",
-      "title": "Bodice Rippers Burlesque Book Club",
-      "start": "2026-12-17T22:30:00-06:00",
-      "end": "2026-12-17T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4414/1797568200000"
-    },
-    {
       "id": "ef87860f463d",
       "title": "Henrietta's Baudy Brothel Sing A-Long",
       "start": "2026-12-18T17:00:00-06:00",

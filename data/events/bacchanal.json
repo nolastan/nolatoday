@@ -2,18 +2,6 @@
   "venue": "bacchanal",
   "events": [
     {
-      "id": "d31434bc575e",
-      "title": "Raphael Bas",
-      "start": "2026-12-17T12:00:00-06:00",
-      "end": "2026-12-17T15:00:00-06:00"
-    },
-    {
-      "id": "e5f7c049dc50",
-      "title": "Tangiers Combo",
-      "start": "2026-12-17T18:00:00-06:00",
-      "end": "2026-12-17T21:00:00-06:00"
-    },
-    {
       "id": "0a45e6a0bc66",
       "title": "David Sigler",
       "start": "2026-12-18T13:00:00-06:00",

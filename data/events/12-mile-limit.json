@@ -2,12 +2,6 @@
   "venue": "12-mile-limit",
   "events": [
     {
-      "id": "2ac849eb0fe0",
-      "title": "Purrsday Karaoke!",
-      "start": "2026-12-17T21:00:00-06:00",
-      "url": "https://twelvemilelimit.com/events/purrsday-karaoke?date=2026-12-17"
-    },
-    {
       "id": "9355915e57b9",
       "title": "Catch The Wiff",
       "start": "2026-12-19T21:00:00-06:00",
@@ -120,6 +114,12 @@
       "title": "Trivia Night!",
       "start": "2027-01-20T20:00:00-06:00",
       "url": "https://twelvemilelimit.com/events/trivia-night?date=2027-01-20"
+    },
+    {
+      "id": "646ce2dea78f",
+      "title": "Purrsday Karaoke!",
+      "start": "2027-01-21T21:00:00-06:00",
+      "url": "https://twelvemilelimit.com/events/purrsday-karaoke?date=2027-01-21"
     }
   ]
 }
