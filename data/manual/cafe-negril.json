@@ -1,12 +1,12 @@
 {
   "events": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "kind": "music",
       "price": "No cover",
-      "time": "18:30",
-      "title": "Dana Abbott Band",
-      "url": "https://www.instagram.com/reel/DhDtxBSDcSc/"
+      "time": "14:30",
+      "title": "Decaturadio",
+      "url": "https://www.instagram.com/p/DhGVtb2Gjlb/"
     },
     {
       "date": "2026-12-25",
@@ -42,7 +42,7 @@
       "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
     }
   ],
-  "from": "https://www.instagram.com/reel/DhDtxBSDcSc/",
-  "updated": "2026-12-17",
+  "from": "https://www.instagram.com/p/DhGVtb2Gjlb/",
+  "updated": "2026-12-18",
   "venue": "cafe-negril"
 }

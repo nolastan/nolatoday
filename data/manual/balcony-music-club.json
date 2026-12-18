@@ -1,87 +1,71 @@
 {
-  "venue": "balcony-music-club",
-  "updated": "2026-12-09",
-  "from": "https://www.instagram.com/p/DgszN1JBVvc/",
   "events": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-18",
       "kind": "music",
       "price": "No cover",
       "time": "18:00",
-      "title": "Dapper Dandies",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+      "title": "Outta Nowhere",
+      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-18",
       "kind": "music",
       "price": "No cover",
       "time": "21:00",
-      "title": "Kat Kiley",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+      "title": "Big Mike & The RNB Kings",
+      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
     },
     {
-      "date": "2026-12-11",
-      "kind": "music",
-      "price": "No cover",
-      "time": "18:00",
-      "title": "Parish Line",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "music",
-      "price": "No cover",
-      "time": "21:00",
-      "title": "Big Mike & the R&B Kings",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
-    },
-    {
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "kind": "music",
       "price": "No cover",
       "time": "15:00",
       "title": "Tropical Weather",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "kind": "music",
       "price": "No cover",
       "time": "18:00",
-      "title": "Bebe & The New Standards",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+      "title": "Epic Funk Brass Band",
+      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
     },
     {
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "kind": "music",
       "price": "No cover",
       "time": "21:00",
-      "title": "Feral Housecats",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+      "title": "Andre Lovett Band",
+      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "kind": "music",
       "price": "No cover",
       "time": "15:00",
       "title": "Deej Flava & Mother Ruckus",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "kind": "music",
       "price": "No cover",
       "time": "18:00",
       "title": "Jam Brass Band",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "kind": "music",
       "price": "No cover",
       "time": "21:00",
       "title": "Funky Soles",
-      "url": "https://www.instagram.com/p/DgszN1JBVvc/"
+      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhE9lAOzx4K/",
+  "updated": "2026-12-18",
+  "venue": "balcony-music-club"
 }
