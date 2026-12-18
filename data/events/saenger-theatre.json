@@ -2,12 +2,6 @@
   "venue": "saenger-theatre",
   "events": [
     {
-      "id": "07665a8fdf06",
-      "title": "How the Grinch Stole Christmas",
-      "start": "2026-12-17T19:30:00-06:00",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-P-p"
-    },
-    {
       "id": "285dc160ff51",
       "title": "How the Grinch Stole Christmas",
       "start": "2026-12-18T19:30:00-06:00",

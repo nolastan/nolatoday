@@ -170,6 +170,12 @@
       "end": "2027-01-28T23:00:00-06:00"
     },
     {
+      "id": "98a9b367c50f",
+      "title": "Hunka Hunka Bowie Ball - Fashion Runway Rock Show",
+      "start": "2027-01-30T20:30:00-06:00",
+      "end": "2027-01-30T23:30:00-06:00"
+    },
+    {
       "id": "b136d3c32fef",
       "title": "Locals Night",
       "start": "2027-02-01T19:00:00-06:00",
@@ -306,6 +312,12 @@
       "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
       "start": "2027-03-16T20:00:00-05:00",
       "end": "2027-03-16T23:00:00-05:00"
+    },
+    {
+      "id": "ab0ae9f77b2e",
+      "title": "If Only Wednesdays",
+      "start": "2027-03-17T21:00:00-05:00",
+      "end": "2027-03-18T00:00:00-05:00"
     }
   ]
 }

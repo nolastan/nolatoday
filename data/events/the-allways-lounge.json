@@ -9,20 +9,6 @@
       "url": "https://tockify.com/allwayslounge/detail/4648/1797543000000"
     },
     {
-      "id": "8f2dae2b00a2",
-      "title": "Garden Variety- A Botanical Cabaret",
-      "start": "2026-12-17T19:00:00-06:00",
-      "end": "2026-12-17T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4504/1797555600000/4"
-    },
-    {
-      "id": "337d47be7d6d",
-      "title": "Van Ella Bordella (burlesque)",
-      "start": "2026-12-17T19:00:00-06:00",
-      "end": "2026-12-17T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1768/1797555600000"
-    },
-    {
       "id": "bfe6959c6478",
       "title": "Bodice Rippers Burlesque Book Club",
       "start": "2026-12-17T22:30:00-06:00",
@@ -2042,6 +2028,27 @@
       "start": "2027-03-16T21:30:00-05:00",
       "end": "2027-03-16T23:00:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/2404/1805250600000"
+    },
+    {
+      "id": "96d67725bd39",
+      "title": "Boheme Fest",
+      "start": "2027-03-17T18:00:00-05:00",
+      "end": "2027-03-17T23:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4584/1805324400000"
+    },
+    {
+      "id": "de3e00fa8592",
+      "title": "Lefty Lucy's Burlesque Bingo",
+      "start": "2027-03-17T18:30:00-05:00",
+      "end": "2027-03-17T20:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/3097/1805326200000"
+    },
+    {
+      "id": "c42d31564b07",
+      "title": "Esoterotica (original erotic readings)",
+      "start": "2027-03-17T21:00:00-05:00",
+      "end": "2027-03-17T22:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/196/1805335200000"
     }
   ]
 }
