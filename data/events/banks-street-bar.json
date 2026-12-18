@@ -2,13 +2,6 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "19945940384a",
-      "title": "Bimbo-Oke",
-      "start": "2026-12-17T20:00:00-06:00",
-      "end": "2026-12-18T00:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/bimbo-oke-2026-12-17-20-00"
-    },
-    {
       "id": "5b374adc06ed",
       "title": "Honest Man Happy Hour with Domenic Fusca",
       "start": "2026-12-18T13:00:00-06:00",
@@ -28,6 +21,13 @@
       "start": "2026-12-20T15:00:00-06:00",
       "end": "2026-12-20T17:00:00-06:00",
       "url": "https://www.banksstreetbarnola.net/event-details/claude-hitt"
+    },
+    {
+      "id": "9b92403accf2",
+      "title": "Bimbo-Oke",
+      "start": "2026-12-24T20:00:00-06:00",
+      "end": "2026-12-25T00:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/bimbo-oke-2026-12-24-20-00"
     },
     {
       "id": "2f1656d90a02",

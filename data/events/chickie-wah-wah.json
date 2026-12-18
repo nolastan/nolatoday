@@ -2,6 +2,12 @@
   "venue": "chickie-wah-wah",
   "events": [
     {
+      "id": "f8e8a0df242e",
+      "title": "Bobby Rush",
+      "start": "2027-01-02T21:00:00-06:00",
+      "url": "https://www.jambase.com/show/bobby-rush-chickie-wah-wah-20270102"
+    },
+    {
       "id": "6d5f1e545a10",
       "title": "Jon Cleary",
       "start": "2027-01-13T20:00:00-06:00",
