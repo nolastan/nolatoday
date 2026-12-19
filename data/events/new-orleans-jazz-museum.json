@@ -2,13 +2,6 @@
   "venue": "new-orleans-jazz-museum",
   "events": [
     {
-      "id": "537828efaef8",
-      "title": "Gallatin Street Fridays Presented by the Nathan and Priscilla Gordon Foundation: Nanci Zhang’s Christmas Show",
-      "start": "2026-12-18T14:00:00-06:00",
-      "end": "2026-12-18T15:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/12/18/gallatin-street-fridays-presented-by-the-nathan-and-priscilla-gordon-foundation"
-    },
-    {
       "id": "b93c9f2493bb",
       "title": "Friends of the Cabildo Concert Series: Professor Longhair's Birthday",
       "start": "2026-12-18T19:00:00-06:00",

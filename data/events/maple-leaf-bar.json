@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "9d2b2a6a1fbd",
-      "title": "Walter's 83rd Heavenly Birthday",
-      "start": "2026-12-18T20:00:00-06:00",
-      "end": "2026-12-18T22:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/walters-83rd-heavenly-birthday"
-    },
-    {
       "id": "108da1a2c62c",
       "title": "The Quickening",
       "start": "2026-12-19T22:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-23T19:00:00-06:00",
       "end": "2026-12-23T22:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/bahumbug-ball-ft-hunks-of-coal"
+    },
+    {
+      "id": "aeb2a37a362b",
+      "title": "Leaf Closed",
+      "start": "2026-12-24T19:00:00-06:00",
+      "end": "2026-12-24T20:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/leaf-closed-35"
     }
   ]
 }

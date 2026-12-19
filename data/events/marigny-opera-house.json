@@ -8,12 +8,6 @@
       "url": "https://marignyoperahouse.org/upcoming-events/marigny-opera-ballet-2026-2027-encore-subscription/"
     },
     {
-      "id": "0bc7891f7428",
-      "title": "Seven Deadly Sins (Die Sieben Todsünden)",
-      "start": "2026-12-18T20:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/die-sieben-todsunden-the-seven-deadly-sins/"
-    },
-    {
       "id": "9dc1b3aa99f5",
       "title": "Seven Deadly Sins (Die Sieben Todsünden)",
       "start": "2026-12-19T20:00:00-06:00",
@@ -72,6 +66,12 @@
       "title": "Marais Baroque Ensemble presents CARNEVALE — Music of Masking and Revelry",
       "start": "2027-01-21T19:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/marais-baroque-ensemble-presents-carnevale-music-of-masking-and-revelry/"
+    },
+    {
+      "id": "e5ab9bf91cc9",
+      "title": "The Damnation of Faust",
+      "start": "2027-03-05T20:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
     }
   ]
 }
