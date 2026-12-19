@@ -1,15 +1,13 @@
 {
-  "venue": "bar-redux",
-  "updated": "2026-12-13",
-  "from": "https://www.instagram.com/p/Dg4LX9zNuqO/",
   "events": [
     {
-      "date": "2026-12-18",
-      "kind": "music",
-      "price": "$10",
-      "time": "21:00",
-      "title": "Mayberry, Blue Horse Blue Mountain, Grape Candy",
-      "url": "https://www.instagram.com/p/DgtIN8LAci7/"
+      "date": "2026-12-19",
+      "kind": "dj",
+      "note": "Caffeinated Spider + Holiday Market",
+      "price": "No cover",
+      "time": "20:00",
+      "title": "DJ Jumpcut, DJ Johnny Vista",
+      "url": "https://www.instagram.com/p/DhHAT3Kon3p/"
     },
     {
       "date": "2026-12-20",
@@ -30,6 +28,16 @@
       "url": "https://www.instagram.com/p/DgjECNTNofL/"
     },
     {
+      "date": "2026-12-24",
+      "doors": "20:30",
+      "kind": "music",
+      "note": "Clownmas; Christmas Eve",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "Badger, Foot E. the Clown, Hot Tuba Guy, Pasha Avery, Stumps Da Clown",
+      "url": "https://www.instagram.com/p/DhG7n_VIOTq/"
+    },
+    {
       "date": "2026-12-26",
       "kind": "dj",
       "note": "Box O' Punk",
@@ -38,5 +46,8 @@
       "title": "DJ Mange",
       "url": "https://www.instagram.com/p/Dg4LX9zNuqO/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhHAT3Kon3p/",
+  "updated": "2026-12-19",
+  "venue": "bar-redux"
 }

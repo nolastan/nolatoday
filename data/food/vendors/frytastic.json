@@ -2,34 +2,19 @@
   "description": "Smashed burger and loaded fries pop-up at New Orleans-area bars and breweries; posts a monthly schedule graphic.",
   "events": [
     {
-      "confirmedOn": "2026-11-28",
-      "date": "2026-12-17",
-      "end": "21:00",
-      "place": "friendly-bar",
-      "time": "17:00",
-      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
-    },
-    {
-      "confirmedOn": "2026-11-28",
-      "date": "2026-12-18",
-      "end": "23:00",
-      "place": "henry-s-uptown-bar",
-      "time": "18:00",
-      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
-    },
-    {
-      "confirmedOn": "2026-11-28",
+      "confirmedOn": "2026-12-19",
       "date": "2026-12-19",
-      "end": "19:00",
+      "end": "17:00",
+      "note": "Holiday market 12–4; live music 4–6",
       "place": "the-kingpin",
-      "time": "16:00",
-      "url": "https://www.instagram.com/p/DgSg2gBJDcU/"
+      "time": "12:00",
+      "url": "https://www.instagram.com/p/DhInnTHOubu/"
     }
   ],
-  "from": "https://www.instagram.com/p/DgSg2gBJDcU/",
+  "from": "https://www.instagram.com/p/DhInnTHOubu/",
   "icon": "burger",
   "name": "Frytastic!",
   "slug": "frytastic",
   "type": "Pop-up",
-  "updated": "2026-12-06"
+  "updated": "2026-12-19"
 }

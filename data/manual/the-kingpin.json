@@ -1,6 +1,16 @@
 {
-  "events": [],
-  "from": "https://www.instagram.com/p/DgfIhywvwxV/",
-  "updated": "2026-12-06",
+  "events": [
+    {
+      "date": "2026-12-19",
+      "end": "18:00",
+      "kind": "music",
+      "note": "David Doucet sings Christmas music",
+      "time": "16:00",
+      "title": "David Doucet",
+      "url": "https://www.instagram.com/p/DhHGvtIPRpS/"
+    }
+  ],
+  "from": "https://www.instagram.com/p/DhHGvtIPRpS/",
+  "updated": "2026-12-19",
   "venue": "the-kingpin"
 }
