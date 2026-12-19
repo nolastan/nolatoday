@@ -2,10 +2,10 @@
   "venue": "bar-redux",
   "events": [
     {
-      "id": "3404deaba2a4",
-      "title": "Mayberry, Blue Horse Blue Mountain, Grape Candy",
-      "start": "2026-12-18T21:00:00-06:00",
-      "url": "https://www.instagram.com/p/DgtIN8LAci7/"
+      "id": "6c94e626b572",
+      "title": "DJ Jumpcut, DJ Johnny Vista",
+      "start": "2026-12-19T20:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhHAT3Kon3p/"
     },
     {
       "id": "532ff83afc47",
@@ -19,6 +19,12 @@
       "start": "2026-12-23T20:00:00-06:00",
       "end": "2026-12-24T00:00:00-06:00",
       "url": "https://www.instagram.com/p/DgjECNTNofL/"
+    },
+    {
+      "id": "3ec5fe2ff6c7",
+      "title": "Badger, Foot E. the Clown, Hot Tuba Guy, Pasha Avery, Stumps Da Clown",
+      "start": "2026-12-24T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhG7n_VIOTq/"
     },
     {
       "id": "01c0c3a2d0f2",
