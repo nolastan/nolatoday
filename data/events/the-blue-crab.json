@@ -2,12 +2,6 @@
   "venue": "the-blue-crab",
   "events": [
     {
-      "id": "42a841616bf5",
-      "title": "3rd Street",
-      "start": "2026-12-18T17:00:00-06:00",
-      "end": "2026-12-18T21:00:00-06:00"
-    },
-    {
       "id": "512a817ccaf0",
       "title": "Rock & Soul",
       "start": "2026-12-19T12:00:00-06:00",

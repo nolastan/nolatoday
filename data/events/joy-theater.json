@@ -2,13 +2,6 @@
   "venue": "joy-theater",
   "events": [
     {
-      "id": "1b096b52d93b",
-      "title": "Nutcracker Erotique",
-      "start": "2026-12-18",
-      "allDay": true,
-      "url": "https://thejoytheater.com/event/nutcracker-erotique/"
-    },
-    {
       "id": "8a20b4972a6b",
       "title": "Autumn! Midnight Club Tour",
       "start": "2026-12-19",

@@ -2,12 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "fb8e3b67b2e4",
-      "title": "¡Vivaz!",
-      "start": "2026-12-18T21:00:00-06:00",
-      "url": "https://dosjefes.com/events/vivaz-trio/"
-    },
-    {
       "id": "9b2cd638a93d",
       "title": "Yoshitaka \"Z2\" Trio",
       "start": "2026-12-19T21:00:00-06:00",

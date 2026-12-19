@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "5cf4f21ce4ea",
-      "title": "Few Blue",
-      "start": "2026-12-18T21:30:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/few-blue-12-18-26"
-    },
-    {
       "id": "f5d5815dc1cc",
       "title": "The Chee Weez presents Rock Royalty",
       "start": "2026-12-19T21:00:00-06:00",
@@ -109,6 +103,12 @@
       "title": "BRW",
       "start": "2027-01-29T20:30:00-06:00",
       "url": "https://www.rocknbowl.com/event-details/brw-1-29-27"
+    },
+    {
+      "id": "a52ad667b165",
+      "title": "Mardi Gras Mambo",
+      "start": "2027-01-30T21:00:00-06:00",
+      "url": "https://www.rocknbowl.com/event-details/mardi-gras-mambo-1-30-27"
     }
   ]
 }

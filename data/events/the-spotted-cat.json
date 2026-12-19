@@ -2,21 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "cc8cd8d5c03a",
-      "title": "Paradise Jazz Band",
-      "start": "2026-12-18T14:00:00-06:00"
-    },
-    {
-      "id": "f7f26fbdd8bc",
-      "title": "New Orleans Cottonmouth Kings",
-      "start": "2026-12-18T22:00:00-06:00"
-    },
-    {
-      "id": "16ca8359026d",
-      "title": "Vegas Cola Band",
-      "start": "2026-12-18T22:00:00-06:00"
-    },
-    {
       "id": "b9b111ae1229",
       "title": "Twerk Thomson Band",
       "start": "2026-12-19T14:00:00-06:00"

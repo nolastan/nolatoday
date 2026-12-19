@@ -2,12 +2,6 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "0ced452ce7be",
-      "title": "LIBERATION IN WAVS",
-      "start": "2026-12-18T22:00:00-06:00",
-      "url": "https://www.santosbar.com/tm-event/liberation-in-wavs/"
-    },
-    {
       "id": "b6014cf9cbd0",
       "title": "MEAL TICKET",
       "start": "2026-12-19T22:00:00-06:00",

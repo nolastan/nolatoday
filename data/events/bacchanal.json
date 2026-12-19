@@ -2,18 +2,6 @@
   "venue": "bacchanal",
   "events": [
     {
-      "id": "0a45e6a0bc66",
-      "title": "David Sigler",
-      "start": "2026-12-18T13:00:00-06:00",
-      "end": "2026-12-18T16:00:00-06:00"
-    },
-    {
-      "id": "f65e0a5ee214",
-      "title": "Willie Green",
-      "start": "2026-12-18T19:00:00-06:00",
-      "end": "2026-12-18T22:00:00-06:00"
-    },
-    {
       "id": "96b48f504e5e",
       "title": "Miles Berry",
       "start": "2026-12-19T13:00:00-06:00",

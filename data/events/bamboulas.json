@@ -2,30 +2,6 @@
   "venue": "bamboulas",
   "events": [
     {
-      "id": "93e77a3eb874",
-      "title": "WOLFE JOHNS BAND",
-      "start": "2026-12-17T21:00:00-06:00",
-      "end": "2026-12-18T00:00:00-06:00"
-    },
-    {
-      "id": "b0069d4c8ecd",
-      "title": "THE NEW ORLEANS RUG CUTTERS",
-      "start": "2026-12-18T11:00:00-06:00",
-      "end": "2026-12-18T13:45:00-06:00"
-    },
-    {
-      "id": "af0aff466733",
-      "title": "FELIPE ANTONIO'S QUINTETO",
-      "start": "2026-12-18T14:15:00-06:00",
-      "end": "2026-12-18T18:00:00-06:00"
-    },
-    {
-      "id": "7dfe46bc5ce6",
-      "title": "LES GETREX AND CREOLE COOKIN'",
-      "start": "2026-12-18T18:30:00-06:00",
-      "end": "2026-12-18T21:30:00-06:00"
-    },
-    {
       "id": "520b3c1adc57",
       "title": "KAT KILEY EXPERIENCE",
       "start": "2026-12-18T22:00:00-06:00",

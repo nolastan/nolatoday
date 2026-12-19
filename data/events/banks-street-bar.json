@@ -2,13 +2,6 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "5b374adc06ed",
-      "title": "Honest Man Happy Hour with Domenic Fusca",
-      "start": "2026-12-18T13:00:00-06:00",
-      "end": "2026-12-18T15:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/honest-man-happy-hour-with-domenic-fusca-2026-12-18-13-00"
-    },
-    {
       "id": "e288feb25ee2",
       "title": "Paul Faith & The Barstool Prophets",
       "start": "2026-12-19T20:00:00-06:00",
@@ -28,6 +21,13 @@
       "start": "2026-12-24T20:00:00-06:00",
       "end": "2026-12-25T00:00:00-06:00",
       "url": "https://www.banksstreetbarnola.net/event-details/bimbo-oke-2026-12-24-20-00"
+    },
+    {
+      "id": "117679ca86a7",
+      "title": "Honest Man Happy Hour with Domenic Fusca",
+      "start": "2026-12-25T13:00:00-06:00",
+      "end": "2026-12-25T15:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/honest-man-happy-hour-with-domenic-fusca-2026-12-25-13-00"
     },
     {
       "id": "2f1656d90a02",

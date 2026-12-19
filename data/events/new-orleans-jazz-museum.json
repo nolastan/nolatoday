@@ -2,13 +2,6 @@
   "venue": "new-orleans-jazz-museum",
   "events": [
     {
-      "id": "b93c9f2493bb",
-      "title": "Friends of the Cabildo Concert Series: Professor Longhair's Birthday",
-      "start": "2026-12-18T19:00:00-06:00",
-      "end": "2026-12-18T21:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/12/18/friends-of-the-cabildo-concert-series-presents-booker-professor-longhairs-birthday"
-    },
-    {
       "id": "0f5250cabe3b",
       "title": "The Barbarin Family Foundation of Jazz Christmas Event",
       "start": "2026-12-19T15:00:00-06:00",
