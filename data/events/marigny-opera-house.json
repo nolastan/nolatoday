@@ -2,12 +2,6 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "b4ea7458b2ee",
-      "title": "Marigny Opera Ballet 2026-2027 Encore Subscription",
-      "start": "2026-12-19T12:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/marigny-opera-ballet-2026-2027-encore-subscription/"
-    },
-    {
       "id": "9dc1b3aa99f5",
       "title": "Seven Deadly Sins (Die Sieben Todsünden)",
       "start": "2026-12-19T20:00:00-06:00",
@@ -71,6 +65,12 @@
       "id": "e5ab9bf91cc9",
       "title": "The Damnation of Faust",
       "start": "2027-03-05T20:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
+    },
+    {
+      "id": "c78c21db2052",
+      "title": "The Damnation of Faust",
+      "start": "2027-03-06T20:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
     }
   ]
