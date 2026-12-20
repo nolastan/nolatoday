@@ -2,13 +2,6 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "e288feb25ee2",
-      "title": "Paul Faith & The Barstool Prophets",
-      "start": "2026-12-19T20:00:00-06:00",
-      "end": "2026-12-20T00:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/paul-faith-the-barstool-prophets"
-    },
-    {
       "id": "ca1b2f57de79",
       "title": "Claude Hitt",
       "start": "2026-12-20T15:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2027-01-03T18:30:00-06:00",
       "end": "2027-01-03T19:00:00-06:00",
       "url": "https://www.banksstreetbarnola.net/event-details/britpop-line-dancing-w-giddy-up-two-step"
+    },
+    {
+      "id": "f58cb3ae4366",
+      "title": "Disco Line Dancing w/ Giddy Up Two Step",
+      "start": "2027-01-04T18:30:00-06:00",
+      "end": "2027-01-04T20:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/disco-line-dancing-w-giddy-up-two-step"
     }
   ]
 }
