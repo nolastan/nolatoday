@@ -2,13 +2,6 @@
   "venue": "joy-theater",
   "events": [
     {
-      "id": "8a20b4972a6b",
-      "title": "Autumn! Midnight Club Tour",
-      "start": "2026-12-19",
-      "allDay": true,
-      "url": "https://thejoytheater.com/event/autumn-midnight-club-tour/"
-    },
-    {
       "id": "32bbdac83339",
       "title": "Trae Crowder",
       "start": "2027-01-09",

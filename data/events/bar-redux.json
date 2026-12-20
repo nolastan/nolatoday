@@ -2,12 +2,6 @@
   "venue": "bar-redux",
   "events": [
     {
-      "id": "6c94e626b572",
-      "title": "DJ Jumpcut, DJ Johnny Vista",
-      "start": "2026-12-19T20:00:00-06:00",
-      "url": "https://www.instagram.com/p/DhHAT3Kon3p/"
-    },
-    {
       "id": "532ff83afc47",
       "title": "DJ Jumpcut",
       "start": "2026-12-20T20:00:00-06:00",

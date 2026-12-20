@@ -2,34 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "21f23e0db636",
-      "title": "Burning Hell Burlesque",
-      "start": "2026-12-18T22:30:00-06:00",
-      "end": "2026-12-19T00:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3230/1797654600000"
-    },
-    {
-      "id": "b1dee9af71bd",
-      "title": "CLASS: A Classic New Orleans Burlesque Show",
-      "start": "2026-12-18T23:00:00-06:00",
-      "end": "2026-12-19T01:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4307/1797656400000/23"
-    },
-    {
-      "id": "15d92fe3fbc1",
-      "title": "Nightmares Before Christmas (burlesque)",
-      "start": "2026-12-19T19:00:00-06:00",
-      "end": "2026-12-19T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4466/1797728400000"
-    },
-    {
-      "id": "cb965ee9d55a",
-      "title": "Broadville Follies (musical theater variety)",
-      "start": "2026-12-19T19:30:00-06:00",
-      "end": "2026-12-19T21:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4161/1797730200000"
-    },
-    {
       "id": "c7e1f15723ff",
       "title": "Rock N Romance (burlesque & live music)",
       "start": "2026-12-19T23:00:00-06:00",

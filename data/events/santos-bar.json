@@ -2,12 +2,6 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "b6014cf9cbd0",
-      "title": "MEAL TICKET",
-      "start": "2026-12-19T22:00:00-06:00",
-      "url": "https://www.santosbar.com/tm-event/meal-ticket-2/"
-    },
-    {
       "id": "c3f67313ff58",
       "title": "BLACK MASS KARAOKE with KJ*EJ",
       "start": "2026-12-21T20:00:00-06:00",

@@ -1,12 +1,4 @@
 {
   "venue": "the-kingpin",
-  "events": [
-    {
-      "id": "2397ccd89276",
-      "title": "David Doucet",
-      "start": "2026-12-19T16:00:00-06:00",
-      "end": "2026-12-19T18:00:00-06:00",
-      "url": "https://www.instagram.com/p/DhHGvtIPRpS/"
-    }
-  ]
+  "events": []
 }

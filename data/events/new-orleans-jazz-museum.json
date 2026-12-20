@@ -2,13 +2,6 @@
   "venue": "new-orleans-jazz-museum",
   "events": [
     {
-      "id": "0f5250cabe3b",
-      "title": "The Barbarin Family Foundation of Jazz Christmas Event",
-      "start": "2026-12-19T15:00:00-06:00",
-      "end": "2026-12-19T23:00:00-06:00",
-      "url": "https://nolajazzmuseum.org/events/2026/12/19/the-barbarin-family-foundation-of-jazz-christmas-event"
-    },
-    {
       "id": "458a092e8294",
       "title": "The Jazz Foundation of America presents: Kanako Fuwa's Christmas Studio Recital & Jazz Celebration featuring New Orleans Jazz Legends",
       "start": "2026-12-20T10:15:00-06:00",

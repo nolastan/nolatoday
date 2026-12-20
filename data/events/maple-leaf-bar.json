@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "108da1a2c62c",
-      "title": "The Quickening",
-      "start": "2026-12-19T22:00:00-06:00",
-      "end": "2026-12-20T01:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/the-quickening-1"
-    },
-    {
       "id": "f4ecb735fc48",
       "title": "Pastor J and the Funky Revival",
       "start": "2026-12-20T20:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-24T19:00:00-06:00",
       "end": "2026-12-24T20:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/leaf-closed-35"
+    },
+    {
+      "id": "209f01ae1dd2",
+      "title": "George Porter Jr.'s 79th BIRTHDAY CELEBRATION",
+      "start": "2026-12-25T21:00:00-06:00",
+      "end": "2026-12-26T01:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/george-porter-jr-s-79th-birthday-celebration"
     }
   ]
 }
