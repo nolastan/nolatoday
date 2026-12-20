@@ -2,6 +2,12 @@
   "venue": "cafe-negril",
   "events": [
     {
+      "id": "c733cdf2876b",
+      "title": "Preach & Righteous Wrong Reggae Band",
+      "start": "2026-12-20T12:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhLaaTYjaIA/"
+    },
+    {
       "id": "38dee0a6c2bc",
       "title": "Ado Soul & The Tribe",
       "start": "2026-12-25T22:00:00-06:00",
