@@ -2,12 +2,6 @@
   "venue": "the-jazz-playhouse",
   "events": [
     {
-      "id": "390241519d5f",
-      "title": "The Nayo Jones Experience at The Jazz Playhouse",
-      "start": "2026-12-19T20:00:00-06:00",
-      "url": "https://www.eventbrite.com/e/the-nayo-jones-experience-at-the-jazz-playhouse-tickets-1979622492164"
-    },
-    {
       "id": "16b5fc7f214a",
       "title": "Richard 'Piano' Scott at The Jazz Playhouse",
       "start": "2026-12-20T19:30:00-06:00",
@@ -36,6 +30,12 @@
       "title": "Trixie Minx's 'Tease the Season' Burlesque Ballroom at The Jazz Playhouse feat. Vocals by Romy Kaye",
       "start": "2026-12-25T20:00:00-06:00",
       "url": "https://www.eventbrite.com/e/trixie-minxs-tease-the-season-burlesque-ballroom-at-the-jazz-playhouse-feat-vocals-by-romy-kaye-tickets-83929363987"
+    },
+    {
+      "id": "eb46a66c322f",
+      "title": "The Nayo Jones Experience at The Jazz Playhouse",
+      "start": "2026-12-26T20:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/the-nayo-jones-experience-at-the-jazz-playhouse-tickets-1979622492164"
     },
     {
       "id": "2c943f18caeb",

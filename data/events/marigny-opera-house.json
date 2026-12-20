@@ -2,12 +2,6 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "9dc1b3aa99f5",
-      "title": "Seven Deadly Sins (Die Sieben Todsünden)",
-      "start": "2026-12-19T20:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/die-sieben-todsunden-the-seven-deadly-sins/"
-    },
-    {
       "id": "b8c42f9caae8",
       "title": "Seven Deadly Sins (Die Sieben Todsünden)",
       "start": "2026-12-20T16:00:00-06:00",
@@ -71,6 +65,12 @@
       "id": "c78c21db2052",
       "title": "The Damnation of Faust",
       "start": "2027-03-06T20:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
+    },
+    {
+      "id": "1dedff2401f3",
+      "title": "The Damnation of Faust",
+      "start": "2027-03-07T16:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
     }
   ]
