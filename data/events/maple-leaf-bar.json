@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "f4ecb735fc48",
-      "title": "Pastor J and the Funky Revival",
-      "start": "2026-12-20T20:00:00-06:00",
-      "end": "2026-12-20T23:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/pastor-j-and-the-funky-revival-1"
-    },
-    {
       "id": "15ab2aef3c3d",
       "title": "Whose on Bass? Tony Hall?",
       "start": "2026-12-21T20:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-25T21:00:00-06:00",
       "end": "2026-12-26T01:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/george-porter-jr-s-79th-birthday-celebration"
+    },
+    {
+      "id": "314d71e74127",
+      "title": "Brian Richburgs New Legacy Christmas",
+      "start": "2026-12-26T20:00:00-06:00",
+      "end": "2026-12-26T22:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/brian-richburgs-new-legacy-christmas"
     }
   ]
 }

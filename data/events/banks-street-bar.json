@@ -2,13 +2,6 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "ca1b2f57de79",
-      "title": "Claude Hitt",
-      "start": "2026-12-20T15:00:00-06:00",
-      "end": "2026-12-20T17:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/claude-hitt"
-    },
-    {
       "id": "9b92403accf2",
       "title": "Bimbo-Oke",
       "start": "2026-12-24T20:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2027-01-04T18:30:00-06:00",
       "end": "2027-01-04T20:00:00-06:00",
       "url": "https://www.banksstreetbarnola.net/event-details/disco-line-dancing-w-giddy-up-two-step"
+    },
+    {
+      "id": "57e7785fd91d",
+      "title": "Steel Belted Radial",
+      "start": "2027-01-08T20:00:00-06:00",
+      "end": "2027-01-09T00:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/steel-belted-radial"
     }
   ]
 }
