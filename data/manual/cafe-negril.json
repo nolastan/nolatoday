@@ -1,13 +1,28 @@
 {
   "events": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "kind": "music",
-      "note": "Sunday N the Red Zone; open jam",
-      "price": "No cover",
-      "time": "12:00",
-      "title": "Preach & Righteous Wrong Reggae Band",
-      "url": "https://www.instagram.com/p/DhLaaTYjaIA/"
+      "note": "Tuesday night jam; no cover",
+      "time": "19:00",
+      "title": "Super-Most-Fantastic-Blues-N-Such-Jam",
+      "url": "https://www.instagram.com/p/DhNvs-nmi09/"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "music",
+      "note": "No cover",
+      "time": "19:30",
+      "title": "Jam-ilton",
+      "url": "https://www.instagram.com/p/DhNvs-nmi09/"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "music",
+      "note": "No cover",
+      "time": "20:00",
+      "title": "John Lisi & Delta Funk",
+      "url": "https://www.instagram.com/p/DhNvs-nmi09/"
     },
     {
       "date": "2026-12-25",
@@ -43,7 +58,7 @@
       "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhLaaTYjaIA/",
-  "updated": "2026-12-20",
+  "from": "https://www.instagram.com/p/DhNvs-nmi09/",
+  "updated": "2026-12-21",
   "venue": "cafe-negril"
 }

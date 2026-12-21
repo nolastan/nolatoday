@@ -1,30 +1,21 @@
 {
-  "slug": "mo-fries",
-  "name": "Mo Fries",
-  "icon": "fries",
-  "type": "Food truck",
   "description": "Food truck based at its Terrytown restaurant at 1168 Terry Pkwy, Gretna; it posts a weekly schedule every Monday.",
-  "website": "https://mofriesnola.com",
-  "from": "https://www.instagram.com/p/Dg99eUcsgT1/",
-  "updated": "2026-12-15",
   "events": [
     {
-      "basis": "Weekly schedule posted Dec 14",
-      "confirmedOn": "2026-12-14",
-      "date": "2026-12-15",
+      "basis": "Weekly schedule posted Dec 21",
+      "confirmedOn": "2026-12-21",
+      "date": "2026-12-22",
       "end": "14:00",
       "place": "1515-poydras",
       "time": "11:00",
-      "url": "https://www.instagram.com/p/Dg8rUVws59O/"
-    },
-    {
-      "basis": "Weekly schedule posted Dec 14",
-      "confirmedOn": "2026-12-14",
-      "date": "2026-12-17",
-      "end": "14:00",
-      "place": "1515-poydras",
-      "time": "11:00",
-      "url": "https://www.instagram.com/p/Dg8rUVws59O/"
+      "url": "https://www.instagram.com/p/DhNcfGhuFCY/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhNcfGhuFCY/",
+  "icon": "fries",
+  "name": "Mo Fries",
+  "slug": "mo-fries",
+  "type": "Food truck",
+  "updated": "2026-12-21",
+  "website": "https://mofriesnola.com"
 }

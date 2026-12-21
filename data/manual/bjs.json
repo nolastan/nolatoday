@@ -1,15 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-20",
-      "kind": "music",
-      "note": "Filling in for McClaskey",
-      "price": "Free",
-      "time": "21:00",
-      "title": "Sweetie Pies of New Orleans",
-      "url": "https://www.instagram.com/p/DhLd75nRUQQ/"
-    },
-    {
       "date": "2026-12-21",
       "kind": "music",
       "note": "Red Beans & Blues",
@@ -57,10 +48,10 @@
     {
       "date": "2026-12-31",
       "kind": "music",
-      "note": "Gal Holiday Annual New Years Bash",
+      "note": "Honky Tonk New Years Eve",
       "time": "21:00",
-      "title": "Lily Unless and the If-Onlys",
-      "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
+      "title": "Gal Holiday & The Honky Tonk Revue, Lily Unless & The If Onlys",
+      "url": "https://www.instagram.com/p/DhM7X3gp3dm/"
     },
     {
       "date": "2027-01-02",
@@ -71,7 +62,7 @@
       "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhLd75nRUQQ/",
-  "updated": "2026-12-20",
+  "from": "https://www.instagram.com/p/DhM7X3gp3dm/",
+  "updated": "2026-12-21",
   "venue": "bjs"
 }

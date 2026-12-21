@@ -1,20 +1,21 @@
 {
-  "slug": "lucis-beans",
-  "name": "Luci's Beans",
-  "icon": "dish",
-  "type": "Pop-up",
   "description": "Bean pop-up most Monday nights at Really Really Nice Wines — eat beans and drink wine.",
-  "from": "https://www.instagram.com/p/Dg6AzSfTNCh/",
-  "updated": "2026-12-14",
   "events": [
     {
-      "basis": "No beans Dec 14, back next week (Dec 13 post); standing Mon 3:30-8:30",
-      "confirmedOn": "2026-12-13",
+      "basis": "Standing Mon 3:30-8:30; Dec 20 post confirms Dec 21",
+      "confirmedOn": "2026-12-20",
       "date": "2026-12-21",
       "end": "20:30",
+      "note": "Lentil soup with pancetta and leeks",
       "place": "really-really-nice-wines",
       "time": "15:30",
-      "url": "https://www.instagram.com/p/Dg6AzSfTNCh/"
+      "url": "https://www.instagram.com/p/DhMJgixu6YY/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhMJgixu6YY/",
+  "icon": "dish",
+  "name": "Luci's Beans",
+  "slug": "lucis-beans",
+  "type": "Pop-up",
+  "updated": "2026-12-21"
 }
