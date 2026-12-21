@@ -1,7 +1,7 @@
 {
   "alex-mcmurray": {
-    "image": "https://i.scdn.co/image/ab67616d0000b27332325c31fd7ca53b8822f710",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e0232325c31fd7ca53b8822f710"
+    "image": "https://i.scdn.co/image/ab67616d0000b273498ea3eca6198d8eeeb8fef1",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02498ea3eca6198d8eeeb8fef1"
   },
   "amigo-the-devil": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb61442bf003fd4cb1399f1f81",
@@ -22,6 +22,13 @@
   "andre-lovett-band": {
     "image": "https://i.scdn.co/image/ab67616d0000b273b0fb613d5808f9986274c037",
     "imageSmall": "https://i.scdn.co/image/ab67616d00001e02b0fb613d5808f9986274c037"
+  },
+  "andrew-duhon": {
+    "image": "https://i.scdn.co/image/ab6761610000e5eb42314a991fb162292871542c",
+    "imageSmall": "https://i.scdn.co/image/ab6761610000f17842314a991fb162292871542c",
+    "spotifyGenres": [
+      "americana"
+    ]
   },
   "aurora-nealand": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb66b97fa90ba10e7b4bf5369c",
@@ -46,8 +53,8 @@
     "imageSmall": "https://i.scdn.co/image/ab6761610000f17814227008ba810b88d17d6566"
   },
   "big-joe-kennedy": {
-    "image": "https://i.scdn.co/image/ab67616d0000b273aadf1c1745b52c96a3d93bab",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02aadf1c1745b52c96a3d93bab"
+    "image": "https://i.scdn.co/image/ab67616d0000b2739f441045d74e639adbba246f",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e029f441045d74e639adbba246f"
   },
   "big-sams-funky-nation": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb12e8ec200e7b3a2749a32be9",
@@ -245,6 +252,11 @@
       "modern blues"
     ]
   },
+  "jon-cleary": {
+    "musicbrainzGenres": [
+      "blues"
+    ]
+  },
   "jon-cleary-and-the-absolute-monster-gentlemen": {
     "image": "https://i.scdn.co/image/ab6761610000e5ebda1bceb9848506a31e161583",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178da1bceb9848506a31e161583",
@@ -401,7 +413,10 @@
   },
   "next-level-band": {
     "image": "https://i.scdn.co/image/ab67616d0000b2735f2499c483c1dafe3a73b9ff",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e025f2499c483c1dafe3a73b9ff"
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e025f2499c483c1dafe3a73b9ff",
+    "spotifyGenres": [
+      "dub"
+    ]
   },
   "noah-young": {
     "image": "https://i.scdn.co/image/ab6761610000e5ebbd57c5b04481261c2211f3fe",
@@ -557,8 +572,8 @@
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178888c820bffcd7421c6f0bc41"
   },
   "tom-hook": {
-    "image": "https://i.scdn.co/image/ab67616d0000b273f0ddb362ab0a6b6e99e58747",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02f0ddb362ab0a6b6e99e58747"
+    "image": "https://i.scdn.co/image/ab67616d0000b273545ef8dca11625e011f572eb",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02545ef8dca11625e011f572eb"
   },
   "tom-mcdermott": {
     "image": "https://i.scdn.co/image/8cf17c2f49c77948155b5557db61cdfb5c8ee55b",
@@ -588,7 +603,8 @@
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178cca3d46d53a0b4e34b49c0e0",
     "spotifyGenres": [
       "ragtime",
-      "swing music"
+      "swing music",
+      "jazz"
     ],
     "musicbrainzGenres": [
       "dixieland",
