@@ -2,12 +2,6 @@
   "venue": "nola-brewing",
   "events": [
     {
-      "id": "e7e2d29aa501",
-      "title": "FREE LIVE SHOW: The Hunks of Coal",
-      "start": "2026-12-20T17:00:00-06:00",
-      "end": "2026-12-20T20:00:00-06:00"
-    },
-    {
       "id": "eb3d77e26d40",
       "title": "The Bluegrass Pickin' Party",
       "start": "2026-12-21T19:00:00-06:00",

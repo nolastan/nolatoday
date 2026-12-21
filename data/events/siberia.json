@@ -2,13 +2,6 @@
   "venue": "siberia",
   "events": [
     {
-      "id": "8d732301e6b9",
-      "title": "Cargo Presents: Hell or High River",
-      "start": "2026-12-20T21:00:00-06:00",
-      "end": "2026-12-21T01:00:00-06:00",
-      "url": "https://dice.fm/event/6ad6c72a4e2c340001727733"
-    },
-    {
       "id": "7d7423616fbf",
       "title": "The Siberian Collection Presents: CAROL",
       "start": "2026-12-21T19:00:00-06:00",

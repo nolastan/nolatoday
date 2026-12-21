@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "f5d5815dc1cc",
-      "title": "The Chee Weez presents Rock Royalty",
-      "start": "2026-12-19T21:00:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/the-chee-weez-presents-rock-royalty-12-19-26"
-    },
-    {
       "id": "5898aaacc0e4",
       "title": "Latin Night with DJ Nayo",
       "start": "2026-12-22T19:00:00-06:00",

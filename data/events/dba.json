@@ -2,16 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "68702d911a9b",
-      "title": "Paradise Jazz Band",
-      "start": "2026-12-20T18:00:00-06:00"
-    },
-    {
-      "id": "e96444bdf5f1",
-      "title": "The Jump Hounds",
-      "start": "2026-12-20T21:30:00-06:00"
-    },
-    {
       "id": "31595be484d1",
       "title": "Secret Six Jazz Band",
       "start": "2026-12-21T18:00:00-06:00"
@@ -385,6 +375,11 @@
       "id": "7c3ac710c9f1",
       "title": "Tuba Skinny",
       "start": "2027-03-13T18:00:00-06:00"
+    },
+    {
+      "id": "658734872779",
+      "title": "Tuba Skinny",
+      "start": "2027-03-20T18:00:00-05:00"
     }
   ]
 }

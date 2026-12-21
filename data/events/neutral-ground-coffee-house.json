@@ -2,13 +2,6 @@
   "venue": "neutral-ground-coffee-house",
   "events": [
     {
-      "id": "c470ac8da993",
-      "title": "Open Mic Night!!",
-      "start": "2026-12-20T19:30:00-06:00",
-      "end": "2026-12-20T23:30:00-06:00",
-      "url": "https://neutralgroundcoffeehouse.org/music/open-mic-night-2021-04-04-2026-12-20/"
-    },
-    {
       "id": "86bf04f058cc",
       "title": "Spoken Word: Open Poet’s Mic Night",
       "start": "2026-12-24T19:30:00-06:00",

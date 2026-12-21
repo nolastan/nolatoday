@@ -2,13 +2,6 @@
   "venue": "the-columns",
   "events": [
     {
-      "id": "3b31504494ec",
-      "title": "Santa Day: Lunch with Santa!",
-      "start": "2026-12-20T10:30:00-06:00",
-      "end": "2026-12-20T13:45:00-06:00",
-      "url": "https://thecolumns.com/event/santa-day-lunch-with-santa-2/"
-    },
-    {
       "id": "c76ec47f48f6",
       "title": "Christmas Day Brunch",
       "start": "2026-12-25T10:30:00-06:00",
