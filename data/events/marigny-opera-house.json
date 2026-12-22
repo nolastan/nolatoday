@@ -2,12 +2,6 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "f53fd558803b",
-      "title": "A Crescent City Christmas: Liam Escame Septet",
-      "start": "2026-12-21T20:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/a-crescent-city-christmas/"
-    },
-    {
       "id": "8d378a085f64",
       "title": "Wavering + Stargazer & the Lilies: A Multichannel Electroacoustic Immersion",
       "start": "2026-12-22T19:30:00-06:00",
@@ -71,6 +65,12 @@
       "id": "909c6485c2c5",
       "title": "The Damnation of Faust",
       "start": "2027-03-12T20:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
+    },
+    {
+      "id": "1b557d3dc40f",
+      "title": "The Damnation of Faust",
+      "start": "2027-03-13T20:00:00-06:00",
       "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
     }
   ]

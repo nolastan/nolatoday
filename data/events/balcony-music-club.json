@@ -1,11 +1,4 @@
 {
   "venue": "balcony-music-club",
-  "events": [
-    {
-      "id": "b67d1e67a720",
-      "title": "Funky Soles",
-      "start": "2026-12-20T21:00:00-06:00",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
-    }
-  ]
+  "events": []
 }

@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "15ab2aef3c3d",
-      "title": "Whose on Bass? Tony Hall?",
-      "start": "2026-12-21T20:00:00-06:00",
-      "end": "2026-12-22T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/whose-on-bass-tony-hall"
-    },
-    {
       "id": "e752eb59a1a0",
       "title": "Very Good Tuesday Ft. David Torkanowsky, Ari Teitel, Pat Casey, Brad Walker, & Peter Varnado",
       "start": "2026-12-22T20:30:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-26T20:00:00-06:00",
       "end": "2026-12-26T22:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/brian-richburgs-new-legacy-christmas"
+    },
+    {
+      "id": "0ab618da5701",
+      "title": "The Franchise",
+      "start": "2026-12-26T23:00:00-06:00",
+      "end": "2026-12-27T02:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/the-franchise"
     }
   ]
 }

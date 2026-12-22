@@ -2,16 +2,16 @@
   "venue": "nola-brewing",
   "events": [
     {
-      "id": "eb3d77e26d40",
-      "title": "The Bluegrass Pickin' Party",
-      "start": "2026-12-21T19:00:00-06:00",
-      "end": "2026-12-21T21:00:00-06:00"
-    },
-    {
       "id": "e67329f14084",
       "title": "Jamie Bernstein and Zen Cowboys",
       "start": "2026-12-26T19:00:00-06:00",
       "end": "2026-12-26T22:00:00-06:00"
+    },
+    {
+      "id": "1fb31f0f72c5",
+      "title": "The Bluegrass Pickin' Party",
+      "start": "2026-12-28T19:00:00-06:00",
+      "end": "2026-12-28T21:00:00-06:00"
     },
     {
       "id": "585ec45a923e",

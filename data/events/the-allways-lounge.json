@@ -2,27 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "8e7fea503436",
-      "title": "Betsy Propane Smoke Show (live music & burlesque)",
-      "start": "2026-12-21T19:00:00-06:00",
-      "end": "2026-12-21T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2864/1797901200000"
-    },
-    {
-      "id": "1a925ebd6229",
-      "title": "VAUDEVILLE IN THE TWILIGHT ZONE",
-      "start": "2026-12-21T19:00:00-06:00",
-      "end": "2026-12-21T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4261/1797901200000/3"
-    },
-    {
-      "id": "7ee2cc3ddac0",
-      "title": "Almost Naked Karaoke",
-      "start": "2026-12-21T21:30:00-06:00",
-      "end": "2026-12-21T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2269/1797910200000"
-    },
-    {
       "id": "b86ee9d018ac",
       "title": "VAUDEVILLE IN THE TWILIGHT ZONE",
       "start": "2026-12-22T19:00:00-06:00",
@@ -2035,6 +2014,13 @@
       "start": "2027-03-21T18:30:00-05:00",
       "end": "2027-03-21T19:30:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/3989/1805671800000"
+    },
+    {
+      "id": "cf9e516048cf",
+      "title": "Swing Night (live music & dance lessons)",
+      "start": "2027-03-21T20:00:00-05:00",
+      "end": "2027-03-21T23:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/1860/1805677200000"
     }
   ]
 }

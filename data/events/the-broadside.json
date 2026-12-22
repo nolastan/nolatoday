@@ -2,12 +2,6 @@
   "venue": "the-broadside",
   "events": [
     {
-      "id": "72b8960bcdbf",
-      "title": "Beats to Eat Ramen ft Sasha Masakowski",
-      "start": "2026-12-21T17:00:00-06:00",
-      "url": "https://www.simpletix.com/e/beats-to-eat-ramen-ft-sasha-masakowski-tickets-304223"
-    },
-    {
       "id": "fe2f880418b8",
       "title": "Free Screening: HUNDREDS OF BEAVERS",
       "start": "2026-12-23T19:00:00-06:00",
@@ -78,6 +72,12 @@
       "title": "MIXMODE presents COUNTRY RAVE",
       "start": "2027-02-13T20:00:00-06:00",
       "url": "https://www.simpletix.com/e/mixmode-presents-country-rave-tickets-305155"
+    },
+    {
+      "id": "423fb4c9d6f4",
+      "title": "Martin Sexton - Live Wide Open Tour",
+      "start": "2027-03-21T19:00:00-05:00",
+      "url": "https://www.simpletix.com/e/martin-sexton-live-wide-open-tour-tickets-298720"
     }
   ]
 }
