@@ -2,13 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "5e50683c1fdd",
-      "title": "Piano Night w BC Coogan",
-      "start": "2026-12-21T20:30:00-06:00",
-      "end": "2026-12-22T00:30:00-06:00",
-      "url": "https://dice.fm/event/6afa25934360570001bfcdfd"
-    },
-    {
       "id": "c8929252c52d",
       "title": "fiddler's green, hemlock, big leather",
       "start": "2026-12-22T21:00:00-06:00",
@@ -28,6 +21,13 @@
       "start": "2026-12-25T22:00:00-06:00",
       "end": "2026-12-26T02:00:00-06:00",
       "url": "https://dice.fm/event/6b18a5ff175d040001c30a05"
+    },
+    {
+      "id": "24f6757b5e79",
+      "title": "Bouffant Bouffants Homo Cosmic Holiday Discotheque",
+      "start": "2026-12-26T22:00:00-06:00",
+      "end": "2026-12-27T02:00:00-06:00",
+      "url": "https://dice.fm/event/6b294c4bfbbfe4000146feb3"
     },
     {
       "id": "9562d711c238",
@@ -51,11 +51,32 @@
       "url": "https://dice.fm/event/6b12fc1d4af55c0001a01ff8"
     },
     {
+      "id": "5ad8fe4b1621",
+      "title": "TIME AFTER TIME w/ Brookiecita/Bouffant/Chore Boys",
+      "start": "2026-12-31T21:00:00-06:00",
+      "end": "2027-01-01T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b294f73a73cf00001223057"
+    },
+    {
       "id": "2dd33eb28da9",
       "title": "Latin Night with La Tran-K",
       "start": "2027-01-01T22:00:00-06:00",
       "end": "2027-01-02T02:00:00-06:00",
       "url": "https://dice.fm/event/6b12fc50bc7c9300017342bd"
+    },
+    {
+      "id": "8348a4041516",
+      "title": "Female Trouble ALL NIGHT",
+      "start": "2027-01-02T22:00:00-06:00",
+      "end": "2027-01-03T03:00:00-06:00",
+      "url": "https://dice.fm/event/6b294fe352b8330001738ff8"
+    },
+    {
+      "id": "15fa98f17d07",
+      "title": "Red McAdam, Clare Doyle, & Cassidy Snider",
+      "start": "2027-01-03T21:00:00-06:00",
+      "end": "2027-01-04T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b29519552b8330001b8215e"
     },
     {
       "id": "8155461ede19",
