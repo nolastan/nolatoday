@@ -14,6 +14,12 @@
       "url": "https://www.buffasbar.com/events/tom-mcdermott-262412"
     },
     {
+      "id": "0045ceb6985e",
+      "title": "Curtis Lovell, Taylor Manhart & The Puge",
+      "start": "2026-12-26T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/curtis-lovell-taylor-manhart--the-puge-262612"
+    },
+    {
       "id": "49442a97e75c",
       "title": "Traditional Jazz Brunch w/ Some Like it Hot",
       "start": "2026-12-27T11:00:00-06:00",
@@ -74,6 +80,12 @@
       "url": "https://www.buffasbar.com/events/lisa-mae-oneill--the-overtones-270601"
     },
     {
+      "id": "5a0aae27bbb7",
+      "title": "Tuba Skinny",
+      "start": "2027-01-08T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/tuba-skinny-270801"
+    },
+    {
       "id": "a71fe3dbba10",
       "title": "Spoonfed Jr.",
       "start": "2027-01-09T20:00:00-06:00",
@@ -92,6 +104,18 @@
       "url": "https://www.buffasbar.com/events/david-doucet-271101"
     },
     {
+      "id": "afdf393cfe65",
+      "title": "Dylan James",
+      "start": "2027-01-13T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/dylan-james-271301"
+    },
+    {
+      "id": "d95bc7698e83",
+      "title": "Charlie Paycheck w/ Marty Christian",
+      "start": "2027-01-15T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/charlie-paycheck-w-marty-christian-271501"
+    },
+    {
       "id": "89e67dfa570e",
       "title": "Black Dog",
       "start": "2027-01-16T20:00:00-06:00",
@@ -104,10 +128,28 @@
       "url": "https://www.buffasbar.com/events/traditional-jazz-brunch-w-some-like-it-hot-271701"
     },
     {
+      "id": "49e19b153993",
+      "title": "Legacy Jazz Band",
+      "start": "2027-01-17T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/legacy-jazz-band-271701"
+    },
+    {
       "id": "a6bd5688593c",
       "title": "David Doucet",
       "start": "2027-01-18T19:00:00-06:00",
       "url": "https://www.buffasbar.com/events/david-doucet-271801"
+    },
+    {
+      "id": "32326aaf45ff",
+      "title": "Darrell Lane Galatas & Friends",
+      "start": "2027-01-20T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/darrell-lane-galatas--friends-272001"
+    },
+    {
+      "id": "9e9ababeb6b1",
+      "title": "Tom McDermott w/ Susanne Ortner",
+      "start": "2027-01-21T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/tom-mcdermott-w-susanne-ortner-272101"
     },
     {
       "id": "f2a623e64774",
@@ -128,10 +170,34 @@
       "url": "https://www.buffasbar.com/events/david-doucet-272501"
     },
     {
+      "id": "4ee3e971ce4e",
+      "title": "Joe Krown",
+      "start": "2027-01-27T19:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/joe-krown-272701"
+    },
+    {
+      "id": "da6590b69da4",
+      "title": "Tom McDermott w/ Susanne Ortner",
+      "start": "2027-01-28T20:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/tom-mcdermott-w-susanne-ortner-272801"
+    },
+    {
       "id": "dcd6b8a2dfb3",
       "title": "Washboard Chaz",
       "start": "2027-01-29T20:00:00-06:00",
       "url": "https://www.buffasbar.com/events/washboard-chaz-272901"
+    },
+    {
+      "id": "cd2e6b58a202",
+      "title": "Traditional Jazz Brunch w/ Some Like it Hot",
+      "start": "2027-01-31T11:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/traditional-jazz-brunch-w-some-like-it-hot-273101"
+    },
+    {
+      "id": "d43d1bb68c90",
+      "title": "The Pfister Sisters",
+      "start": "2027-01-31T16:00:00-06:00",
+      "url": "https://www.buffasbar.com/events/the-pfister-sisters-273101"
     }
   ]
 }

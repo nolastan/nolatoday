@@ -2,6 +2,12 @@
   "venue": "new-orleans-jazz-market",
   "events": [
     {
+      "id": "13d917f60ca6",
+      "title": "NOVA LUNA - Don Chezina with DJ Assassin & DJ Danny",
+      "start": "2026-12-26T22:00:00-06:00",
+      "url": "https://www.ticketmaster.com/nova-luna-don-chezina-with-dj-new-orleans-louisiana-12-26-2026/event/1B006596BA8ECCD7"
+    },
+    {
       "id": "18d5b0b9bd1d",
       "title": "Berkley The Artist - \"Take 504\"",
       "start": "2027-01-16T19:30:00-06:00",

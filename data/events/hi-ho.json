@@ -74,16 +74,16 @@
       "end": "2027-01-05T23:00:00-06:00"
     },
     {
-      "id": "e4692594fb30",
-      "title": "If Only Wednesdays",
-      "start": "2027-01-06T21:00:00-06:00",
-      "end": "2027-01-07T00:00:00-06:00"
-    },
-    {
       "id": "d4f5fc5d1fc8",
       "title": "80s night",
       "start": "2027-01-07T20:00:00-06:00",
       "end": "2027-01-07T23:00:00-06:00"
+    },
+    {
+      "id": "2b8f32e5756a",
+      "title": "Where My Girls At?",
+      "start": "2027-01-08",
+      "allDay": true
     },
     {
       "id": "153245b401bf",
@@ -96,6 +96,12 @@
       "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
       "start": "2027-01-12T20:00:00-06:00",
       "end": "2027-01-12T23:00:00-06:00"
+    },
+    {
+      "id": "0537440bc45b",
+      "title": "If Only Wednesdays",
+      "start": "2027-01-13T21:00:00-06:00",
+      "end": "2027-01-14T00:00:00-06:00"
     },
     {
       "id": "e392918c857a",
@@ -122,10 +128,10 @@
       "end": "2027-01-19T23:00:00-06:00"
     },
     {
-      "id": "2d7424fed41c",
-      "title": "If Only Wednesdays",
-      "start": "2027-01-20T21:00:00-06:00",
-      "end": "2027-01-21T00:00:00-06:00"
+      "id": "4f5090a536f2",
+      "title": "Odd Storyland Art Market",
+      "start": "2027-01-20",
+      "allDay": true
     },
     {
       "id": "8a8756f9f61d",
@@ -140,6 +146,12 @@
       "end": "2027-01-22T12:00:00-06:00"
     },
     {
+      "id": "c57761724e5f",
+      "title": "Psych Latin Night",
+      "start": "2027-01-23",
+      "allDay": true
+    },
+    {
       "id": "913b5a659740",
       "title": "Locals Night: Community Old Time Jam - Free Red beans and Rice + Drink Specials",
       "start": "2027-01-25T19:00:00-06:00",
@@ -152,10 +164,10 @@
       "end": "2027-01-26T23:00:00-06:00"
     },
     {
-      "id": "42ad28e2829e",
-      "title": "Odd Storyland Art Market",
-      "start": "2027-01-27",
-      "allDay": true
+      "id": "14996e5e6ceb",
+      "title": "If Only Wednesdays",
+      "start": "2027-01-27T21:00:00-06:00",
+      "end": "2027-01-28T00:00:00-06:00"
     },
     {
       "id": "fa854eb33760",

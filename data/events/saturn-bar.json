@@ -2,13 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "c8929252c52d",
-      "title": "fiddler's green, hemlock, big leather",
-      "start": "2026-12-22T21:00:00-06:00",
-      "end": "2026-12-23T01:00:00-06:00",
-      "url": "https://dice.fm/event/6b038a4c8d6c820001ffbf24"
-    },
-    {
       "id": "b535ecfd7969",
       "title": "POOR BOYS EP RELEASE w/ Ila Van and Probably Fine",
       "start": "2026-12-23T21:00:00-06:00",
@@ -49,6 +42,13 @@
       "start": "2026-12-29T21:00:00-06:00",
       "end": "2026-12-30T01:00:00-06:00",
       "url": "https://dice.fm/event/6b12fc1d4af55c0001a01ff8"
+    },
+    {
+      "id": "094bdcdf8c0c",
+      "title": "Alex McMurray",
+      "start": "2026-12-30T19:00:00-06:00",
+      "end": "2026-12-30T23:00:00-06:00",
+      "url": "https://dice.fm/event/6b2a9e3eafc3640001c20946"
     },
     {
       "id": "5ad8fe4b1621",
@@ -163,6 +163,13 @@
       "url": "https://dice.fm/event/6b10936d5e12ec000185c20d"
     },
     {
+      "id": "830d7eb8da38",
+      "title": "STGMA album release show with BADZY",
+      "start": "2027-01-20T21:00:00-06:00",
+      "end": "2027-01-21T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b2acd8486faa700017921c2"
+    },
+    {
       "id": "d34d2652d793",
       "title": "Mardi Gras Market!",
       "start": "2027-01-21T18:00:00-06:00",
@@ -182,6 +189,13 @@
       "start": "2027-01-26T21:00:00-06:00",
       "end": "2027-01-27T01:00:00-06:00",
       "url": "https://dice.fm/event/6b10946ab8b37100019d92bc"
+    },
+    {
+      "id": "e12964183543",
+      "title": "Honey Pluton & Marley Gotterer",
+      "start": "2027-02-06T19:00:00-06:00",
+      "end": "2027-02-06T21:00:00-06:00",
+      "url": "https://dice.fm/event/6b2aa01aafc36400019b13dc"
     },
     {
       "id": "96805da4efc0",
