@@ -1,35 +1,5 @@
 {
-  "venue": "domino",
-  "updated": "2026-12-16",
-  "from": "https://www.instagram.com/p/Dg_j8SqpaFF/",
   "events": [
-    {
-      "date": "2026-12-17",
-      "kind": "music",
-      "time": "21:00",
-      "title": "Kidd Love, Otto, P. Filthy",
-      "url": "https://www.instagram.com/p/DgYUDpfoGrg/",
-      "price": "$8.08–$9.09",
-      "note": "Holy Trinity; 21+"
-    },
-    {
-      "date": "2026-12-19",
-      "doors": "20:30",
-      "kind": "music",
-      "note": "Merry Mayhem",
-      "price": "$10",
-      "time": "21:00",
-      "title": "Blood Lovely, Punani Tsunami",
-      "url": "https://www.instagram.com/p/Dg5ODihxM0Q/"
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "music",
-      "note": "Benefit for The Roots of Music",
-      "time": "23:00",
-      "title": "USETHEMAP",
-      "url": "https://www.instagram.com/p/Dg5Z0x3PLVs/"
-    },
     {
       "date": "2026-12-25",
       "end": "03:00",
@@ -58,6 +28,15 @@
       "url": "https://www.instagram.com/p/Dg3iPHzGmcP/"
     },
     {
+      "date": "2027-01-14",
+      "doors": "20:00",
+      "kind": "music",
+      "price": "$10 at the door",
+      "time": "21:00",
+      "title": "More October, Pseudowudo, Skip Distance",
+      "url": "https://www.instagram.com/p/DhMPeGnuu9H/"
+    },
+    {
       "date": "2027-02-23",
       "kind": "music",
       "time": null,
@@ -72,5 +51,8 @@
       "title": "Tornsey",
       "url": "https://www.instagram.com/p/Dg0XbCgI36Y/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhQbz0yJUV4/",
+  "updated": "2026-12-22",
+  "venue": "domino"
 }

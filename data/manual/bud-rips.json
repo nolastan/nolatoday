@@ -1,16 +1,15 @@
 {
-  "venue": "bud-rips",
-  "updated": "2026-12-14",
-  "from": "https://www.instagram.com/p/Dg5vVqMk-sh/",
   "events": [
     {
-      "date": "2026-12-18",
-      "end": "02:00",
+      "date": "2026-12-25",
       "kind": "music",
-      "note": "Outer Orbit; all vinyl",
+      "note": "Christmas Day; w/ my cuzzins n' nem",
       "time": "22:00",
-      "title": "Johnny Rocket",
-      "url": "https://www.instagram.com/p/Dg5vVqMk-sh/"
+      "title": "Rapbaum, Saytrell",
+      "url": "https://www.instagram.com/p/DhOmdyzI9vE/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhOmdyzI9vE/",
+  "updated": "2026-12-22",
+  "venue": "bud-rips"
 }

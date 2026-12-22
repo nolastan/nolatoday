@@ -1,25 +1,5 @@
 {
-  "venue": "poor-boys-bar",
-  "updated": "2026-12-15",
-  "from": "https://www.instagram.com/p/Dg8Yc0JEkce/",
   "events": [
-    {
-      "date": "2026-12-17",
-      "kind": "music",
-      "note": "Monthly vinyl night",
-      "time": "21:00",
-      "title": "Perennial",
-      "url": "https://www.instagram.com/p/DgvOCFolbnK/"
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "music",
-      "note": "Gimme a Reason",
-      "price": "$10 before midnight, $15 after",
-      "time": "23:00",
-      "title": "Michael Magnan, Fünke, Bouffant Bouffant",
-      "url": "https://www.instagram.com/p/DgY6309FbmC/"
-    },
     {
       "date": "2026-12-24",
       "kind": "dj",
@@ -28,6 +8,14 @@
       "time": "22:30",
       "title": "NOTSCAREDTOCRY, Jake Ryan, Marco Alexander",
       "url": "https://www.instagram.com/p/Dg8Yc0JEkce/"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "dj",
+      "note": "Christmas night; last Toxic Therapy of 2026",
+      "time": "23:00",
+      "title": "Toxic Therapy",
+      "url": "https://www.instagram.com/p/DhOznj0owFN/"
     },
     {
       "date": "2026-12-26",
@@ -45,5 +33,8 @@
       "title": "Female Trouble, Father Figure",
       "url": "https://www.instagram.com/p/DgxwEGkIJZE/"
     }
-  ]
+  ],
+  "from": "https://www.instagram.com/p/DhO7JOWoZOO/",
+  "updated": "2026-12-22",
+  "venue": "poor-boys-bar"
 }

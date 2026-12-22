@@ -1,31 +1,14 @@
 {
   "events": [
     {
-      "date": "2026-12-19",
-      "kind": "dj",
-      "note": "Caffeinated Spider + Holiday Market",
-      "price": "No cover",
-      "time": "20:00",
-      "title": "DJ Jumpcut, DJ Johnny Vista",
-      "url": "https://www.instagram.com/p/DhHAT3Kon3p/"
-    },
-    {
-      "date": "2026-12-20",
-      "kind": "dj",
-      "note": "Christmas Party",
-      "price": "No cover",
-      "time": "20:00",
-      "title": "DJ Jumpcut",
-      "url": "https://www.instagram.com/p/DgyU0yNoJXO/"
-    },
-    {
       "date": "2026-12-23",
       "end": "00:00",
       "kind": "dj",
       "note": "Cool Cats: Xmas Cats edition",
+      "price": "No cover",
       "time": "20:00",
       "title": "DJ Déjà Dû",
-      "url": "https://www.instagram.com/p/DgjECNTNofL/"
+      "url": "https://www.instagram.com/p/DhOsr6ao1U1/"
     },
     {
       "date": "2026-12-24",
@@ -47,7 +30,7 @@
       "url": "https://www.instagram.com/p/Dg4LX9zNuqO/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhHAT3Kon3p/",
-  "updated": "2026-12-19",
+  "from": "https://www.instagram.com/p/DhOsr6ao1U1/",
+  "updated": "2026-12-22",
   "venue": "bar-redux"
 }
