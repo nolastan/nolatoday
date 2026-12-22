@@ -2,6 +2,13 @@
   "venue": "okay-bar",
   "events": [
     {
+      "id": "a1ba0cfc3c36",
+      "title": "Big Easy Stompers",
+      "start": "2026-12-22",
+      "allDay": true,
+      "url": "https://www.instagram.com/p/DhQYl9TFqLF/"
+    },
+    {
       "id": "7d4a985fc21d",
       "title": "DJ Ann Glaviano",
       "start": "2026-12-26T21:00:00-06:00",

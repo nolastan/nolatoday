@@ -1,4 +1,11 @@
 {
   "venue": "bud-rips",
-  "events": []
+  "events": [
+    {
+      "id": "c83b65619dde",
+      "title": "Rapbaum, Saytrell",
+      "start": "2026-12-25T22:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhOmdyzI9vE/"
+    }
+  ]
 }
