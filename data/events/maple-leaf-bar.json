@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "e752eb59a1a0",
-      "title": "Very Good Tuesday Ft. David Torkanowsky, Ari Teitel, Pat Casey, Brad Walker, & Peter Varnado",
-      "start": "2026-12-22T20:30:00-06:00",
-      "end": "2026-12-23T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-david-torkanowsky-ari-teitel-pat-casey-brad-walker-peter-varnado"
-    },
-    {
       "id": "608b5f0edfcf",
       "title": "Bahumbug Ball Ft. Hunks of Coal",
       "start": "2026-12-23T19:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-26T23:00:00-06:00",
       "end": "2026-12-27T02:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/the-franchise"
+    },
+    {
+      "id": "bfb5c158644f",
+      "title": "Joe Krown Trio",
+      "start": "2026-12-27T20:00:00-06:00",
+      "end": "2026-12-27T23:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/joe-krown-trio"
     }
   ]
 }
