@@ -2,18 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "1a581cfee86d",
-      "title": "Preservation All-Stars ft Aurélien Barnes",
-      "start": "2026-12-22T14:30:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-aurelien-barnes/"
-    },
-    {
-      "id": "25689d4eb6ef",
-      "title": "Preservation All-Stars",
-      "start": "2026-12-22T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
-    },
-    {
       "id": "217009a01a50",
       "title": "Preservation All-Stars ft. Mark Braud",
       "start": "2026-12-23T14:30:00-06:00",

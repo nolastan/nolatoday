@@ -2,12 +2,6 @@
   "venue": "12-mile-limit",
   "events": [
     {
-      "id": "8eefc5ec7305",
-      "title": "Queer Craft Night",
-      "start": "2026-12-22T19:00:00-06:00",
-      "url": "https://twelvemilelimit.com/events/queer-craft-night?date=2026-12-22"
-    },
-    {
       "id": "a493496f2598",
       "title": "Trivia Night!",
       "start": "2026-12-23T20:00:00-06:00",
@@ -120,6 +114,12 @@
       "title": "Queer Craft Night",
       "start": "2027-01-26T19:00:00-06:00",
       "url": "https://twelvemilelimit.com/events/queer-craft-night?date=2027-01-26"
+    },
+    {
+      "id": "aa284dba84d5",
+      "title": "Trivia Night!",
+      "start": "2027-01-27T20:00:00-06:00",
+      "url": "https://twelvemilelimit.com/events/trivia-night?date=2027-01-27"
     }
   ]
 }

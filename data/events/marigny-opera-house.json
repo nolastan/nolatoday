@@ -2,12 +2,6 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "8d378a085f64",
-      "title": "Wavering + Stargazer & the Lilies: A Multichannel Electroacoustic Immersion",
-      "start": "2026-12-22T19:30:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/wavering-stargazer-the-lilies-a-multichannel-electroacoustic-immersion-2/"
-    },
-    {
       "id": "048adf20af8f",
       "title": "JUICE Presents: Some Merry Music",
       "start": "2026-12-23T20:00:00-06:00",
@@ -71,6 +65,12 @@
       "id": "1b557d3dc40f",
       "title": "The Damnation of Faust",
       "start": "2027-03-13T20:00:00-06:00",
+      "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
+    },
+    {
+      "id": "e79b02281ab6",
+      "title": "The Damnation of Faust",
+      "start": "2027-03-14T16:00:00-05:00",
       "url": "https://marignyoperahouse.org/upcoming-events/la-damnation-de-faust-the-damnation-of-faust/"
     }
   ]

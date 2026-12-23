@@ -2,20 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "b86ee9d018ac",
-      "title": "VAUDEVILLE IN THE TWILIGHT ZONE",
-      "start": "2026-12-22T19:00:00-06:00",
-      "end": "2026-12-22T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4261/1797987600000/10"
-    },
-    {
-      "id": "6d6c5fc6203a",
-      "title": "On a TUESDAY?! (drag /burlesque/ sideshow)",
-      "start": "2026-12-22T19:30:00-06:00",
-      "end": "2026-12-22T21:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/2539/1797989400000"
-    },
-    {
       "id": "e029923f541e",
       "title": "Rhinestone Cowpoke (line dancing class)",
       "start": "2026-12-23T19:00:00-06:00",
@@ -2021,6 +2007,27 @@
       "start": "2027-03-21T20:00:00-05:00",
       "end": "2027-03-21T23:30:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/1860/1805677200000"
+    },
+    {
+      "id": "ee72c4993a64",
+      "title": "Betsy Propane Smoke Show (live music & burlesque)",
+      "start": "2027-03-22T19:00:00-05:00",
+      "end": "2027-03-22T20:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/2864/1805760000000"
+    },
+    {
+      "id": "959a743612f4",
+      "title": "Sausage Fest (drag kings)",
+      "start": "2027-03-22T20:00:00-05:00",
+      "end": "2027-03-22T21:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4609/1805763600000/1"
+    },
+    {
+      "id": "24bb5ef42ace",
+      "title": "Almost Naked Karaoke",
+      "start": "2027-03-22T21:30:00-05:00",
+      "end": "2027-03-22T23:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/2269/1805769000000"
     }
   ]
 }

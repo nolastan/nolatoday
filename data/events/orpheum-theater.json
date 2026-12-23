@@ -2,12 +2,6 @@
   "venue": "orpheum-theater",
   "events": [
     {
-      "id": "7433d1196e98",
-      "title": "New Orleans Ballet Theatre: The Nutcracker",
-      "start": "2026-12-22T14:00:00-06:00",
-      "url": "https://www.ticketmaster.com/new-orleans-ballet-theatre-the-nutcracker-new-orleans-louisiana-12-22-2026/event/1B00650ADCB0CD40"
-    },
-    {
       "id": "b71cce69378f",
       "title": "New Orleans Ballet Theatre: The Nutcracker",
       "start": "2026-12-23T14:00:00-06:00",
