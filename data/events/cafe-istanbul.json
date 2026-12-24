@@ -2,13 +2,6 @@
   "venue": "cafe-istanbul",
   "events": [
     {
-      "id": "3600d7c11519",
-      "title": "Poets on Poets",
-      "start": "2026-12-23T22:00:00-06:00",
-      "end": "2026-12-23T23:59:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/xtb634aymz7p53dpc4zcrbghrlza68"
-    },
-    {
       "id": "e15f74356ecb",
       "title": "New Soul INC",
       "start": "2026-12-27T19:00:00-06:00",

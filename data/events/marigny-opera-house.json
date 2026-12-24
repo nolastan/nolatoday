@@ -2,12 +2,6 @@
   "venue": "marigny-opera-house",
   "events": [
     {
-      "id": "048adf20af8f",
-      "title": "JUICE Presents: Some Merry Music",
-      "start": "2026-12-23T20:00:00-06:00",
-      "url": "https://marignyoperahouse.org/upcoming-events/juice-presents-some-merry-music/"
-    },
-    {
       "id": "6a6ed976e70a",
       "title": "The Wonderful Wizard of Oz : A New Orleans Adaptation",
       "start": "2027-01-03T14:30:00-06:00",

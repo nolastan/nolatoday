@@ -16,8 +16,8 @@
       "url": "https://thecolumns.com/event/christmas-day-brunch-2/"
     },
     {
-      "id": "4785c63219e5",
-      "title": "Music by Handmade Moments – Closed for Dinner service",
+      "id": "780a4d1b6afb",
+      "title": "Music by Handmade Moments",
       "start": "2026-12-25T10:30:00-06:00",
       "end": "2026-12-25T14:00:00-06:00",
       "url": "https://thecolumns.com/event/music-by-handmade-moments-closed-for-dinner-service/"
@@ -35,6 +35,13 @@
       "start": "2026-12-31T19:00:00-06:00",
       "end": "2027-01-01T00:00:00-06:00",
       "url": "https://thecolumns.com/event/nye-2026-mercury-in-delirium-a-celestial-zodiac-ball/"
+    },
+    {
+      "id": "627480be37e7",
+      "title": "New Year’s Day Recovery Brunch",
+      "start": "2027-01-01T10:30:00-06:00",
+      "end": "2027-01-01T14:00:00-06:00",
+      "url": "https://thecolumns.com/event/new-years-day-recovery-brunch-4/"
     }
   ]
 }

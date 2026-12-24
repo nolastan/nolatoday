@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "608b5f0edfcf",
-      "title": "Bahumbug Ball Ft. Hunks of Coal",
-      "start": "2026-12-23T19:00:00-06:00",
-      "end": "2026-12-23T22:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/bahumbug-ball-ft-hunks-of-coal"
-    },
-    {
       "id": "aeb2a37a362b",
       "title": "Leaf Closed",
       "start": "2026-12-24T19:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-27T20:00:00-06:00",
       "end": "2026-12-27T23:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/joe-krown-trio"
+    },
+    {
+      "id": "7a52ab64a1ca",
+      "title": "George Porter Jr. Trio Ft. Chris Adkins (7pm)",
+      "start": "2026-12-28T19:00:00-06:00",
+      "end": "2026-12-28T21:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-7pm-11"
     }
   ]
 }

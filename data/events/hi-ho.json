@@ -2,12 +2,6 @@
   "venue": "hi-ho",
   "events": [
     {
-      "id": "e110bad5b298",
-      "title": "Last Call Christmas Art Market",
-      "start": "2026-12-23T18:00:00-06:00",
-      "end": "2026-12-23T21:00:00-06:00"
-    },
-    {
       "id": "98efc8ab36b6",
       "title": "80s night",
       "start": "2026-12-24T20:00:00-06:00",
@@ -336,6 +330,12 @@
       "title": "Locals Night: Community Old Time Jam - Free Red beans and Rice + Drink Specials",
       "start": "2027-03-22T19:00:00-05:00",
       "end": "2027-03-22T22:00:00-05:00"
+    },
+    {
+      "id": "55a180cd0bfe",
+      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
+      "start": "2027-03-23T20:00:00-05:00",
+      "end": "2027-03-23T23:00:00-05:00"
     }
   ]
 }

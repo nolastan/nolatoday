@@ -2,20 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "e029923f541e",
-      "title": "Rhinestone Cowpoke (line dancing class)",
-      "start": "2026-12-23T19:00:00-06:00",
-      "end": "2026-12-23T21:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4299/1798074000000"
-    },
-    {
-      "id": "2fa5edd61316",
-      "title": "Dangerdolls Christmas Pageant (comedy & variety)",
-      "start": "2026-12-23T22:00:00-06:00",
-      "end": "2026-12-23T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4634/1798084800000"
-    },
-    {
       "id": "d94953945e91",
       "title": "Van Ella Bordella (burlesque)",
       "start": "2026-12-24T19:00:00-06:00",
@@ -2028,6 +2014,13 @@
       "start": "2027-03-22T21:30:00-05:00",
       "end": "2027-03-22T23:30:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/2269/1805769000000"
+    },
+    {
+      "id": "651ecc61c9b6",
+      "title": "On a TUESDAY?! (drag /burlesque/ sideshow)",
+      "start": "2027-03-23T19:30:00-05:00",
+      "end": "2027-03-23T21:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/2539/1805848200000"
     }
   ]
 }

@@ -2,11 +2,6 @@
   "venue": "bontemps",
   "events": [
     {
-      "id": "4125b239aa51",
-      "title": "Wednesday Late Night Funbox Karaoke",
-      "start": "2026-12-23T22:00:00-06:00"
-    },
-    {
       "id": "659377be1864",
       "title": "The Soul Rebels",
       "start": "2026-12-24T23:00:00-06:00"
@@ -21,6 +16,11 @@
       "id": "ae3951412ecc",
       "title": "Jay Dufour & the Strange Gang",
       "start": "2026-12-26T23:00:00-06:00"
+    },
+    {
+      "id": "2048ec5e5cc7",
+      "title": "Wednesday Late Night Funbox Karaoke",
+      "start": "2026-12-30T22:00:00-06:00"
     },
     {
       "id": "941f7323d831",
