@@ -1,1 +1,32 @@
-{"events":[{"date":"2026-12-09","kind":"music","note":"Italian Night","time":"20:30","title":"Robin Rapuzzi's Glo Worm Trio","url":"https://www.instagram.com/reel/DgdkZyiBFVE/"},{"date":"2026-12-16","kind":"music","note":"Italian Night","time":"20:30","title":"Robin Rapuzzi's Glo Worm Trio","url":"https://www.instagram.com/reel/DgdkZyiBFVE/"},{"date":"2026-12-23","kind":"music","note":"Italian Night","time":"20:30","title":"Robin Rapuzzi's Glo Worm Trio","url":"https://www.instagram.com/reel/DgdkZyiBFVE/"},{"date":"2026-12-30","kind":"music","note":"Italian Night","time":"20:30","title":"Robin Rapuzzi's Glo Worm Trio","url":"https://www.instagram.com/reel/DgdkZyiBFVE/"}],"from":"https://www.instagram.com/reel/DgdkZyiBFVE/","updated":"2026-12-04","venue":"vaughan-s-lounge"}
+{
+  "events": [
+    {
+      "date": "2026-12-24",
+      "kind": "music",
+      "note": "Holiday party",
+      "time": "21:00",
+      "title": "DJ Slick Leo",
+      "url": "https://www.instagram.com/p/DhTpNk6G0Yn/"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "music",
+      "note": "Holiday party",
+      "price": "$20",
+      "time": "23:00",
+      "title": "Corey Henry and the Treme Funktet",
+      "url": "https://www.instagram.com/p/DhTpNk6G0Yn/"
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "music",
+      "note": "Italian Night",
+      "time": "20:30",
+      "title": "Robin Rapuzzi's Glo Worm Trio",
+      "url": "https://www.instagram.com/reel/DgdkZyiBFVE/"
+    }
+  ],
+  "from": "https://www.instagram.com/p/DhTpNk6G0Yn/",
+  "updated": "2026-12-24",
+  "venue": "vaughan-s-lounge"
+}

@@ -1,36 +1,35 @@
 {
   "events": [
     {
-      "date": "2026-12-23",
-      "end": "00:00",
-      "kind": "dj",
-      "note": "Cool Cats: Xmas Cats edition",
-      "price": "No cover",
-      "time": "20:00",
-      "title": "DJ Déjà Dû",
-      "url": "https://www.instagram.com/p/DhOsr6ao1U1/"
-    },
-    {
       "date": "2026-12-24",
       "doors": "20:30",
       "kind": "music",
       "note": "Clownmas; Christmas Eve",
       "price": "No cover",
       "time": "21:00",
-      "title": "Badger, Foot E. the Clown, Hot Tuba Guy, Pasha Avery, Stumps Da Clown",
-      "url": "https://www.instagram.com/p/DhG7n_VIOTq/"
+      "title": "Badger, Foot E. the Clown, Hot Tuba Guy, Sharkey, Pasha Avery, Stumps Da Clown",
+      "url": "https://www.instagram.com/p/DhT5ohcoH2i/"
     },
     {
       "date": "2026-12-26",
-      "kind": "dj",
+      "kind": "music",
       "note": "Box O' Punk",
       "price": "No cover",
       "time": "21:00",
       "title": "DJ Mange",
-      "url": "https://www.instagram.com/p/Dg4LX9zNuqO/"
+      "url": "https://www.instagram.com/p/DhROKuDoU0X/"
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "music",
+      "note": "Eldritch Dark Eighties; New Year's Eve",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "Scylvia, Count Whorlok, Solo-X",
+      "url": "https://www.instagram.com/p/DhROWf1ITPc/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhOsr6ao1U1/",
-  "updated": "2026-12-22",
+  "from": "https://www.instagram.com/p/DhT5ohcoH2i/",
+  "updated": "2026-12-24",
   "venue": "bar-redux"
 }

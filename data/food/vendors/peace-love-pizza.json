@@ -2,35 +2,19 @@
   "description": "Pizza pop-up, most often at The Friendly Bar and Pepp's Pub. Posts a new schedule graphic each week.",
   "events": [
     {
-      "confirmedOn": "2026-12-16",
-      "date": "2026-12-17",
-      "note": "Trivia Night; 5pm until close",
-      "place": "skeeta-hawk-brewing",
-      "time": "17:00",
-      "url": "https://www.instagram.com/p/DhBfwxUT-0n/"
-    },
-    {
-      "confirmedOn": "2026-12-16",
-      "date": "2026-12-18",
-      "note": "Singer/Songwriter Night; 5pm until close",
-      "place": "skeeta-hawk-brewing",
-      "time": "17:00",
-      "url": "https://www.instagram.com/p/DhBfwxUT-0n/"
-    },
-    {
-      "confirmedOn": "2026-12-16",
-      "date": "2026-12-20",
+      "confirmedOn": "2026-12-22",
+      "date": "2026-12-27",
       "end": "17:00",
       "note": "Football Sunday",
       "place": "pepps-pub",
       "time": "12:00",
-      "url": "https://www.instagram.com/p/DhBfwxUT-0n/"
+      "url": "https://www.instagram.com/p/DhQzxZFzK_H/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhBfwxUT-0n/",
+  "from": "https://www.instagram.com/p/DhQzxZFzK_H/",
   "icon": "pizza",
   "name": "Peace Love Pizza",
   "slug": "peace-love-pizza",
   "type": "Pop-up",
-  "updated": "2026-12-17"
+  "updated": "2026-12-24"
 }

@@ -2,20 +2,20 @@
   "description": "Crab cake truck: Wednesdays and Thursdays at home base on S Saratoga St, Fridays at Abita NOLA.",
   "events": [
     {
-      "confirmedOn": "2026-12-20",
-      "date": "2026-12-20",
-      "end": "17:00",
-      "note": "Sunday Funday Pop-Up",
+      "confirmedOn": "2026-12-23",
+      "date": "2027-01-06",
+      "end": "18:00",
+      "note": "First Wednesday seafood stuffed potato $13.99",
       "place": "peewees-saratoga",
       "time": "12:00",
-      "url": "https://www.instagram.com/p/DhLZOSLmk3l/"
+      "url": "https://www.instagram.com/p/DhTLk28IHf4/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhLZOSLmk3l/",
+  "from": "https://www.instagram.com/p/DhTLk28IHf4/",
   "icon": "crab",
   "name": "Peewee's Crabcakes",
   "slug": "peewees-crabcakes",
   "type": "Food truck",
-  "updated": "2026-12-20",
+  "updated": "2026-12-24",
   "website": "https://peeweescrabcakes.com/"
 }

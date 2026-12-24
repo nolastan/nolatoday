@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-22",
-      "kind": "music",
-      "note": "Line dancing lessons",
-      "time": null,
-      "title": "Big Easy Stompers",
-      "url": "https://www.instagram.com/p/DhQYl9TFqLF/"
-    },
-    {
       "date": "2026-12-26",
       "end": "01:00",
       "kind": "music",
@@ -28,6 +20,14 @@
       "url": "https://www.instagram.com/p/DhD3AGcFlBV/"
     },
     {
+      "date": "2026-12-28",
+      "kind": "music",
+      "note": "Upward Spiral",
+      "time": null,
+      "title": "Upward Spiral",
+      "url": "https://www.instagram.com/p/DhTw_PujQkT/"
+    },
+    {
       "date": "2027-01-22",
       "kind": "music",
       "price": "$10",
@@ -43,7 +43,7 @@
       "url": "https://www.instagram.com/p/Df0TJtggWcf/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhQYl9TFqLF/",
-  "updated": "2026-12-22",
+  "from": "https://www.instagram.com/p/DhTw_PujQkT/",
+  "updated": "2026-12-24",
   "venue": "okay-bar"
 }
