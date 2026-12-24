@@ -2,23 +2,22 @@
   "venue": "bar-redux",
   "events": [
     {
-      "id": "be17988652f6",
-      "title": "DJ Déjà Dû",
-      "start": "2026-12-23T20:00:00-06:00",
-      "end": "2026-12-24T00:00:00-06:00",
-      "url": "https://www.instagram.com/p/DhOsr6ao1U1/"
-    },
-    {
-      "id": "3ec5fe2ff6c7",
-      "title": "Badger, Foot E. the Clown, Hot Tuba Guy, Pasha Avery, Stumps Da Clown",
+      "id": "1c522619e61b",
+      "title": "Badger, Foot E. the Clown, Hot Tuba Guy, Sharkey, Pasha Avery, Stumps Da Clown",
       "start": "2026-12-24T21:00:00-06:00",
-      "url": "https://www.instagram.com/p/DhG7n_VIOTq/"
+      "url": "https://www.instagram.com/p/DhT5ohcoH2i/"
     },
     {
       "id": "01c0c3a2d0f2",
       "title": "DJ Mange",
       "start": "2026-12-26T21:00:00-06:00",
-      "url": "https://www.instagram.com/p/Dg4LX9zNuqO/"
+      "url": "https://www.instagram.com/p/DhROKuDoU0X/"
+    },
+    {
+      "id": "584bbdab0357",
+      "title": "Scylvia, Count Whorlok, Solo-X",
+      "start": "2026-12-31T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhROWf1ITPc/"
     }
   ]
 }

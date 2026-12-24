@@ -116,9 +116,9 @@
       "ok": true,
       "firstSeen": "2026-11-09T17:58:39.821-06:00",
       "count": 3,
-      "lastRun": "2026-12-24T13:00:15.485-06:00",
-      "lastSuccess": "2026-12-24T13:00:15.485-06:00",
-      "lastNonEmpty": "2026-12-24T13:00:15.485-06:00",
+      "lastRun": "2026-12-24T16:53:26.621-06:00",
+      "lastSuccess": "2026-12-24T16:53:26.621-06:00",
+      "lastNonEmpty": "2026-12-24T16:53:26.621-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -180,9 +180,9 @@
       "ok": true,
       "firstSeen": "2026-11-25T13:14:35.451-06:00",
       "count": 1,
-      "lastRun": "2026-12-24T13:00:15.485-06:00",
-      "lastSuccess": "2026-12-24T13:00:15.485-06:00",
-      "lastNonEmpty": "2026-12-24T13:00:15.485-06:00",
+      "lastRun": "2026-12-24T16:53:26.621-06:00",
+      "lastSuccess": "2026-12-24T16:53:26.621-06:00",
+      "lastNonEmpty": "2026-12-24T16:53:26.621-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
@@ -619,16 +619,16 @@
     "okay-bar": {
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
-      "count": 4,
-      "lastRun": "2026-12-24T13:00:15.485-06:00",
-      "lastSuccess": "2026-12-24T13:00:15.485-06:00",
-      "lastNonEmpty": "2026-12-24T13:00:15.485-06:00",
+      "count": 5,
+      "lastRun": "2026-12-24T16:53:26.621-06:00",
+      "lastSuccess": "2026-12-24T16:53:26.621-06:00",
+      "lastNonEmpty": "2026-12-24T16:53:26.621-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -1035,19 +1035,19 @@
     "vaughan-s-lounge": {
       "ok": true,
       "firstSeen": "2026-11-09T18:33:18.846-06:00",
-      "count": 1,
-      "lastRun": "2026-12-24T13:00:15.485-06:00",
-      "lastSuccess": "2026-12-24T13:00:15.485-06:00",
-      "lastNonEmpty": "2026-12-24T13:00:15.485-06:00",
+      "count": 3,
+      "lastRun": "2026-12-24T16:53:26.621-06:00",
+      "lastSuccess": "2026-12-24T16:53:26.621-06:00",
+      "lastNonEmpty": "2026-12-24T16:53:26.621-06:00",
       "consecutiveFailures": 0,
       "sources": [
         {
           "type": "manual",
           "ok": true,
-          "count": 1
+          "count": 3
         }
       ]
     }
   },
-  "generatedAt": "2026-12-24T13:00:15.485-06:00"
+  "generatedAt": "2026-12-24T16:53:26.621-06:00"
 }
