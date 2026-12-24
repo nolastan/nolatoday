@@ -2,12 +2,6 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "517d5aed8f01",
-      "title": "CHAMBRE NOIR",
-      "start": "2026-12-23T21:00:00-06:00",
-      "url": "https://www.santosbar.com/tm-event/chambre-noir-2026-12-23/"
-    },
-    {
       "id": "4ab5223a0132",
       "title": "LOWER D DISCO",
       "start": "2026-12-24T22:00:00-06:00",

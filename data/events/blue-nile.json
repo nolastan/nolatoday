@@ -2,13 +2,6 @@
   "venue": "blue-nile",
   "events": [
     {
-      "id": "6bab3c50b541",
-      "title": "Reggae Night with DJ T-Roy (Balcony Room)",
-      "start": "2026-12-23T23:00:00-06:00",
-      "end": "2026-12-24T01:00:00-06:00",
-      "url": "https://www.bluenilelive.com/calendar-tickets-/le3an22xaw2zgfn-jkg96-ty48f-2ahzy-n2hb3-fk7mx-25yah-jtmtf-3tmw9-ssfy3-9l29r-9erd9-l32s7-ageey-xbrys-hbp45-ap5ys-yt76n-fra43-4cyr5-c5445"
-    },
-    {
       "id": "3880669f0770",
       "title": "Kermit's Crazy Cool Christmas with Kermit Ruffins and the BBQ Swingers",
       "start": "2026-12-25T22:00:00-06:00",
@@ -78,6 +71,13 @@
       "url": "https://www.bluenilelive.com/calendar-tickets-/lyndsey-smith-blue-nile-xzmmz"
     },
     {
+      "id": "478a9c0a83e3",
+      "title": "The Next Level Band (Balcony Room)",
+      "start": "2027-01-02T22:00:00-06:00",
+      "end": "2027-01-02T23:31:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/5elr5hgwkdhlkbl-wfj8n-sntze-3ngn9-sps4t-n3c68-jeryx-c3ahc-5ta7s-p5j8l-9ghwm-fbgt6-9z37a-yn7e2-86hzk-mhytk-dm3l8-rg78s-9r6fw-y4wzh-jjsj8-c9gyt"
+    },
+    {
       "id": "81fb50b24f5c",
       "title": "Street Legends Brass Band",
       "start": "2027-01-03T21:00:00-06:00",
@@ -90,6 +90,13 @@
       "start": "2027-01-08T22:00:00-06:00",
       "end": "2027-01-09T00:01:00-06:00",
       "url": "https://www.bluenilelive.com/calendar-tickets-/dj-ftk-s2csm-9bx6m-b37nl-2ct9r-9r7rt-4zw3n-6w8e6-5ylkl-32arw-4nx58-wrrle-gp8np-49xx9"
+    },
+    {
+      "id": "f457b784e0dd",
+      "title": "AFROBEAT NOLA (Balcony Room)",
+      "start": "2027-01-09T22:00:00-06:00",
+      "end": "2027-01-10T00:00:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/7y4dtnyenaehtmz-j53jg-wz26k-djn9z-tanzr-62mja-hbefe-ry6xk-995wt-6kpp4-wz9kt-h28yh-lh5mt-n29hy-g84lx-fsc27-cjsnc-nwp4r-zdte7-jsz8l-mg6dc"
     },
     {
       "id": "cdf65abd7e87",
@@ -111,6 +118,13 @@
       "start": "2027-01-15T22:00:00-06:00",
       "end": "2027-01-16T00:01:00-06:00",
       "url": "https://www.bluenilelive.com/calendar-tickets-/dj-ftk-s2csm-9bx6m-b37nl-2ct9r-9r7rt-4zw3n-6w8e6-5ylkl-32arw-4nx58-wrrle-gp8np-49xx9-pzfpf"
+    },
+    {
+      "id": "d419ec9259f7",
+      "title": "The Next Level Band (Balcony Room)",
+      "start": "2027-01-16T22:00:00-06:00",
+      "end": "2027-01-16T23:31:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/5elr5hgwkdhlkbl-wfj8n-sntze-3ngn9-sps4t-n3c68-jeryx-c3ahc-5ta7s-p5j8l-9ghwm-fbgt6-9z37a-yn7e2-86hzk-mhytk-dm3l8-rg78s-9r6fw-y4wzh-jjsj8-c9gyt-bjjaz"
     },
     {
       "id": "53b4ae9e8870",
@@ -141,11 +155,25 @@
       "url": "https://www.bluenilelive.com/calendar-tickets-/dj-wbr-2026-9xydz-swl8k-tyr68-tyxp9-r5k8y-8kwk6"
     },
     {
+      "id": "8433c8add01a",
+      "title": "The Next Level Band (Balcony Room)",
+      "start": "2027-01-30T22:00:00-06:00",
+      "end": "2027-01-30T23:31:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/5elr5hgwkdhlkbl-wfj8n-sntze-3ngn9-sps4t-n3c68-jeryx-c3ahc-5ta7s-p5j8l-9ghwm-fbgt6-9z37a-yn7e2-86hzk-mhytk-dm3l8-rg78s-9r6fw-y4wzh-jjsj8-c9gyt-bjjaz-kprrs"
+    },
+    {
       "id": "22df5f11c9c5",
       "title": "Street Legends Brass Band",
       "start": "2027-01-31T21:00:00-06:00",
       "end": "2027-01-31T23:00:00-06:00",
       "url": "https://www.bluenilelive.com/calendar-tickets-/crz3mtnyjlmsdmx-5k75k-9sskg-xd836-nfzjp-5s3kl-wm37a-wlx4f-wjdn2-35tbj-wlykm-kr92g-524mt-w3kb5-4s9t6-rlayb-fb282-zp5nf-hw4dc-xwgyx-8fzxa"
+    },
+    {
+      "id": "2e94d2e4f4db",
+      "title": "The Next Level Band",
+      "start": "2027-02-05T22:00:00-06:00",
+      "end": "2027-02-05T23:30:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/5elr5hgwkdhlkbl-wfj8n-sntze-3ngn9-sps4t-n3c68-jeryx-c3ahc-5ta7s-p5j8l-9ghwm-fbgt6-9z37a-yn7e2-azray-5g5e7-4bwwe-a8yjd-zyxyj-hbsj3-4ltxh-ky67h-f9wz3"
     }
   ]
 }
