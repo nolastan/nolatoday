@@ -1,4 +1,53 @@
 {
   "venue": "republic-nola",
-  "events": []
+  "events": [
+    {
+      "id": "73b03d90030d",
+      "title": "REWIND: TWO ROOM TAKEOVER",
+      "start": "2026-12-26T23:00:00-06:00",
+      "url": "https://republicnola.com/event/rewind-two-room-takeover-2/"
+    },
+    {
+      "id": "a2a48ec563cc",
+      "title": "A KNOW GOOD NEW YEAR'S",
+      "start": "2026-12-31T21:00:00-06:00",
+      "url": "https://republicnola.com/event/a-know-good-new-years/"
+    },
+    {
+      "id": "37e9eaf7c041",
+      "title": "Emo Night: NEW YEAR SAME TEARS",
+      "start": "2027-01-02T23:00:00-06:00",
+      "url": "https://republicnola.com/event/emo-night-new-year-same-tears/"
+    },
+    {
+      "id": "9b36ddbab010",
+      "title": "Anime Rave",
+      "start": "2027-01-08T21:00:00-06:00",
+      "url": "https://republicnola.com/event/anime-rave/"
+    },
+    {
+      "id": "a8077fb2ad3c",
+      "title": "Gasolina",
+      "start": "2027-01-15T22:00:00-06:00",
+      "url": "https://republicnola.com/event/gasolina-6/"
+    },
+    {
+      "id": "d00f4250310c",
+      "title": "TYNAN",
+      "start": "2027-01-23T23:00:00-06:00",
+      "url": "https://republicnola.com/event/tynan/"
+    },
+    {
+      "id": "78d2d5721de6",
+      "title": "YDG",
+      "start": "2027-02-07T23:00:00-06:00",
+      "url": "https://republicnola.com/event/ydg-2/"
+    },
+    {
+      "id": "e9bfa48adc28",
+      "title": "Electric Feels",
+      "start": "2027-03-20T22:30:00-05:00",
+      "url": "https://republicnola.com/event/electric-feels-4/"
+    }
+  ]
 }

@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "aeb2a37a362b",
-      "title": "Leaf Closed",
-      "start": "2026-12-24T19:00:00-06:00",
-      "end": "2026-12-24T20:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/leaf-closed-35"
-    },
-    {
       "id": "209f01ae1dd2",
       "title": "George Porter Jr.'s 79th BIRTHDAY CELEBRATION",
       "start": "2026-12-25T21:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-28T19:00:00-06:00",
       "end": "2026-12-28T21:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-7pm-11"
+    },
+    {
+      "id": "c062dcdf1eae",
+      "title": "George Porter Jr. Trio Ft. Chris Adkins (10pm)",
+      "start": "2026-12-28T22:00:00-06:00",
+      "end": "2026-12-29T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-10pm-11"
     }
   ]
 }

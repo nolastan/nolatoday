@@ -2,32 +2,11 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "d94953945e91",
-      "title": "Van Ella Bordella (burlesque)",
-      "start": "2026-12-24T19:00:00-06:00",
-      "end": "2026-12-24T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1768/1798160400000"
-    },
-    {
-      "id": "f99c04824530",
-      "title": "LEGS: Stand-Up Comedy & Burlesque",
-      "start": "2026-12-24T19:30:00-06:00",
-      "end": "2026-12-24T21:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4227/1798162200000"
-    },
-    {
       "id": "2a3e97ac2dd4",
       "title": "Harlot's Hush (burlesque & live music)",
       "start": "2026-12-24T22:30:00-06:00",
       "end": "2026-12-25T00:30:00-06:00",
       "url": "https://tockify.com/allwayslounge/detail/4413/1798173000000"
-    },
-    {
-      "id": "aa4758633e33",
-      "title": "Queersmas Eve",
-      "start": "2026-12-24T22:30:00-06:00",
-      "end": "2026-12-24T23:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4253/1798173000000"
     },
     {
       "id": "7188ae8d26d1",
@@ -2021,6 +2000,13 @@
       "start": "2027-03-23T19:30:00-05:00",
       "end": "2027-03-23T21:00:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/2539/1805848200000"
+    },
+    {
+      "id": "dca5a784bea8",
+      "title": "Rhinestone Cowpoke (line dancing class)",
+      "start": "2027-03-24T19:00:00-05:00",
+      "end": "2027-03-24T21:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4299/1805932800000"
     }
   ]
 }

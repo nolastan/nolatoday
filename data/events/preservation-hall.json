@@ -2,18 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "76bc3dbba975",
-      "title": "Creole Christmas: Preservation All-Stars",
-      "start": "2026-12-24T14:30:00-06:00",
-      "url": "https://www.preservationhall.com/events/creole-christmas-preservation-all-stars/"
-    },
-    {
-      "id": "48edf5452fec",
-      "title": "Preservation All-Stars ft Doyle Cooper",
-      "start": "2026-12-24T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-doyle-cooper/"
-    },
-    {
       "id": "718e19954cde",
       "title": "Preservation All-Stars ft. Mark Braud",
       "start": "2026-12-25T17:00:00-06:00",

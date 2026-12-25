@@ -2,12 +2,6 @@
   "venue": "the-jazz-playhouse",
   "events": [
     {
-      "id": "d26499517fba",
-      "title": "Sierra & The Green Notes at the Jazz Playhouse",
-      "start": "2026-12-24T19:30:00-06:00",
-      "url": "https://www.eventbrite.com/e/sierra-the-green-notes-at-the-jazz-playhouse-tickets-1984011695389"
-    },
-    {
       "id": "73db98c79ffe",
       "title": "Trixie Minx's 'Tease the Season' Burlesque Ballroom at The Jazz Playhouse feat. Vocals by Romy Kaye",
       "start": "2026-12-25T20:00:00-06:00",
@@ -48,6 +42,12 @@
       "title": "Trixie Minx's Burlesque Ballroom at The Jazz Playhouse, feat. Romy Kaye",
       "start": "2027-01-01T20:00:00-06:00",
       "url": "https://www.eventbrite.com/e/trixie-minxs-burlesque-ballroom-at-the-jazz-playhouse-feat-romy-kaye-tickets-1980019228814"
+    },
+    {
+      "id": "24b6d90854e3",
+      "title": "Jeanne-Marie Harris at The Jazz Playhouse",
+      "start": "2027-01-02T20:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/jeanne-marie-harris-at-the-jazz-playhouse-tickets-1722532684629"
     }
   ]
 }

@@ -2,16 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "f3f659d6748b",
-      "title": "Chris Christy Band",
-      "start": "2026-12-24T14:00:00-06:00"
-    },
-    {
-      "id": "72607377cb2a",
-      "title": "Paradise Jazz Band",
-      "start": "2026-12-24T18:00:00-06:00"
-    },
-    {
       "id": "f91b3cc6ebfd",
       "title": "Popcorn",
       "start": "2026-12-26T14:00:00-06:00"

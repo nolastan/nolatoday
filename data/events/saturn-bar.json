@@ -135,6 +135,13 @@
       "url": "https://dice.fm/event/6b184b4052e02e000158f8c8"
     },
     {
+      "id": "31807c39ffff",
+      "title": "The Itchy Stitches with the Bad Bad Operators",
+      "start": "2027-01-14T21:00:00-06:00",
+      "end": "2027-01-15T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b2d7dc23627920001d990d7"
+    },
+    {
       "id": "37d70b756136",
       "title": "SLAAP Cabaret",
       "start": "2027-01-15T21:00:00-06:00",
@@ -177,6 +184,13 @@
       "url": "https://dice.fm/event/6b185dbcf3bb360001b0b931"
     },
     {
+      "id": "8633a105f821",
+      "title": "Piano Night w BC Coogan",
+      "start": "2027-01-25T20:30:00-06:00",
+      "end": "2027-01-26T00:30:00-06:00",
+      "url": "https://dice.fm/event/6b2d7f49d226ee0001d268f5"
+    },
+    {
       "id": "5d781df42137",
       "title": "gold connections, fiddler's green, the handgrenades",
       "start": "2027-01-26T21:00:00-06:00",
@@ -184,25 +198,18 @@
       "url": "https://dice.fm/event/6b10946ab8b37100019d92bc"
     },
     {
-      "id": "e12964183543",
-      "title": "Honey Pluton & Marley Gotterer",
-      "start": "2027-02-06T19:00:00-06:00",
-      "end": "2027-02-06T21:00:00-06:00",
-      "url": "https://dice.fm/event/6b2aa01aafc36400019b13dc"
+      "id": "ba699cd917e0",
+      "title": "Lime 2, Action Lady, 5cm Assholes, Ibex Clone",
+      "start": "2027-01-31T21:00:00-06:00",
+      "end": "2027-02-01T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b2d7c7ed87d8600010a8af6"
     },
     {
-      "id": "96805da4efc0",
-      "title": "Jeffrey Lewis and the Voltage",
-      "start": "2027-02-14T21:00:00-06:00",
-      "end": "2027-02-15T01:00:00-06:00",
-      "url": "https://dice.fm/event/6b17352a3941ac00011cadd0"
-    },
-    {
-      "id": "c5a9ff7434ae",
-      "title": "Willi Carlisle: Golden Dragon Buffet Tour",
-      "start": "2027-02-27T21:00:00-06:00",
-      "end": "2027-02-28T01:00:00-06:00",
-      "url": "https://dice.fm/event/6abc8a963c24480001ad06a3"
+      "id": "0f353cbe8b98",
+      "title": "Piano Night w BC Coogan",
+      "start": "2027-02-01T20:30:00-06:00",
+      "end": "2027-02-02T00:30:00-06:00",
+      "url": "https://dice.fm/event/6b2d8014c898470001d4d6f2"
     }
   ]
 }
