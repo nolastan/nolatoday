@@ -2,12 +2,6 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "4ab5223a0132",
-      "title": "LOWER D DISCO",
-      "start": "2026-12-24T22:00:00-06:00",
-      "url": "https://www.santosbar.com/tm-event/lower-d-disco/"
-    },
-    {
       "id": "efc3b2c80893",
       "title": "RAVE!",
       "start": "2026-12-26T21:00:00-06:00",

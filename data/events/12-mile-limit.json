@@ -2,12 +2,6 @@
   "venue": "12-mile-limit",
   "events": [
     {
-      "id": "f22b99089b38",
-      "title": "Purrsday Karaoke!",
-      "start": "2026-12-24T21:00:00-06:00",
-      "url": "https://twelvemilelimit.com/events/purrsday-karaoke?date=2026-12-24"
-    },
-    {
       "id": "21947d63d7ee",
       "title": "Bing-Oh!",
       "start": "2026-12-26T20:00:00-06:00",
@@ -120,6 +114,12 @@
       "title": "Purrsday Karaoke!",
       "start": "2027-01-28T21:00:00-06:00",
       "url": "https://twelvemilelimit.com/events/purrsday-karaoke?date=2027-01-28"
+    },
+    {
+      "id": "eb3de2e4884c",
+      "title": "Bing-Oh!",
+      "start": "2027-01-30T20:00:00-06:00",
+      "url": "https://twelvemilelimit.com/events/bing-oh?date=2027-01-30"
     }
   ]
 }
