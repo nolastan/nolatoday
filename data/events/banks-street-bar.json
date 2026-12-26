@@ -2,13 +2,6 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "117679ca86a7",
-      "title": "Honest Man Happy Hour with Domenic Fusca",
-      "start": "2026-12-25T13:00:00-06:00",
-      "end": "2026-12-25T15:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/honest-man-happy-hour-with-domenic-fusca-2026-12-25-13-00"
-    },
-    {
       "id": "2f1656d90a02",
       "title": "The Go-Cups",
       "start": "2026-12-27T18:00:00-06:00",
@@ -21,6 +14,13 @@
       "start": "2026-12-31T20:00:00-06:00",
       "end": "2027-01-01T00:00:00-06:00",
       "url": "https://www.banksstreetbarnola.net/event-details/bimbo-oke-2026-12-31-20-00"
+    },
+    {
+      "id": "cf1c1c5287f4",
+      "title": "Honest Man Happy Hour with Domenic Fusca",
+      "start": "2027-01-01T13:00:00-06:00",
+      "end": "2027-01-01T15:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/honest-man-happy-hour-with-domenic-fusca-2027-01-01-13-00"
     },
     {
       "id": "9f490ac193a7",

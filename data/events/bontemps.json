@@ -2,12 +2,6 @@
   "venue": "bontemps",
   "events": [
     {
-      "id": "9d7724cba5a5",
-      "title": "Christmas",
-      "start": "2026-12-25T11:00:00-06:00",
-      "end": "2026-12-26T00:00:00-06:00"
-    },
-    {
       "id": "ae3951412ecc",
       "title": "Jay Dufour & the Strange Gang",
       "start": "2026-12-26T23:00:00-06:00"
@@ -162,6 +156,11 @@
       "id": "d68597f2ee72",
       "title": "Kat Deal",
       "start": "2027-03-19T23:00:00-05:00"
+    },
+    {
+      "id": "eeb5edb30de4",
+      "title": "The Soul Rebels",
+      "start": "2027-03-25T23:00:00-05:00"
     }
   ]
 }

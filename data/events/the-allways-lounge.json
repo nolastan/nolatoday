@@ -2,20 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "2a3e97ac2dd4",
-      "title": "Harlot's Hush (burlesque & live music)",
-      "start": "2026-12-24T22:30:00-06:00",
-      "end": "2026-12-25T00:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4413/1798173000000"
-    },
-    {
-      "id": "7188ae8d26d1",
-      "title": "Hail Santa: Keep the Pagan Debauchery in Xmas (burlesque)",
-      "start": "2026-12-25T20:00:00-06:00",
-      "end": "2026-12-25T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4542/1798250400000"
-    },
-    {
       "id": "8d90a66d81c6",
       "title": "How The Drag Queens Stole Christmas (drag)",
       "start": "2026-12-25T23:00:00-06:00",
@@ -2007,6 +1993,27 @@
       "start": "2027-03-24T19:00:00-05:00",
       "end": "2027-03-24T21:00:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/4299/1805932800000"
+    },
+    {
+      "id": "b65ce1fbdc3f",
+      "title": "Van Ella Bordella (burlesque)",
+      "start": "2027-03-25T19:00:00-05:00",
+      "end": "2027-03-25T21:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/1768/1806019200000"
+    },
+    {
+      "id": "b92a86a04bd0",
+      "title": "LEGS: Stand-Up Comedy & Burlesque",
+      "start": "2027-03-25T19:30:00-05:00",
+      "end": "2027-03-25T21:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4227/1806021000000"
+    },
+    {
+      "id": "486a2b18daa4",
+      "title": "Harlot's Hush (burlesque & live music)",
+      "start": "2027-03-25T22:30:00-05:00",
+      "end": "2027-03-26T00:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4413/1806031800000"
     }
   ]
 }

@@ -2,20 +2,6 @@
   "venue": "the-columns",
   "events": [
     {
-      "id": "c76ec47f48f6",
-      "title": "Christmas Day Brunch",
-      "start": "2026-12-25T10:30:00-06:00",
-      "end": "2026-12-25T14:00:00-06:00",
-      "url": "https://thecolumns.com/event/christmas-day-brunch-2/"
-    },
-    {
-      "id": "780a4d1b6afb",
-      "title": "Music by Handmade Moments",
-      "start": "2026-12-25T10:30:00-06:00",
-      "end": "2026-12-25T14:00:00-06:00",
-      "url": "https://thecolumns.com/event/music-by-handmade-moments-closed-for-dinner-service/"
-    },
-    {
       "id": "da9971497be1",
       "title": "Stanton Moore Trio",
       "start": "2026-12-28T17:30:00-06:00",

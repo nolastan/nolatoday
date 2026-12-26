@@ -2,13 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "1ababdfe8b07",
-      "title": "Pleasure Savior's The Last Xmas Party",
-      "start": "2026-12-25T22:00:00-06:00",
-      "end": "2026-12-26T02:00:00-06:00",
-      "url": "https://dice.fm/event/6b18a5ff175d040001c30a05"
-    },
-    {
       "id": "24f6757b5e79",
       "title": "Bouffant Bouffants Homo Cosmic Holiday Discotheque",
       "start": "2026-12-26T22:00:00-06:00",
@@ -210,6 +203,13 @@
       "start": "2027-02-01T20:30:00-06:00",
       "end": "2027-02-02T00:30:00-06:00",
       "url": "https://dice.fm/event/6b2d8014c898470001d4d6f2"
+    },
+    {
+      "id": "2ff5310f3056",
+      "title": "Baile Ritmo Presents: ¡CUMBIA! with Los Guiros and DJ C'est Funk",
+      "start": "2027-02-02T21:00:00-06:00",
+      "end": "2027-02-03T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b2d803948a30800013e9bdf"
     }
   ]
 }
