@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "209f01ae1dd2",
-      "title": "George Porter Jr.'s 79th BIRTHDAY CELEBRATION",
-      "start": "2026-12-25T21:00:00-06:00",
-      "end": "2026-12-26T01:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/george-porter-jr-s-79th-birthday-celebration"
-    },
-    {
       "id": "314d71e74127",
       "title": "Brian Richburgs New Legacy Christmas",
       "start": "2026-12-26T20:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-28T22:00:00-06:00",
       "end": "2026-12-29T00:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-10pm-11"
+    },
+    {
+      "id": "7019fed7c625",
+      "title": "Very Good Tuesday Ft. Alex Wasily, Eli Cherry, Aurelien Barnes, Ari Teitel, Keneniah Turner, & Victor Campbell",
+      "start": "2026-12-29T20:30:00-06:00",
+      "end": "2026-12-30T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-alex-wasily-eli-cherry-aurelien-barnes-ari-teitel-keneniah-turner-victor-campbell"
     }
   ]
 }
