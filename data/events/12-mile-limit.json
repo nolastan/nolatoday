@@ -2,12 +2,6 @@
   "venue": "12-mile-limit",
   "events": [
     {
-      "id": "21947d63d7ee",
-      "title": "Bing-Oh!",
-      "start": "2026-12-26T20:00:00-06:00",
-      "url": "https://twelvemilelimit.com/events/bing-oh?date=2026-12-26"
-    },
-    {
       "id": "a01f8f9a3ee2",
       "title": "Bear With Me Comedy Open Mic",
       "start": "2026-12-28T19:30:00-06:00",
@@ -120,6 +114,12 @@
       "title": "Bing-Oh!",
       "start": "2027-01-30T20:00:00-06:00",
       "url": "https://twelvemilelimit.com/events/bing-oh?date=2027-01-30"
+    },
+    {
+      "id": "63b026eb4d33",
+      "title": "Bear With Me Comedy Open Mic",
+      "start": "2027-02-01T19:30:00-06:00",
+      "url": "https://twelvemilelimit.com/events/bear-with-me-comedy-open-mic?date=2027-02-01"
     }
   ]
 }

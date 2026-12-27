@@ -2,19 +2,6 @@
   "venue": "poor-boys-bar",
   "events": [
     {
-      "id": "08d1c02fa2bc",
-      "title": "Toxic Therapy",
-      "start": "2026-12-25T23:00:00-06:00",
-      "url": "https://www.instagram.com/p/DhOznj0owFN/"
-    },
-    {
-      "id": "7db2e5e4a229",
-      "title": "Set De Flo",
-      "start": "2026-12-26",
-      "allDay": true,
-      "url": "https://www.instagram.com/p/Dgq1woZJjke/"
-    },
-    {
       "id": "afb8efbbe0a4",
       "title": "Female Trouble, Father Figure",
       "start": "2026-12-31T22:00:00-06:00",

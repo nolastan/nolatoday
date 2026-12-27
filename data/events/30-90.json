@@ -2,27 +2,6 @@
   "venue": "30-90",
   "events": [
     {
-      "id": "29fd94053227",
-      "title": "Nat & The Last Calls",
-      "start": "2026-12-26T14:00:00-06:00",
-      "end": "2026-12-26T17:00:00-06:00",
-      "url": "https://www.3090-nola.com/bands/nat-the-last-calls"
-    },
-    {
-      "id": "df661100bcc7",
-      "title": "Bayou & The Degradables",
-      "start": "2026-12-26T17:00:00-06:00",
-      "end": "2026-12-26T20:00:00-06:00",
-      "url": "https://www.3090-nola.com/bands/bayou-the-degradables"
-    },
-    {
-      "id": "44e72772fec0",
-      "title": "The Soulcial Club",
-      "start": "2026-12-26T23:00:00-06:00",
-      "end": "2026-12-26T23:59:00-06:00",
-      "url": "https://www.3090-nola.com/bands/under-the-covers101825-dx6f6-3y6ag-fa2dn-e6wfy-2msld-5j6zk-3mk6y-s2ytr-2frwh-5f4f8-pw72e-n6dww-ff76z"
-    },
-    {
       "id": "c39915fd106d",
       "title": "Flowmotion",
       "start": "2026-12-27T15:00:00-06:00",
@@ -107,6 +86,13 @@
       "url": "https://www.3090-nola.com/bands/night-to-forget-2t5ne-khrw9"
     },
     {
+      "id": "8e76cd17decb",
+      "title": "Flowmotion",
+      "start": "2027-01-01T14:00:00-06:00",
+      "end": "2027-01-01T17:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/flowmotion-4c3tk-ye7xk-y24gf-ysxyn"
+    },
+    {
       "id": "0b165b00404c",
       "title": "The Dapper Dandies",
       "start": "2027-01-01T17:00:00-06:00",
@@ -156,6 +142,13 @@
       "url": "https://www.3090-nola.com/bands/kayla-jasmine100925-prelh-rk9kz-7t969-yh6b3-5mk7d-tfgee-8lbrh-6j6n9-8djzx-6afah-dt93a-7hpgn"
     },
     {
+      "id": "63f30196a1d4",
+      "title": "The Hoz Effect",
+      "start": "2027-01-06T18:00:00-06:00",
+      "end": "2027-01-06T21:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/hoz-effect-2ca44-z8lj3"
+    },
+    {
       "id": "0d47d8b4429c",
       "title": "Richard Rourke & The Easy",
       "start": "2027-01-07T18:00:00-06:00",
@@ -177,11 +170,39 @@
       "url": "https://www.3090-nola.com/bands/t-cherrelle092025-4nc3b-jy7fg-hnap3-gsmbz-8hyer-hpwct-7r96w-99ga7-ar8am-awzee-n8szh-74ljs-w4dmp-a9eky-7737t-fmmwe-b2n34"
     },
     {
+      "id": "b2167befaeea",
+      "title": "Mother Ruckus",
+      "start": "2027-01-09T14:00:00-06:00",
+      "end": "2027-01-09T17:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/vibe-tribe091925-ckk5e-ew2wf-735dj-z6sm4-wh835-dggz2-9wwnn-y7whl-aaaxh-gx4be"
+    },
+    {
+      "id": "5857b963973e",
+      "title": "The Soulcial Club",
+      "start": "2027-01-09T23:00:00-06:00",
+      "end": "2027-01-09T23:59:00-06:00",
+      "url": "https://www.3090-nola.com/bands/under-the-covers101825-dx6f6-3y6ag-fa2dn-e6wfy-2msld-5j6zk-3mk6y-s2ytr-2frwh-5f4f8-pw72e-n6dww-ff76z-y36d3"
+    },
+    {
       "id": "3f7318dce251",
       "title": "SingleMaltPlease",
       "start": "2027-01-10T21:00:00-06:00",
       "end": "2027-01-10T23:59:00-06:00",
       "url": "https://www.3090-nola.com/bands/singlemaltplease113025-g8f57-3hh9f-alswf-sz6lj-weyr9-ypa9s-xkycn-dfyhn-ty4sh-r9966-fegrc"
+    },
+    {
+      "id": "1fd2d9bd3e79",
+      "title": "Margie Perez",
+      "start": "2027-01-11T18:00:00-06:00",
+      "end": "2027-01-11T21:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/margie-perez100625-3gdfm-rhxbd-x7xd4-hkbmb-prkk4-xl45y-5gccn-fj6pe-ansfp-fs6ab-6bera-tpwll"
+    },
+    {
+      "id": "60f26885d0cd",
+      "title": "Piano Man G",
+      "start": "2027-01-11T21:00:00-06:00",
+      "end": "2027-01-11T23:59:00-06:00",
+      "url": "https://www.3090-nola.com/bands/piano-man-g100625-ex2fr-hdcx3-3pk6l-c9lta-ekz6a-eh85w-g3t7x-sg4zj-mhf4z-l55n4-yfsy3-m3l9j-6nde8-dyhhl"
     },
     {
       "id": "7e74358eb25d",
@@ -198,6 +219,20 @@
       "url": "https://www.3090-nola.com/bands/jon-roniger101025-rpedb-arary-483dh-k8xb6-ke87z"
     },
     {
+      "id": "2558be9cfdb1",
+      "title": "Bayou & The Degradables",
+      "start": "2027-01-15T17:00:00-06:00",
+      "end": "2027-01-15T20:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/bayou-the-degradables-wc4tz"
+    },
+    {
+      "id": "ac73c92bcbc8",
+      "title": "The Hoz Effect",
+      "start": "2027-01-16T14:00:00-06:00",
+      "end": "2027-01-16T17:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/hoz-effect-2ca44-ww2bf"
+    },
+    {
       "id": "940e8dd774f7",
       "title": "Kayla Jasmine",
       "start": "2027-01-19T21:00:00-06:00",
@@ -212,6 +247,13 @@
       "url": "https://www.3090-nola.com/bands/xcitement101625-2gapa-h2whe-mfx2h-kzr6w-9wpwl-hp6cg-9r8rp-5679s-xerlf-d83fx-y4s38-697jx-aa4zt-982fz-e3wxd"
     },
     {
+      "id": "fd5ae0d764d9",
+      "title": "Flowmotion",
+      "start": "2027-01-22T14:00:00-06:00",
+      "end": "2027-01-22T17:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/flowmotion-4c3tk-ye7xk-y24gf-fhgdj"
+    },
+    {
       "id": "94d88bf79788",
       "title": "T. Cherrelle & Lou’s Bayou",
       "start": "2027-01-22T23:00:00-06:00",
@@ -219,11 +261,32 @@
       "url": "https://www.3090-nola.com/bands/t-cherrelle092025-4nc3b-jy7fg-hnap3-gsmbz-8hyer-hpwct-7r96w-99ga7-ar8am-awzee-n8szh-74ljs-w4dmp-a9eky-7737t-fmmwe-ge6tc"
     },
     {
+      "id": "ad441a2de2d4",
+      "title": "The Soulcial Club",
+      "start": "2027-01-23T23:00:00-06:00",
+      "end": "2027-01-23T23:59:00-06:00",
+      "url": "https://www.3090-nola.com/bands/under-the-covers101825-dx6f6-3y6ag-fa2dn-e6wfy-2msld-5j6zk-3mk6y-s2ytr-2frwh-5f4f8-pw72e-n6dww-ff76z-jh9mw"
+    },
+    {
       "id": "7bcc8a9c8787",
       "title": "SingleMaltPlease",
       "start": "2027-01-24T21:00:00-06:00",
       "end": "2027-01-24T23:59:00-06:00",
       "url": "https://www.3090-nola.com/bands/singlemaltplease113025-g8f57-3hh9f-alswf-sz6lj-weyr9-ypa9s-xkycn-dfyhn-ty4sh-r9966-eh349"
+    },
+    {
+      "id": "50d5f7010b4d",
+      "title": "Margie Perez",
+      "start": "2027-01-25T18:00:00-06:00",
+      "end": "2027-01-25T21:00:00-06:00",
+      "url": "https://www.3090-nola.com/bands/margie-perez100625-3gdfm-rhxbd-x7xd4-hkbmb-prkk4-xl45y-5gccn-fj6pe-ansfp-fs6ab-6bera-bdzzx"
+    },
+    {
+      "id": "6c1eda0a25a8",
+      "title": "Piano Man G",
+      "start": "2027-01-25T21:00:00-06:00",
+      "end": "2027-01-25T23:59:00-06:00",
+      "url": "https://www.3090-nola.com/bands/piano-man-g100625-ex2fr-hdcx3-3pk6l-c9lta-ekz6a-eh85w-g3t7x-sg4zj-mhf4z-l55n4-yfsy3-m3l9j-6nde8-m4z82"
     },
     {
       "id": "8cc32d57bef9",

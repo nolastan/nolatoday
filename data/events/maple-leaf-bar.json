@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "314d71e74127",
-      "title": "Brian Richburgs New Legacy Christmas",
-      "start": "2026-12-26T20:00:00-06:00",
-      "end": "2026-12-26T22:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/brian-richburgs-new-legacy-christmas"
-    },
-    {
       "id": "0ab618da5701",
       "title": "The Franchise",
       "start": "2026-12-26T23:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-29T20:30:00-06:00",
       "end": "2026-12-30T00:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-alex-wasily-eli-cherry-aurelien-barnes-ari-teitel-keneniah-turner-victor-campbell"
+    },
+    {
+      "id": "7f02d15e432b",
+      "title": "Booker & Beyond - Tom Worrell",
+      "start": "2026-12-31T18:00:00-06:00",
+      "end": "2026-12-31T19:30:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/booker-beyond-tom-worrell-1"
     }
   ]
 }

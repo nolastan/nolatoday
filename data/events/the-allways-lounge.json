@@ -2,27 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "8d90a66d81c6",
-      "title": "How The Drag Queens Stole Christmas (drag)",
-      "start": "2026-12-25T23:00:00-06:00",
-      "end": "2026-12-26T01:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4313/1798261200000"
-    },
-    {
-      "id": "e297019f2bd1",
-      "title": "Nightmare After Christmas (Drag)",
-      "start": "2026-12-26T19:00:00-06:00",
-      "end": "2026-12-26T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4487/1798333200000"
-    },
-    {
-      "id": "24496428fa05",
-      "title": "My Heart Belongs to Daddy (burlesque)",
-      "start": "2026-12-26T20:00:00-06:00",
-      "end": "2026-12-26T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4279/1798336800000/3"
-    },
-    {
       "id": "6bcf4776186a",
       "title": "Champagne Dreams (burlesque)",
       "start": "2026-12-26T22:30:00-06:00",
@@ -2014,6 +1993,34 @@
       "start": "2027-03-25T22:30:00-05:00",
       "end": "2027-03-26T00:30:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/4413/1806031800000"
+    },
+    {
+      "id": "3822c3f6a0c9",
+      "title": "Carina von Tuna does Gaga (drag)",
+      "start": "2027-03-26T19:00:00-05:00",
+      "end": "2027-03-26T20:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4574/1806105600000"
+    },
+    {
+      "id": "964adf257574",
+      "title": "The New Orleans High Society (live jazz & burlesque)",
+      "start": "2027-03-26T20:00:00-05:00",
+      "end": "2027-03-26T21:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/3475/1806109200000"
+    },
+    {
+      "id": "701f64c74729",
+      "title": "Beyond the Veil: New Orleans’ ONLY haunted variety show",
+      "start": "2027-03-26T22:30:00-05:00",
+      "end": "2027-03-27T01:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4571/1805500800000/2"
+    },
+    {
+      "id": "e10d9f06f4bc",
+      "title": "Le Vampyre Cabaret presents: Vamp Lounge",
+      "start": "2027-03-26T23:00:00-05:00",
+      "end": "2027-03-27T01:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4023/1806120000000/24"
     }
   ]
 }
