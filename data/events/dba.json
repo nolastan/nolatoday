@@ -76,6 +76,11 @@
       "url": "https://www.eventbrite.com/e/2007430483615?aff=oddtdtcreator"
     },
     {
+      "id": "c339ac60e978",
+      "title": "Young Lion Showcase",
+      "start": "2027-01-02T14:30:00-06:00"
+    },
+    {
       "id": "9c0caafa5d12",
       "title": "Tuba Skinny",
       "start": "2027-01-02T18:00:00-06:00"
@@ -124,6 +129,11 @@
       "id": "9a0a7ce2107a",
       "title": "Vegas Cola Band",
       "start": "2027-01-07T21:00:00-06:00"
+    },
+    {
+      "id": "224b3c919bd9",
+      "title": "Michael Watson & The Alchemy",
+      "start": "2027-01-08T18:00:00-06:00"
     },
     {
       "id": "e8755ad9a458",
@@ -241,6 +251,11 @@
       "start": "2027-01-21T21:00:00-06:00"
     },
     {
+      "id": "c94aa9be064a",
+      "title": "Michael Watson & The Alchemy",
+      "start": "2027-01-22T18:00:00-06:00"
+    },
+    {
       "id": "34c965b3e31f",
       "title": "Young Lion Showcase",
       "start": "2027-01-23T14:30:00-06:00"
@@ -271,14 +286,44 @@
       "start": "2027-01-25T21:30:00-06:00"
     },
     {
+      "id": "33ebdb4a7b34",
+      "title": "Jenavieve & The Winding Boys",
+      "start": "2027-01-27T18:00:00-06:00"
+    },
+    {
+      "id": "924799bc3ee7",
+      "title": "The Next Level Band",
+      "start": "2027-01-27T21:00:00-06:00"
+    },
+    {
       "id": "66026804111d",
       "title": "Toyesauce",
       "start": "2027-01-28T22:00:00-06:00"
     },
     {
+      "id": "e0e65cb58657",
+      "title": "Michael Watson & The Alchemy",
+      "start": "2027-01-29T18:00:00-06:00"
+    },
+    {
+      "id": "ef9aa8e0d015",
+      "title": "Young Lion Showcase",
+      "start": "2027-01-30T14:30:00-06:00"
+    },
+    {
       "id": "b3da2953470f",
       "title": "Tuba Skinny",
       "start": "2027-01-30T18:00:00-06:00"
+    },
+    {
+      "id": "dcd1953e93da",
+      "title": "Paradise Jazz Band",
+      "start": "2027-01-31T18:00:00-06:00"
+    },
+    {
+      "id": "3f47c6d2d010",
+      "title": "The Jump Hounds",
+      "start": "2027-01-31T21:30:00-06:00"
     },
     {
       "id": "50e8ddaf0788",

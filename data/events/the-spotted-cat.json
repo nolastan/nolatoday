@@ -78,6 +78,11 @@
       "start": "2027-01-01T14:00:00-06:00"
     },
     {
+      "id": "25f6f13ec975",
+      "title": "New Orleans Cottonmouth Kings",
+      "start": "2027-01-01T18:00:00-06:00"
+    },
+    {
       "id": "9ae9b4466e7b",
       "title": "Twerk Thomson Band",
       "start": "2027-01-02T14:00:00-06:00"
@@ -108,6 +113,26 @@
       "start": "2027-01-03T21:00:00-06:00"
     },
     {
+      "id": "44ae9ee014d5",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-01-04T14:00:00-06:00"
+    },
+    {
+      "id": "885bbbede6ac",
+      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
+      "start": "2027-01-04T18:00:00-06:00"
+    },
+    {
+      "id": "09d32acf8955",
+      "title": "Chris Christy Band",
+      "start": "2027-01-05T14:00:00-06:00"
+    },
+    {
+      "id": "354c970dd392",
+      "title": "Sweetie Pies of New Orleans",
+      "start": "2027-01-05T18:00:00-06:00"
+    },
+    {
       "id": "55ebd69622d1",
       "title": "Smoking Time Jazz Club",
       "start": "2027-01-05T21:30:00-06:00"
@@ -116,6 +141,11 @@
       "id": "f58dcb580c76",
       "title": "Chris Christy Band",
       "start": "2027-01-06T14:00:00-06:00"
+    },
+    {
+      "id": "939349b795bf",
+      "title": "Shotgun Jazz Band",
+      "start": "2027-01-06T18:00:00-06:00"
     },
     {
       "id": "1e1c5f097bde",
@@ -128,14 +158,24 @@
       "start": "2027-01-07T14:00:00-06:00"
     },
     {
-      "id": "b8fc41a87fa4",
-      "title": "Jenavieve Cooke & The Winding Boys",
+      "id": "f5b3ad7ba3e3",
+      "title": "Miss Sophie Lee",
       "start": "2027-01-07T18:00:00-06:00"
     },
     {
       "id": "55fcf5a93420",
       "title": "Jumbo Shrimp",
       "start": "2027-01-07T22:00:00-06:00"
+    },
+    {
+      "id": "cf34cb50f777",
+      "title": "Paradise Jazz Band",
+      "start": "2027-01-08T14:00:00-06:00"
+    },
+    {
+      "id": "cf4aa1d3f1cb",
+      "title": "Dirty Tuba",
+      "start": "2027-01-08T22:00:00-06:00"
     },
     {
       "id": "b6877a00f31f",
@@ -146,6 +186,11 @@
       "id": "d88330a278ac",
       "title": "Shake'em Up Jazz Band",
       "start": "2027-01-09T18:00:00-06:00"
+    },
+    {
+      "id": "18f294567ff2",
+      "title": "Dr. Sick & The Late Greats",
+      "start": "2027-01-09T22:00:00-06:00"
     },
     {
       "id": "54b53b63ac7a",
@@ -161,6 +206,16 @@
       "id": "d57ef4467909",
       "title": "Pat Casey & The New Sound",
       "start": "2027-01-10T21:00:00-06:00"
+    },
+    {
+      "id": "8cab18de2873",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-01-11T14:00:00-06:00"
+    },
+    {
+      "id": "3713eb5f16db",
+      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
+      "start": "2027-01-11T18:00:00-06:00"
     },
     {
       "id": "94b0da6de2f6",
@@ -203,14 +258,24 @@
       "start": "2027-01-14T14:00:00-06:00"
     },
     {
-      "id": "77151f72f0f2",
-      "title": "Miss Sophie Lee",
+      "id": "4925e9b043f7",
+      "title": "Jenavieve Cooke & The Winding Boys",
       "start": "2027-01-14T18:00:00-06:00"
     },
     {
       "id": "1119f4fa9131",
       "title": "Jumbo Shrimp",
       "start": "2027-01-14T22:00:00-06:00"
+    },
+    {
+      "id": "06a767be45d1",
+      "title": "Paradise Jazz Band",
+      "start": "2027-01-15T14:00:00-06:00"
+    },
+    {
+      "id": "94c019a3a088",
+      "title": "New Orleans Cottonmouth Kings",
+      "start": "2027-01-15T22:00:00-06:00"
     },
     {
       "id": "8fbf7de85612",
@@ -221,6 +286,11 @@
       "id": "7f92ffef8924",
       "title": "Panorama Jazz Band",
       "start": "2027-01-16T18:00:00-06:00"
+    },
+    {
+      "id": "964afa167b4c",
+      "title": "James Martin Band",
+      "start": "2027-01-16T22:00:00-06:00"
     },
     {
       "id": "c04a04665f5e",
@@ -236,6 +306,16 @@
       "id": "615f9ea680bd",
       "title": "Pat Casey & The New Sound",
       "start": "2027-01-17T21:00:00-06:00"
+    },
+    {
+      "id": "1b10df509b2a",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-01-18T14:00:00-06:00"
+    },
+    {
+      "id": "cce69d2638ee",
+      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
+      "start": "2027-01-18T18:00:00-06:00"
     },
     {
       "id": "4170c9395080",
@@ -278,14 +358,29 @@
       "start": "2027-01-21T14:00:00-06:00"
     },
     {
-      "id": "3a996ea9fe49",
-      "title": "Jenavieve Cooke & The Winding Boys",
+      "id": "1a474cf567f3",
+      "title": "Miss Sophie Lee",
       "start": "2027-01-21T18:00:00-06:00"
     },
     {
       "id": "43b970b4a7c6",
       "title": "Jumbo Shrimp",
       "start": "2027-01-21T22:00:00-06:00"
+    },
+    {
+      "id": "e768e97f05d3",
+      "title": "Paradise Jazz Band",
+      "start": "2027-01-22T14:00:00-06:00"
+    },
+    {
+      "id": "ae53efba5910",
+      "title": "New Orleans Cottonmouth Kings",
+      "start": "2027-01-22T22:00:00-06:00"
+    },
+    {
+      "id": "fd70858097c2",
+      "title": "Shake'em Up Jazz Band",
+      "start": "2027-01-23T18:00:00-06:00"
     },
     {
       "id": "3870422e4029",
@@ -306,6 +401,16 @@
       "id": "6b68d4e8e055",
       "title": "Pat Casey & The New Sound",
       "start": "2027-01-24T21:00:00-06:00"
+    },
+    {
+      "id": "1a8959386017",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-01-25T14:00:00-06:00"
+    },
+    {
+      "id": "00befbfd930b",
+      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
+      "start": "2027-01-25T18:00:00-06:00"
     },
     {
       "id": "98ee2eb53d07",
@@ -348,14 +453,144 @@
       "start": "2027-01-28T14:00:00-06:00"
     },
     {
+      "id": "577f2fe84010",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-01-28T18:00:00-06:00"
+    },
+    {
       "id": "95a0567d8e4a",
       "title": "Jumbo Shrimp",
       "start": "2027-01-28T22:00:00-06:00"
     },
     {
+      "id": "e763147efd14",
+      "title": "Paradise Jazz Band",
+      "start": "2027-01-29T14:00:00-06:00"
+    },
+    {
+      "id": "a26ed50ca424",
+      "title": "New Orleans Cottonmouth Kings",
+      "start": "2027-01-29T22:00:00-06:00"
+    },
+    {
+      "id": "ecc5d5dad87c",
+      "title": "Panorama Jazz Band",
+      "start": "2027-01-30T18:00:00-06:00"
+    },
+    {
+      "id": "562ac316ef00",
+      "title": "Jacky Blaire & The Hot Biscuits",
+      "start": "2027-01-31T14:00:00-06:00"
+    },
+    {
+      "id": "029bda238b84",
+      "title": "Treme Brass Band",
+      "start": "2027-01-31T18:00:00-06:00"
+    },
+    {
+      "id": "eead72ad3e90",
+      "title": "Pat Casey & The New Sound",
+      "start": "2027-01-31T21:00:00-06:00"
+    },
+    {
+      "id": "ffde6752fcf8",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-02-01T14:00:00-06:00"
+    },
+    {
+      "id": "19a29b314826",
+      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
+      "start": "2027-02-01T18:00:00-06:00"
+    },
+    {
       "id": "89fdb50dc1e8",
       "title": "Aurora Nealand & the Inquiry Quintet",
       "start": "2027-02-01T21:30:00-06:00"
+    },
+    {
+      "id": "fc7481394f21",
+      "title": "Chris Christy Band",
+      "start": "2027-02-02T14:00:00-06:00"
+    },
+    {
+      "id": "8d084e95183f",
+      "title": "Sweetie Pies of New Orleans",
+      "start": "2027-02-02T18:00:00-06:00"
+    },
+    {
+      "id": "392fa2da413d",
+      "title": "Smoking Time Jazz Club",
+      "start": "2027-02-02T21:30:00-06:00"
+    },
+    {
+      "id": "ed9e81a8adf2",
+      "title": "Chris Christy Band",
+      "start": "2027-02-03T14:00:00-06:00"
+    },
+    {
+      "id": "a8c42f917a98",
+      "title": "Shotgun Jazz Band",
+      "start": "2027-02-03T18:00:00-06:00"
+    },
+    {
+      "id": "f859e93fbf94",
+      "title": "Marty Peters & The Party Meters",
+      "start": "2027-02-03T21:30:00-06:00"
+    },
+    {
+      "id": "aa1863eb334e",
+      "title": "Chris Christy Band",
+      "start": "2027-02-04T14:00:00-06:00"
+    },
+    {
+      "id": "471072c7e120",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-02-04T18:00:00-06:00"
+    },
+    {
+      "id": "cc0c54d4c171",
+      "title": "Jumbo Shrimp",
+      "start": "2027-02-04T22:00:00-06:00"
+    },
+    {
+      "id": "f77075b47619",
+      "title": "Paradise Jazz Band",
+      "start": "2027-02-05T14:00:00-06:00"
+    },
+    {
+      "id": "354b3106ab35",
+      "title": "New Orleans Cottonmouth Kings",
+      "start": "2027-02-05T18:00:00-06:00"
+    },
+    {
+      "id": "1ceb541380ae",
+      "title": "James Martin Band",
+      "start": "2027-02-05T22:00:00-06:00"
+    },
+    {
+      "id": "e9e909e968e2",
+      "title": "Pat Casey & The New Sound",
+      "start": "2027-02-07T21:00:00-06:00"
+    },
+    {
+      "id": "f66f7972932b",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-02-08T14:00:00-06:00"
+    },
+    {
+      "id": "9b41f59df5a3",
+      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
+      "start": "2027-02-08T18:00:00-06:00"
+    },
+    {
+      "id": "9815dfdab227",
+      "title": "Chris Christy Band",
+      "start": "2027-02-09T14:00:00-06:00"
+    },
+    {
+      "id": "91cbeadc1744",
+      "title": "Sweetie Pies of New Orleans",
+      "start": "2027-02-09T18:00:00-06:00"
     },
     {
       "id": "ed378ba255e5",
@@ -378,9 +613,39 @@
       "start": "2027-02-11T22:00:00-06:00"
     },
     {
+      "id": "bb7d252adad9",
+      "title": "Paradise Jazz Band",
+      "start": "2027-02-12T14:00:00-06:00"
+    },
+    {
+      "id": "ef34eef532f0",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-02-15T14:00:00-06:00"
+    },
+    {
+      "id": "6ee792c60984",
+      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
+      "start": "2027-02-15T18:00:00-06:00"
+    },
+    {
+      "id": "dce8815dfe62",
+      "title": "Miss Sophie Lee",
+      "start": "2027-02-18T18:00:00-06:00"
+    },
+    {
       "id": "03f09256b91a",
       "title": "Jumbo Shrimp",
       "start": "2027-02-18T22:00:00-06:00"
+    },
+    {
+      "id": "b099a50cacf7",
+      "title": "Paradise Jazz Band",
+      "start": "2027-02-19T14:00:00-06:00"
+    },
+    {
+      "id": "a5f0db553a16",
+      "title": "Dirty Tuba",
+      "start": "2027-02-19T22:00:00-06:00"
     },
     {
       "id": "24ce37f8d973",
@@ -388,9 +653,64 @@
       "start": "2027-02-20T22:00:00-06:00"
     },
     {
+      "id": "7185a11ca62c",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-02-22T14:00:00-06:00"
+    },
+    {
+      "id": "2687a8e0d7b0",
+      "title": "Dominick Grillo & The Frenchmen Street All-Stars",
+      "start": "2027-02-22T18:00:00-06:00"
+    },
+    {
+      "id": "f6fbded991e9",
+      "title": "Chris Christy Band",
+      "start": "2027-02-23T14:00:00-06:00"
+    },
+    {
+      "id": "13525dccac7d",
+      "title": "Jacky Blaire & The Hot Biscuits",
+      "start": "2027-02-28T14:00:00-06:00"
+    },
+    {
       "id": "56830dffbb07",
       "title": "Aurora Nealand & the Inquiry Quintet",
       "start": "2027-03-01T21:30:00-06:00"
+    },
+    {
+      "id": "0fdaf9722e20",
+      "title": "Chris Christy Band",
+      "start": "2027-03-02T14:00:00-06:00"
+    },
+    {
+      "id": "8e27029563f7",
+      "title": "Smoking Time Jazz Club",
+      "start": "2027-03-02T21:30:00-06:00"
+    },
+    {
+      "id": "cd297ec4005e",
+      "title": "Chris Christy Band",
+      "start": "2027-03-03T14:00:00-06:00"
+    },
+    {
+      "id": "0a77d86d62ee",
+      "title": "Shotgun Jazz Band",
+      "start": "2027-03-03T18:00:00-06:00"
+    },
+    {
+      "id": "2d23c4f331b3",
+      "title": "Marty Peters & The Party Meters",
+      "start": "2027-03-03T21:30:00-06:00"
+    },
+    {
+      "id": "3cb31e8911dd",
+      "title": "Chris Christy Band",
+      "start": "2027-03-04T14:00:00-06:00"
+    },
+    {
+      "id": "4d9acf236043",
+      "title": "Jacky Blaire & The Hot Biscuits",
+      "start": "2027-03-07T14:00:00-06:00"
     },
     {
       "id": "44462e86055e",
@@ -398,9 +718,39 @@
       "start": "2027-03-08T21:30:00-06:00"
     },
     {
+      "id": "4be1a8c6e077",
+      "title": "Chris Christy Band",
+      "start": "2027-03-09T14:00:00-06:00"
+    },
+    {
+      "id": "a33edc595dca",
+      "title": "Sweetie Pies of New Orleans",
+      "start": "2027-03-09T18:00:00-06:00"
+    },
+    {
+      "id": "132e210dd405",
+      "title": "Shotgun Jazz Band",
+      "start": "2027-03-10T18:00:00-06:00"
+    },
+    {
       "id": "ae0322d6d55d",
       "title": "Aurora Nealand & the Inquiry Quintet",
       "start": "2027-03-15T21:30:00-05:00"
+    },
+    {
+      "id": "ca959fb1176e",
+      "title": "Chris Christy Band",
+      "start": "2027-03-16T14:00:00-05:00"
+    },
+    {
+      "id": "c212e28916c3",
+      "title": "Dirty Tuba",
+      "start": "2027-03-19T22:00:00-05:00"
+    },
+    {
+      "id": "1b47f47f29e0",
+      "title": "Jenavieve Cooke & The Winding Boys",
+      "start": "2027-03-22T14:00:00-05:00"
     },
     {
       "id": "92cf03a495fa",

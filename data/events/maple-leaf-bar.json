@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "0ab618da5701",
-      "title": "The Franchise",
-      "start": "2026-12-26T23:00:00-06:00",
-      "end": "2026-12-27T02:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/the-franchise"
-    },
-    {
       "id": "bfb5c158644f",
       "title": "Joe Krown Trio",
       "start": "2026-12-27T20:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2026-12-31T18:00:00-06:00",
       "end": "2026-12-31T19:30:00-06:00",
       "url": "https://www.mapleleafbar.com/events/booker-beyond-tom-worrell-1"
+    },
+    {
+      "id": "1b1cc78994f5",
+      "title": "Johnny Vidacovich Trio Ft. Steve Masakowski & James Singleton",
+      "start": "2026-12-31T20:00:00-06:00",
+      "end": "2026-12-31T21:30:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/johnny-vidacovich-trio-ft-steve-masakowski-james-singleton-1"
     }
   ]
 }
