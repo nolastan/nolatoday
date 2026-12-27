@@ -2,13 +2,6 @@
   "venue": "blue-nile",
   "events": [
     {
-      "id": "3c55d6e9e905",
-      "title": "AFROBEAT NOLA",
-      "start": "2026-12-26T22:00:00-06:00",
-      "end": "2026-12-27T00:00:00-06:00",
-      "url": "https://www.bluenilelive.com/calendar-tickets-/7y4dtnyenaehtmz-j53jg-wz26k-djn9z-tanzr-62mja-hbefe-ry6xk-995wt-6kpp4-wz9kt-h28yh-lh5mt-n29hy-g84lx-fsc27-cjsnc-nwp4r-zdte7-jsz8l-d353a-yld2k-hhr6a-2xg4t-4642w-52cfr-bdg8n"
-    },
-    {
       "id": "695da723b294",
       "title": "Street Legends Brass Band",
       "start": "2026-12-27T21:00:00-06:00",
@@ -50,13 +43,6 @@
       "url": "https://www.bluenilelive.com/calendar-tickets-/lyndsey-smith-blue-nile-xzmmz"
     },
     {
-      "id": "478a9c0a83e3",
-      "title": "The Next Level Band (Balcony Room)",
-      "start": "2027-01-02T22:00:00-06:00",
-      "end": "2027-01-02T23:31:00-06:00",
-      "url": "https://www.bluenilelive.com/calendar-tickets-/5elr5hgwkdhlkbl-wfj8n-sntze-3ngn9-sps4t-n3c68-jeryx-c3ahc-5ta7s-p5j8l-9ghwm-fbgt6-9z37a-yn7e2-86hzk-mhytk-dm3l8-rg78s-9r6fw-y4wzh-jjsj8-c9gyt"
-    },
-    {
       "id": "81fb50b24f5c",
       "title": "Street Legends Brass Band",
       "start": "2027-01-03T21:00:00-06:00",
@@ -69,6 +55,13 @@
       "start": "2027-01-08T22:00:00-06:00",
       "end": "2027-01-09T00:01:00-06:00",
       "url": "https://www.bluenilelive.com/calendar-tickets-/dj-ftk-s2csm-9bx6m-b37nl-2ct9r-9r7rt-4zw3n-6w8e6-5ylkl-32arw-4nx58-wrrle-gp8np-49xx9"
+    },
+    {
+      "id": "d9a0dcd9aa26",
+      "title": "Kermit Ruffins & The BBQ Swingers",
+      "start": "2027-01-08T22:00:00-06:00",
+      "end": "2027-01-08T23:15:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/ls9kmf6mheytb25-h4sfa-flm6x-xdj5a-f5ps5-zaans-fpd4n-e5enf-g4e2l-k8nnm-twxpl-d7msz-48t4g-4welj-z62jk"
     },
     {
       "id": "f457b784e0dd",
@@ -99,6 +92,13 @@
       "url": "https://www.bluenilelive.com/calendar-tickets-/dj-ftk-s2csm-9bx6m-b37nl-2ct9r-9r7rt-4zw3n-6w8e6-5ylkl-32arw-4nx58-wrrle-gp8np-49xx9-pzfpf"
     },
     {
+      "id": "166fd80d1b68",
+      "title": "Kermit Ruffins & The BBQ Swingers",
+      "start": "2027-01-15T22:00:00-06:00",
+      "end": "2027-01-15T23:15:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/ls9kmf6mheytb25-h4sfa-flm6x-xdj5a-f5ps5-zaans-fpd4n-e5enf-g4e2l-k8nnm-twxpl-d7msz-48t4g-4welj-z62jk-2cahn"
+    },
+    {
       "id": "d419ec9259f7",
       "title": "The Next Level Band (Balcony Room)",
       "start": "2027-01-16T22:00:00-06:00",
@@ -120,6 +120,13 @@
       "url": "https://www.bluenilelive.com/calendar-tickets-/dj-chinola-2026-tjtrz-2tswb"
     },
     {
+      "id": "a2baa41ae9b7",
+      "title": "Kermit Ruffins & The BBQ Swingers",
+      "start": "2027-01-22T22:00:00-06:00",
+      "end": "2027-01-22T23:15:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/ls9kmf6mheytb25-h4sfa-flm6x-xdj5a-f5ps5-zaans-fpd4n-e5enf-g4e2l-k8nnm-twxpl-d7msz-48t4g-4welj-z62jk-2cahn-a6hbp"
+    },
+    {
       "id": "1c4e27dcca47",
       "title": "Juice presents Fresh off the Press",
       "start": "2027-01-24T21:00:00-06:00",
@@ -132,6 +139,13 @@
       "start": "2027-01-29T22:00:00-06:00",
       "end": "2027-01-30T00:01:00-06:00",
       "url": "https://www.bluenilelive.com/calendar-tickets-/dj-wbr-2026-9xydz-swl8k-tyr68-tyxp9-r5k8y-8kwk6"
+    },
+    {
+      "id": "0cdbbb710512",
+      "title": "Kermit Ruffins & The BBQ Swingers",
+      "start": "2027-01-29T22:00:00-06:00",
+      "end": "2027-01-29T23:15:00-06:00",
+      "url": "https://www.bluenilelive.com/calendar-tickets-/ls9kmf6mheytb25-h4sfa-flm6x-xdj5a-f5ps5-zaans-fpd4n-e5enf-g4e2l-k8nnm-twxpl-d7msz-48t4g-4welj-z62jk-2cahn-a6hbp-wrs56"
     },
     {
       "id": "8433c8add01a",

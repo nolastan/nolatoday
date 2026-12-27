@@ -2,12 +2,6 @@
   "venue": "the-jazz-playhouse",
   "events": [
     {
-      "id": "5d3b8543c64d",
-      "title": "The Nayo Jones Experience at The Jazz Playhouse",
-      "start": "2026-12-26T21:30:00-06:00",
-      "url": "https://www.eventbrite.com/e/the-nayo-jones-experience-at-the-jazz-playhouse-tickets-1979622492164"
-    },
-    {
       "id": "d03a312b14c7",
       "title": "Richard 'Piano' Scott at The Jazz Playhouse",
       "start": "2026-12-27T19:30:00-06:00",
@@ -42,6 +36,12 @@
       "title": "Jeanne-Marie Harris at The Jazz Playhouse",
       "start": "2027-01-02T20:00:00-06:00",
       "url": "https://www.eventbrite.com/e/jeanne-marie-harris-at-the-jazz-playhouse-tickets-1722532684629"
+    },
+    {
+      "id": "f96d06bd9980",
+      "title": "The Nayo Jones Experience at The Jazz Playhouse",
+      "start": "2027-01-09T20:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/the-nayo-jones-experience-at-the-jazz-playhouse-tickets-1979622492164"
     }
   ]
 }

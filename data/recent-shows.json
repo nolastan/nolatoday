@@ -951,6 +951,11 @@
     ],
     "the-jazz-playhouse": [
       {
+        "id": "5d3b8543c64d",
+        "title": "The Nayo Jones Experience at The Jazz Playhouse",
+        "start": "2026-12-26T21:30:00-06:00"
+      },
+      {
         "id": "eb46a66c322f",
         "title": "The Nayo Jones Experience at The Jazz Playhouse",
         "start": "2026-12-26T20:00:00-06:00"
@@ -959,11 +964,6 @@
         "id": "c94a32a32b2d",
         "title": "Trixie Minx's 'Tease the Season' Burlesque Ballroom at The Jazz Playhouse feat. Vocals by Romy Kaye",
         "start": "2026-12-25T21:30:00-06:00"
-      },
-      {
-        "id": "73db98c79ffe",
-        "title": "Trixie Minx's 'Tease the Season' Burlesque Ballroom at The Jazz Playhouse feat. Vocals by Romy Kaye",
-        "start": "2026-12-25T20:00:00-06:00"
       }
     ],
     "the-kingpin": [

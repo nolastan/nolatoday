@@ -2,12 +2,6 @@
   "venue": "santos-bar",
   "events": [
     {
-      "id": "efc3b2c80893",
-      "title": "RAVE!",
-      "start": "2026-12-26T21:00:00-06:00",
-      "url": "https://www.santosbar.com/tm-event/rave/"
-    },
-    {
       "id": "0aae0416b308",
       "title": "BLACK MASS KARAOKE with KJ*EJ",
       "start": "2026-12-28T20:00:00-06:00",
