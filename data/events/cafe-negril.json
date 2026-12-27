@@ -2,23 +2,35 @@
   "venue": "cafe-negril",
   "events": [
     {
-      "id": "f1afc8006b90",
-      "title": "2nd Lion",
+      "id": "21b080f65d6a",
+      "title": "Preach & Righteous Wrong Reggae Band",
+      "start": "2026-12-27T12:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhdTrIPDJzp/"
+    },
+    {
+      "id": "3308c2f31d50",
+      "title": "The Rumpshakers, Sierra Green",
+      "start": "2026-12-30T21:30:00-06:00",
+      "url": "https://www.instagram.com/p/DhbAhhuGqpp/"
+    },
+    {
+      "id": "10dd91505fbb",
+      "title": "2nd Lion Reggae",
       "start": "2026-12-31T18:30:00-06:00",
       "end": "2026-12-31T21:30:00-06:00",
-      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+      "url": "https://www.instagram.com/p/Dha2EJJn5mX/"
     },
     {
       "id": "9da4363eb3d7",
       "title": "Funk Box",
       "start": "2026-12-31T22:00:00-06:00",
-      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+      "url": "https://www.instagram.com/p/Dha2EJJn5mX/"
     },
     {
       "id": "11e77cdcca1b",
       "title": "Ado Soul & The Tribe",
       "start": "2027-01-01T00:30:00-06:00",
-      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+      "url": "https://www.instagram.com/p/Dha2EJJn5mX/"
     }
   ]
 }
