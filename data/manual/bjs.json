@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-21",
-      "kind": "music",
-      "note": "Red Beans & Blues",
-      "time": "21:00",
-      "title": "Washboard Chaz, Jonathan Freilich",
-      "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "music",
-      "time": "21:00",
-      "title": "Leonie Evans & Friends",
-      "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "music",
-      "time": null,
-      "title": "Malevitus, Kelpiez",
-      "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
-    },
-    {
       "date": "2026-12-27",
       "kind": "music",
       "time": "21:30",
@@ -31,11 +9,12 @@
     },
     {
       "date": "2026-12-28",
+      "end": "00:30",
       "kind": "music",
       "note": "Red Beans & Blues",
-      "time": "21:00",
+      "time": "21:30",
       "title": "The Rump Shakers",
-      "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
+      "url": "https://www.instagram.com/p/DhbAhhuGqpp/"
     },
     {
       "date": "2026-12-30",
@@ -62,7 +41,7 @@
       "url": "https://www.instagram.com/p/DgiQ0wxhe_J/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhM7X3gp3dm/",
-  "updated": "2026-12-21",
+  "from": "https://www.instagram.com/p/DhbAhhuGqpp/",
+  "updated": "2026-12-27",
   "venue": "bjs"
 }

@@ -1,36 +1,19 @@
 {
   "events": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-27",
       "kind": "music",
-      "note": "Tuesday night jam; no cover",
-      "time": "19:00",
-      "title": "Super-Most-Fantastic-Blues-N-Such-Jam",
-      "url": "https://www.instagram.com/p/DhNvs-nmi09/"
+      "note": "Sunday in the Red Zone; live reggae and open jam, no cover",
+      "time": "12:00",
+      "title": "Preach & Righteous Wrong Reggae Band",
+      "url": "https://www.instagram.com/p/DhdTrIPDJzp/"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-30",
       "kind": "music",
-      "note": "No cover",
-      "time": "19:30",
-      "title": "Jam-ilton",
-      "url": "https://www.instagram.com/p/DhNvs-nmi09/"
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "music",
-      "note": "No cover",
-      "time": "20:00",
-      "title": "John Lisi & Delta Funk",
-      "url": "https://www.instagram.com/p/DhNvs-nmi09/"
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "music",
-      "note": "Christmas Day holiday show",
-      "time": "22:00",
-      "title": "Ado Soul & The Tribe",
-      "url": "https://www.instagram.com/reel/DhA2FurBkzc/"
+      "time": "21:30",
+      "title": "The Rumpshakers, Sierra Green",
+      "url": "https://www.instagram.com/p/DhbAhhuGqpp/"
     },
     {
       "date": "2026-12-31",
@@ -38,8 +21,8 @@
       "kind": "music",
       "note": "New Year's Eve",
       "time": "18:30",
-      "title": "2nd Lion",
-      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+      "title": "2nd Lion Reggae",
+      "url": "https://www.instagram.com/p/Dha2EJJn5mX/"
     },
     {
       "date": "2026-12-31",
@@ -47,7 +30,7 @@
       "note": "New Year's Eve",
       "time": "22:00",
       "title": "Funk Box",
-      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+      "url": "https://www.instagram.com/p/Dha2EJJn5mX/"
     },
     {
       "date": "2027-01-01",
@@ -55,10 +38,10 @@
       "note": "New Year's Eve after-party",
       "time": "00:30",
       "title": "Ado Soul & The Tribe",
-      "url": "https://www.instagram.com/p/DhBPT4nGpMr/"
+      "url": "https://www.instagram.com/p/Dha2EJJn5mX/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhNvs-nmi09/",
-  "updated": "2026-12-21",
+  "from": "https://www.instagram.com/p/DhdTrIPDJzp/",
+  "updated": "2026-12-27",
   "venue": "cafe-negril"
 }
