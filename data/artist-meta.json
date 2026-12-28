@@ -53,8 +53,8 @@
     "imageSmall": "https://i.scdn.co/image/ab6761610000f17814227008ba810b88d17d6566"
   },
   "big-joe-kennedy": {
-    "image": "https://i.scdn.co/image/ab67616d0000b2739f441045d74e639adbba246f",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e029f441045d74e639adbba246f"
+    "image": "https://i.scdn.co/image/ab67616d0000b273aadf1c1745b52c96a3d93bab",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02aadf1c1745b52c96a3d93bab"
   },
   "big-sams-funky-nation": {
     "image": "https://i.scdn.co/image/ab6761610000e5eb12e8ec200e7b3a2749a32be9",
@@ -75,8 +75,8 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb830745c7b90cace9c0d6c1e1",
     "imageSmall": "https://i.scdn.co/image/ab6761610000f178830745c7b90cace9c0d6c1e1",
     "spotifyGenres": [
-      "dubstep",
       "riddim",
+      "dubstep",
       "bass music",
       "edm"
     ]
@@ -97,6 +97,12 @@
     "imageSmall": "https://i.scdn.co/image/ab67616d00001e020a76273af6a7cba9a54142cd",
     "musicbrainzGenres": [
       "jazz"
+    ]
+  },
+  "chris-thomas-king": {
+    "musicbrainzGenres": [
+      "country blues",
+      "blues"
     ]
   },
   "cristina-kaminis": {
@@ -269,8 +275,8 @@
     ]
   },
   "jumbo-shrimp-jazz-band": {
-    "image": "https://i.scdn.co/image/ab67616d0000b2738ebdd1a8b0c353cc83723f29",
-    "imageSmall": "https://i.scdn.co/image/ab67616d00001e028ebdd1a8b0c353cc83723f29",
+    "image": "https://i.scdn.co/image/ab67616d0000b273d0a863b6545824d1fcde958e",
+    "imageSmall": "https://i.scdn.co/image/ab67616d00001e02d0a863b6545824d1fcde958e",
     "spotifyGenres": [
       "cajun"
     ]
