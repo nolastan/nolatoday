@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "02278c14e577",
-      "title": "Fist Full of Flannel",
-      "start": "2026-12-27T19:30:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/fist-full-of-flannel-12-27-26"
-    },
-    {
       "id": "ad4130587d71",
       "title": "Bucktown Allstars",
       "start": "2026-12-30T20:30:00-06:00",

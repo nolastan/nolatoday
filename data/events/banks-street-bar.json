@@ -2,13 +2,6 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "2f1656d90a02",
-      "title": "The Go-Cups",
-      "start": "2026-12-27T18:00:00-06:00",
-      "end": "2026-12-27T22:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/the-go-cups"
-    },
-    {
       "id": "0f6c04fad9ab",
       "title": "Bimbo-Oke",
       "start": "2026-12-31T20:00:00-06:00",

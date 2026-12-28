@@ -2,12 +2,6 @@
   "venue": "bar-redux",
   "events": [
     {
-      "id": "01c0c3a2d0f2",
-      "title": "DJ Mange",
-      "start": "2026-12-26T21:00:00-06:00",
-      "url": "https://www.instagram.com/p/DhROKuDoU0X/"
-    },
-    {
       "id": "584bbdab0357",
       "title": "Scylvia, Count Whorlok, Solo-X",
       "start": "2026-12-31T21:00:00-06:00",

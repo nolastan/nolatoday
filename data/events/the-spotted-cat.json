@@ -2,16 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "d56a60690543",
-      "title": "Jacky Blaire & The Hot Biscuits",
-      "start": "2026-12-27T14:00:00-06:00"
-    },
-    {
-      "id": "cd1b55559769",
-      "title": "Treme Brass Band",
-      "start": "2026-12-27T18:00:00-06:00"
-    },
-    {
       "id": "8b0141b7ec66",
       "title": "Pat Casey & The New Sound",
       "start": "2026-12-27T21:00:00-06:00"
@@ -25,6 +15,11 @@
       "id": "5cb755e12ec1",
       "title": "Dominick Grillo & The Frenchmen Street All-Stars",
       "start": "2026-12-28T18:00:00-06:00"
+    },
+    {
+      "id": "bc97a0fbc3a7",
+      "title": "Steve Lands",
+      "start": "2026-12-28T21:30:00-06:00"
     },
     {
       "id": "cc9824a4a52f",
@@ -121,6 +116,11 @@
       "id": "885bbbede6ac",
       "title": "Dominick Grillo & The Frenchmen Street All-Stars",
       "start": "2027-01-04T18:00:00-06:00"
+    },
+    {
+      "id": "cf77bc0ac891",
+      "title": "Steve Lands",
+      "start": "2027-01-04T21:30:00-06:00"
     },
     {
       "id": "09d32acf8955",

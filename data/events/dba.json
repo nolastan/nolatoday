@@ -2,11 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "703a42b7a865",
-      "title": "Paradise Jazz Band",
-      "start": "2026-12-27T18:00:00-06:00"
-    },
-    {
       "id": "f563ee81ee7f",
       "title": "The Jump Hounds",
       "start": "2026-12-27T21:30:00-06:00"
@@ -111,6 +106,11 @@
       "start": "2027-01-04T21:30:00-06:00"
     },
     {
+      "id": "95dbf03a8883",
+      "title": "Bras Band Brass Band",
+      "start": "2027-01-05T21:00:00-06:00"
+    },
+    {
       "id": "e11cd80027a6",
       "title": "Jenavieve & The Winding Boys",
       "start": "2027-01-06T18:00:00-06:00"
@@ -169,6 +169,11 @@
       "id": "62dea729a265",
       "title": "Corey Henry & the Treme Funktet : Red Beans & Ricely Yours",
       "start": "2027-01-11T21:30:00-06:00"
+    },
+    {
+      "id": "47bf91379a7a",
+      "title": "Bras Band Brass Band",
+      "start": "2027-01-12T21:00:00-06:00"
     },
     {
       "id": "484cdc170883",
@@ -231,6 +236,11 @@
       "start": "2027-01-18T21:30:00-06:00"
     },
     {
+      "id": "c46ccd21e348",
+      "title": "Bras Band Brass Band",
+      "start": "2027-01-19T21:00:00-06:00"
+    },
+    {
       "id": "2a3f8346c919",
       "title": "Jenavieve & The Winding Boys",
       "start": "2027-01-20T18:00:00-06:00"
@@ -286,6 +296,11 @@
       "start": "2027-01-25T21:30:00-06:00"
     },
     {
+      "id": "1e262e97ae97",
+      "title": "Bras Band Brass Band",
+      "start": "2027-01-26T21:00:00-06:00"
+    },
+    {
       "id": "33ebdb4a7b34",
       "title": "Jenavieve & The Winding Boys",
       "start": "2027-01-27T18:00:00-06:00"
@@ -324,6 +339,11 @@
       "id": "3f47c6d2d010",
       "title": "The Jump Hounds",
       "start": "2027-01-31T21:30:00-06:00"
+    },
+    {
+      "id": "6ff20a767485",
+      "title": "Bras Band Brass Band",
+      "start": "2027-02-02T21:00:00-06:00"
     },
     {
       "id": "50e8ddaf0788",
