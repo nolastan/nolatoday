@@ -2,11 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "f563ee81ee7f",
-      "title": "The Jump Hounds",
-      "start": "2026-12-27T21:30:00-06:00"
-    },
-    {
       "id": "ecc66d99751b",
       "title": "Secret Six Jazz Band",
       "start": "2026-12-28T18:00:00-06:00"
@@ -394,6 +389,11 @@
       "id": "658734872779",
       "title": "Tuba Skinny",
       "start": "2027-03-20T18:00:00-05:00"
+    },
+    {
+      "id": "6b5e128eff58",
+      "title": "Tuba Skinny",
+      "start": "2027-03-27T18:00:00-05:00"
     }
   ]
 }

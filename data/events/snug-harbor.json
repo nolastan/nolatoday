@@ -38,6 +38,12 @@
       "url": "https://www.jambase.com/show/davell-crawford-snug-harbor-20261231-2"
     },
     {
+      "id": "dea21fc90a4c",
+      "title": "Paul Sanchez",
+      "start": "2027-01-02T16:00:00-06:00",
+      "url": "https://www.jambase.com/show/paul-sanchez-snug-harbor-20270102"
+    },
+    {
       "id": "a3f06a21bc47",
       "title": "Charmaine Neville Band",
       "start": "2027-01-04T19:00:00-06:00",
@@ -72,6 +78,18 @@
       "title": "Charmaine Neville Band",
       "start": "2027-01-11T21:00:00-06:00",
       "url": "https://www.jambase.com/show/charmaine-neville-band-snug-harbor-20270111-2"
+    },
+    {
+      "id": "b12083dee3f1",
+      "title": "Tom McDermott",
+      "start": "2027-01-12T19:00:00-06:00",
+      "url": "https://www.jambase.com/show/tom-mcdermott-snug-harbor-20270112"
+    },
+    {
+      "id": "f4127b8e131d",
+      "title": "Tom McDermott",
+      "start": "2027-01-12T21:00:00-06:00",
+      "url": "https://www.jambase.com/show/tom-mcdermott-snug-harbor-20270112-2"
     },
     {
       "id": "98c54a60256b",
@@ -156,6 +174,18 @@
       "title": "Delfeayo Marsalis & the Uptown Jazz Orchestra",
       "start": "2027-01-27T21:00:00-06:00",
       "url": "https://www.jambase.com/show/delfeayo-marsalis-the-uptown-jazz-orchestra-snug-harbor-20270127-2"
+    },
+    {
+      "id": "d2606b18e58c",
+      "title": "Big Sam Williams",
+      "start": "2027-01-28T19:00:00-06:00",
+      "url": "https://www.jambase.com/show/big-sam-williams-snug-harbor-20270128"
+    },
+    {
+      "id": "790b8879b68f",
+      "title": "Big Sam Williams",
+      "start": "2027-01-28T21:00:00-06:00",
+      "url": "https://www.jambase.com/show/big-sam-williams-snug-harbor-20270128-2"
     }
   ]
 }
