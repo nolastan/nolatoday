@@ -1,10 +1,29 @@
 {
-  "slug": "berties-intergalactic-diner",
-  "name": "Bertie's Intergalactic Diner",
-  "icon": "dish",
-  "type": "Pop-up",
   "description": "Kitchen inside Carrollton Station with fixed weekly hours and late-night musubi.",
-  "from": "https://www.instagram.com/p/DgihTSZGNsF/",
-  "updated": "2026-12-05",
-  "events": []
+  "events": [
+    {
+      "basis": "Dec 28 post: open through Wednesday, closed first week of January",
+      "confirmedOn": "2026-12-28",
+      "date": "2026-12-29",
+      "note": "Dinner service; closed first week of January",
+      "place": "carrollton-station",
+      "time": null,
+      "url": "https://www.instagram.com/p/DhgVG40vo_B/"
+    },
+    {
+      "basis": "Dec 28 post: open through Wednesday, closed first week of January",
+      "confirmedOn": "2026-12-28",
+      "date": "2026-12-30",
+      "note": "Dinner service; closed first week of January",
+      "place": "carrollton-station",
+      "time": null,
+      "url": "https://www.instagram.com/p/DhgVG40vo_B/"
+    }
+  ],
+  "from": "https://www.instagram.com/p/DhgVG40vo_B/",
+  "icon": "dish",
+  "name": "Bertie's Intergalactic Diner",
+  "slug": "berties-intergalactic-diner",
+  "type": "Pop-up",
+  "updated": "2026-12-29"
 }

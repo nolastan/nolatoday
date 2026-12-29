@@ -1,25 +1,6 @@
 {
   "events": [
     {
-      "date": "2026-12-24",
-      "doors": "20:30",
-      "kind": "music",
-      "note": "Clownmas; Christmas Eve",
-      "price": "No cover",
-      "time": "21:00",
-      "title": "Badger, Foot E. the Clown, Hot Tuba Guy, Sharkey, Pasha Avery, Stumps Da Clown",
-      "url": "https://www.instagram.com/p/DhT5ohcoH2i/"
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "music",
-      "note": "Box O' Punk",
-      "price": "No cover",
-      "time": "21:00",
-      "title": "DJ Mange",
-      "url": "https://www.instagram.com/p/DhROKuDoU0X/"
-    },
-    {
       "date": "2026-12-31",
       "kind": "music",
       "note": "Eldritch Dark Eighties; New Year's Eve",
@@ -27,9 +8,17 @@
       "time": "21:00",
       "title": "Scylvia, Count Whorlok, Solo-X",
       "url": "https://www.instagram.com/p/DhROWf1ITPc/"
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "music",
+      "note": "Residency kickoff; New Year's Day",
+      "time": null,
+      "title": "Hobo Gadget Junk Band",
+      "url": "https://www.instagram.com/p/Dhg8lneorB_/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhT5ohcoH2i/",
-  "updated": "2026-12-24",
+  "from": "https://www.instagram.com/p/Dhg8lneorB_/",
+  "updated": "2026-12-29",
   "venue": "bar-redux"
 }

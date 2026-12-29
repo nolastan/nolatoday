@@ -1,40 +1,23 @@
 {
   "events": [
     {
-      "date": "2026-12-24",
-      "kind": "dj",
-      "note": "The next to last Xmas Party",
-      "price": "$8 presale",
-      "time": "22:30",
-      "title": "NOTSCAREDTOCRY, Jake Ryan, Marco Alexander",
-      "url": "https://www.instagram.com/p/Dg8Yc0JEkce/"
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "dj",
-      "note": "Christmas night; last Toxic Therapy of 2026",
-      "time": "23:00",
-      "title": "Toxic Therapy",
-      "url": "https://www.instagram.com/p/DhOznj0owFN/"
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "dj",
-      "note": "Vicktrola birthday",
-      "time": null,
-      "title": "Set De Flo",
-      "url": "https://www.instagram.com/p/Dgq1woZJjke/"
-    },
-    {
       "date": "2026-12-31",
       "kind": "music",
       "note": "EVE; secret late night performance",
       "time": "22:00",
       "title": "Female Trouble, Father Figure",
       "url": "https://www.instagram.com/p/DgxwEGkIJZE/"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "music",
+      "note": "United Planet; Life After Rave presents",
+      "time": "23:00",
+      "title": "United Planet",
+      "url": "https://www.instagram.com/p/DhgOBCoGpkx/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhO7JOWoZOO/",
-  "updated": "2026-12-22",
+  "from": "https://www.instagram.com/p/DhgOBCoGpkx/",
+  "updated": "2026-12-29",
   "venue": "poor-boys-bar"
 }
