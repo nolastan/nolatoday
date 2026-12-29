@@ -20,6 +20,12 @@
       "end": "2026-12-31T23:00:00-06:00"
     },
     {
+      "id": "c5c94b4eaf0d",
+      "title": "80s night",
+      "start": "2026-12-31T21:00:00-06:00",
+      "end": "2027-01-01T00:00:00-06:00"
+    },
+    {
       "id": "3aa12b8fd8a5",
       "title": "The Beat Exchange - New Orleans Beat Scene - Hosted by Wino Willy",
       "start": "2027-01-01T20:00:00-06:00",
@@ -38,16 +44,10 @@
       "end": "2027-01-04T22:00:00-06:00"
     },
     {
-      "id": "5711aa8c52be",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-01-05T20:00:00-06:00",
-      "end": "2027-01-05T23:00:00-06:00"
-    },
-    {
-      "id": "d4f5fc5d1fc8",
+      "id": "57aac6633daf",
       "title": "80s night",
-      "start": "2027-01-07T20:00:00-06:00",
-      "end": "2027-01-07T23:00:00-06:00"
+      "start": "2027-01-07T21:00:00-06:00",
+      "end": "2027-01-08T00:00:00-06:00"
     },
     {
       "id": "2b8f32e5756a",
@@ -68,22 +68,16 @@
       "end": "2027-01-11T22:00:00-06:00"
     },
     {
-      "id": "d4b5cb5cd6ea",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-01-12T20:00:00-06:00",
-      "end": "2027-01-12T23:00:00-06:00"
-    },
-    {
       "id": "0537440bc45b",
       "title": "If Only Wednesdays",
       "start": "2027-01-13T21:00:00-06:00",
       "end": "2027-01-14T00:00:00-06:00"
     },
     {
-      "id": "e392918c857a",
+      "id": "6ffd99603b7b",
       "title": "80s night",
-      "start": "2027-01-14T20:00:00-06:00",
-      "end": "2027-01-14T23:00:00-06:00"
+      "start": "2027-01-14T21:00:00-06:00",
+      "end": "2027-01-15T00:00:00-06:00"
     },
     {
       "id": "56d6468f1a9e",
@@ -104,16 +98,16 @@
       "end": "2027-01-18T22:00:00-06:00"
     },
     {
-      "id": "ecb0444d3169",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-01-19T20:00:00-06:00",
-      "end": "2027-01-19T23:00:00-06:00"
+      "id": "3bb2cc0b5392",
+      "title": "The Anything Goes Makers Market Carnival Edition",
+      "start": "2027-01-20T18:00:00-06:00",
+      "end": "2027-01-20T22:00:00-06:00"
     },
     {
-      "id": "8a8756f9f61d",
+      "id": "e58ef7438bc3",
       "title": "80s night",
-      "start": "2027-01-21T20:00:00-06:00",
-      "end": "2027-01-21T23:00:00-06:00"
+      "start": "2027-01-21T21:00:00-06:00",
+      "end": "2027-01-22T00:00:00-06:00"
     },
     {
       "id": "d9489ea9ff2a",
@@ -134,22 +128,16 @@
       "end": "2027-01-25T22:00:00-06:00"
     },
     {
-      "id": "0f7b6e22d21b",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-01-26T20:00:00-06:00",
-      "end": "2027-01-26T23:00:00-06:00"
-    },
-    {
       "id": "14996e5e6ceb",
       "title": "If Only Wednesdays",
       "start": "2027-01-27T21:00:00-06:00",
       "end": "2027-01-28T00:00:00-06:00"
     },
     {
-      "id": "fa854eb33760",
+      "id": "d32fa104acb2",
       "title": "80s night",
-      "start": "2027-01-28T20:00:00-06:00",
-      "end": "2027-01-28T23:00:00-06:00"
+      "start": "2027-01-28T21:00:00-06:00",
+      "end": "2027-01-29T00:00:00-06:00"
     },
     {
       "id": "98a9b367c50f",
@@ -164,40 +152,22 @@
       "end": "2027-02-01T22:00:00-06:00"
     },
     {
-      "id": "adf69032534c",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-02-02T20:00:00-06:00",
-      "end": "2027-02-02T23:00:00-06:00"
-    },
-    {
       "id": "614177baf8ce",
       "title": "If Only Wednesdays",
       "start": "2027-02-03T21:00:00-06:00",
       "end": "2027-02-04T00:00:00-06:00"
     },
     {
-      "id": "933a4f823b50",
+      "id": "1f4e95ea129d",
       "title": "80s night",
-      "start": "2027-02-04T20:00:00-06:00",
-      "end": "2027-02-04T23:00:00-06:00"
+      "start": "2027-02-04T21:00:00-06:00",
+      "end": "2027-02-05T00:00:00-06:00"
     },
     {
-      "id": "f69694fbe5df",
-      "title": "Locals Night: Community Old Time Jam - Free Red beans and Rice + Drink Specials",
-      "start": "2027-02-08T19:00:00-06:00",
-      "end": "2027-02-08T22:00:00-06:00"
-    },
-    {
-      "id": "1abfc7a92667",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-02-09T20:00:00-06:00",
-      "end": "2027-02-09T23:00:00-06:00"
-    },
-    {
-      "id": "8b618d4b2b7b",
+      "id": "fb3a6e987883",
       "title": "80s night",
-      "start": "2027-02-11T20:00:00-06:00",
-      "end": "2027-02-11T23:00:00-06:00"
+      "start": "2027-02-11T21:00:00-06:00",
+      "end": "2027-02-12T00:00:00-06:00"
     },
     {
       "id": "a883832da872",
@@ -206,22 +176,16 @@
       "end": "2027-02-15T22:00:00-06:00"
     },
     {
-      "id": "2add20d28af0",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-02-16T20:00:00-06:00",
-      "end": "2027-02-16T23:00:00-06:00"
-    },
-    {
       "id": "68ea32815962",
       "title": "If Only Wednesdays",
       "start": "2027-02-17T21:00:00-06:00",
       "end": "2027-02-18T00:00:00-06:00"
     },
     {
-      "id": "99f901b83773",
+      "id": "ad5a90db4355",
       "title": "80s night",
-      "start": "2027-02-18T20:00:00-06:00",
-      "end": "2027-02-18T23:00:00-06:00"
+      "start": "2027-02-18T21:00:00-06:00",
+      "end": "2027-02-19T00:00:00-06:00"
     },
     {
       "id": "1d9568c0a122",
@@ -230,16 +194,10 @@
       "end": "2027-02-22T22:00:00-06:00"
     },
     {
-      "id": "e02f1e08ec25",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-02-23T20:00:00-06:00",
-      "end": "2027-02-23T23:00:00-06:00"
-    },
-    {
-      "id": "e8e30626eae5",
+      "id": "7beab4e69be3",
       "title": "80s night",
-      "start": "2027-02-25T20:00:00-06:00",
-      "end": "2027-02-25T23:00:00-06:00"
+      "start": "2027-02-25T21:00:00-06:00",
+      "end": "2027-02-26T00:00:00-06:00"
     },
     {
       "id": "ee2558e9e22c",
@@ -248,22 +206,16 @@
       "end": "2027-03-01T22:00:00-06:00"
     },
     {
-      "id": "29b53e1a1328",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-03-02T20:00:00-06:00",
-      "end": "2027-03-02T23:00:00-06:00"
-    },
-    {
       "id": "9f1963987eb3",
       "title": "If Only Wednesdays",
       "start": "2027-03-03T21:00:00-06:00",
       "end": "2027-03-04T00:00:00-06:00"
     },
     {
-      "id": "16c768157f3d",
+      "id": "1f33fc806cd1",
       "title": "80s night",
-      "start": "2027-03-04T20:00:00-06:00",
-      "end": "2027-03-04T23:00:00-06:00"
+      "start": "2027-03-04T21:00:00-06:00",
+      "end": "2027-03-05T00:00:00-06:00"
     },
     {
       "id": "d50805d3265f",
@@ -272,16 +224,10 @@
       "end": "2027-03-08T22:00:00-06:00"
     },
     {
-      "id": "597535ae9ea6",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-03-09T20:00:00-06:00",
-      "end": "2027-03-09T23:00:00-06:00"
-    },
-    {
-      "id": "f81c4788652e",
+      "id": "4c78a348400c",
       "title": "80s night",
-      "start": "2027-03-11T20:00:00-06:00",
-      "end": "2027-03-11T23:00:00-06:00"
+      "start": "2027-03-11T21:00:00-06:00",
+      "end": "2027-03-12T00:00:00-06:00"
     },
     {
       "id": "1dd862af6cc8",
@@ -290,22 +236,16 @@
       "end": "2027-03-15T22:00:00-05:00"
     },
     {
-      "id": "7ab0a934ae14",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-03-16T20:00:00-05:00",
-      "end": "2027-03-16T23:00:00-05:00"
-    },
-    {
       "id": "ab0ae9f77b2e",
       "title": "If Only Wednesdays",
       "start": "2027-03-17T21:00:00-05:00",
       "end": "2027-03-18T00:00:00-05:00"
     },
     {
-      "id": "52d74380ba72",
+      "id": "03f3d875168f",
       "title": "80s night",
-      "start": "2027-03-18T20:00:00-05:00",
-      "end": "2027-03-18T23:00:00-05:00"
+      "start": "2027-03-18T21:00:00-05:00",
+      "end": "2027-03-19T00:00:00-05:00"
     },
     {
       "id": "6714028ffdac",
@@ -314,16 +254,10 @@
       "end": "2027-03-22T22:00:00-05:00"
     },
     {
-      "id": "55a180cd0bfe",
-      "title": "Taco Tuesday - Duet Tuesday Karaoke with Special Guest DJ She Ra",
-      "start": "2027-03-23T20:00:00-05:00",
-      "end": "2027-03-23T23:00:00-05:00"
-    },
-    {
-      "id": "935f9160934a",
+      "id": "7db406a8af38",
       "title": "80s night",
-      "start": "2027-03-25T20:00:00-05:00",
-      "end": "2027-03-25T23:00:00-05:00"
+      "start": "2027-03-25T21:00:00-05:00",
+      "end": "2027-03-26T00:00:00-05:00"
     }
   ]
 }

@@ -1,4 +1,77 @@
 {
   "venue": "howlin-wolf",
-  "events": []
+  "events": [
+    {
+      "id": "9dba3abea32f",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-01-03T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270103"
+    },
+    {
+      "id": "511d2ac9fc4f",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-01-10T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270110"
+    },
+    {
+      "id": "e4628664f096",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-01-17T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270117"
+    },
+    {
+      "id": "fbf99e21c570",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-01-24T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270124"
+    },
+    {
+      "id": "8d6d82efe060",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-01-31T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270131"
+    },
+    {
+      "id": "b205ec532219",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-02-07T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270207"
+    },
+    {
+      "id": "64454ab4d36a",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-02-14T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270214"
+    },
+    {
+      "id": "787b7868fd42",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-02-21T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270221"
+    },
+    {
+      "id": "c519461f946a",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-02-28T22:30:00-06:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270228"
+    },
+    {
+      "id": "06de18cf731f",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-03-14T22:30:00-05:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270314"
+    },
+    {
+      "id": "fe3388cd430a",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-03-21T22:30:00-05:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270321"
+    },
+    {
+      "id": "31b9472a9359",
+      "title": "Hot 8 Brass Band",
+      "start": "2027-03-28T22:30:00-05:00",
+      "url": "https://www.jambase.com/show/hot-8-brass-band-howlin-wolf-20270328"
+    }
+  ]
 }

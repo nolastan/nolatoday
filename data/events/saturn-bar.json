@@ -121,6 +121,13 @@
       "url": "https://dice.fm/event/6b18376eef0b950001b81e28"
     },
     {
+      "id": "ac42fd1ddc79",
+      "title": "Bones of Life w/ Fantasy Non Fiction & Tashi Delay",
+      "start": "2027-01-17T21:00:00-06:00",
+      "end": "2027-01-18T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b33f26e75bbb400012b385c"
+    },
+    {
       "id": "03d15dff42b4",
       "title": "Piano Night w BC Coogan",
       "start": "2027-01-18T20:30:00-06:00",
@@ -203,13 +210,6 @@
       "start": "2027-02-06T19:00:00-06:00",
       "end": "2027-02-06T21:00:00-06:00",
       "url": "https://dice.fm/event/6b2aa01aafc36400019b13dc"
-    },
-    {
-      "id": "1a12b801c173",
-      "title": "Piano Night w BC Coogan",
-      "start": "2027-02-08T20:30:00-06:00",
-      "end": "2027-02-09T00:30:00-06:00",
-      "url": "https://dice.fm/event/6b2d8094d87d8600011bafaa"
     }
   ]
 }
