@@ -2,12 +2,6 @@
   "venue": "carrollton-station",
   "events": [
     {
-      "id": "f9d52758c179",
-      "title": "Biscuits N' Jam",
-      "start": "2026-12-28T22:00:00-06:00",
-      "url": "https://www.instagram.com/p/DgasMyUjqWC/"
-    },
-    {
       "id": "5cc73c770929",
       "title": "Uptown Hoedown: NOLA Allstar Bluegrass Jam",
       "start": "2027-01-01T21:00:00-06:00",
@@ -18,6 +12,12 @@
       "title": "Big Red",
       "start": "2027-01-08T21:00:00-06:00",
       "url": "https://www.instagram.com/p/Dg8AjttkfBv/"
+    },
+    {
+      "id": "e73fdc9b11db",
+      "title": "Dana Ives, Petits Choux, Personality Hire",
+      "start": "2027-01-09T21:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhV5ff3nsUV/"
     }
   ]
 }
