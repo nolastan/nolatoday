@@ -2,11 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "c1ac17b42ee3",
-      "title": "Smoking Time Jazz Club",
-      "start": "2026-12-29T21:30:00-06:00"
-    },
-    {
       "id": "8c065d60178e",
       "title": "Chris Christy Band",
       "start": "2026-12-30T14:00:00-06:00"
@@ -731,6 +726,11 @@
       "id": "6af7ae01c35f",
       "title": "James Martin Band",
       "start": "2027-03-27T22:00:00-05:00"
+    },
+    {
+      "id": "5a6166944005",
+      "title": "Aurora Nealand & the Inquiry Quintet",
+      "start": "2027-03-29T21:30:00-05:00"
     }
   ]
 }
