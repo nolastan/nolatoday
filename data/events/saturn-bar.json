@@ -2,13 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "477ebbf19b61",
-      "title": "Helen Gillet Trio with Doug Garrison & Rex Gregory",
-      "start": "2026-12-29T21:00:00-06:00",
-      "end": "2026-12-30T01:00:00-06:00",
-      "url": "https://dice.fm/event/6b12fc1d4af55c0001a01ff8"
-    },
-    {
       "id": "094bdcdf8c0c",
       "title": "Alex McMurray",
       "start": "2026-12-30T19:00:00-06:00",
@@ -210,6 +203,13 @@
       "start": "2027-02-06T19:00:00-06:00",
       "end": "2027-02-06T21:00:00-06:00",
       "url": "https://dice.fm/event/6b2aa01aafc36400019b13dc"
+    },
+    {
+      "id": "1a12b801c173",
+      "title": "Piano Night w BC Coogan",
+      "start": "2027-02-08T20:30:00-06:00",
+      "end": "2027-02-09T00:30:00-06:00",
+      "url": "https://dice.fm/event/6b2d8094d87d8600011bafaa"
     }
   ]
 }

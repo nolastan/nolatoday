@@ -2,13 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "7019fed7c625",
-      "title": "Very Good Tuesday Ft. Alex Wasily, Eli Cherry, Aurelien Barnes, Ari Teitel, Keneniah Turner, & Victor Campbell",
-      "start": "2026-12-29T20:30:00-06:00",
-      "end": "2026-12-30T00:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/very-good-tuesday-ft-alex-wasily-eli-cherry-aurelien-barnes-ari-teitel-keneniah-turner-victor-campbell"
-    },
-    {
       "id": "4b0c2db99ff8",
       "title": "Third Moon",
       "start": "2026-12-30T19:00:00-06:00",
@@ -42,6 +35,13 @@
       "start": "2027-01-01T19:00:00-06:00",
       "end": "2027-01-01T20:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/leaf-closed-36"
+    },
+    {
+      "id": "2a89ce6eef42",
+      "title": "Bullseye Brass Band",
+      "start": "2027-01-02T20:00:00-06:00",
+      "end": "2027-01-02T22:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/bullseye-brass-band-1"
     }
   ]
 }

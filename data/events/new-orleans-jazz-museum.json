@@ -58,8 +58,8 @@
       "url": "https://nolajazzmuseum.org/events/2027/1/8/rudiment-application-camp-cfrbk-jtl6s"
     },
     {
-      "id": "32b701df4e71",
-      "title": "Balcony Show sponsored by the Positive Vibrations Foundation",
+      "id": "ba1e93eba677",
+      "title": "Balcony Show sponsored by the Positive Vibrations Foundation presents Chris Cotton, Stooges Brass Band, and Black Masking Indians",
       "start": "2027-01-12T17:00:00-06:00",
       "end": "2027-01-12T18:00:00-06:00",
       "url": "https://nolajazzmuseum.org/events/2026/12/15/carl-leblance-holiday-show-7ahjf-zk6sc-bx8lt-nk895"
@@ -224,6 +224,13 @@
       "start": "2027-03-17T18:00:00-05:00",
       "end": "2027-03-17T20:00:00-05:00",
       "url": "https://nolajazzmuseum.org/events/2027/3/17/friends-of-the-cabildo-film-series-present-big-charity"
+    },
+    {
+      "id": "b43277ba4e26",
+      "title": "Friends of the Cabildo Concert Series Present Kyle Roussel",
+      "start": "2027-03-25T19:00:00-05:00",
+      "end": "2027-03-25T21:00:00-05:00",
+      "url": "https://nolajazzmuseum.org/events/2027/3/25/friends-of-the-cabildo-concert-series-presents-kyle-roussel"
     }
   ]
 }

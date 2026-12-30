@@ -1,11 +1,4 @@
 {
   "venue": "bamboulas",
-  "events": [
-    {
-      "id": "401fb4cd5217",
-      "title": "ted hefko & the thousandaires",
-      "start": "2026-12-28T21:00:00-06:00",
-      "end": "2026-12-29T00:00:00-06:00"
-    }
-  ]
+  "events": []
 }
