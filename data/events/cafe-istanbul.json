@@ -2,13 +2,6 @@
   "venue": "cafe-istanbul",
   "events": [
     {
-      "id": "59983eedb515",
-      "title": "Poets on Poets",
-      "start": "2026-12-30T22:00:00-06:00",
-      "end": "2026-12-30T23:59:00-06:00",
-      "url": "https://www.cafeistanbulnola.com/upcoming-events/xmhwn7pdkljjjhd26t2zm9seb762hk"
-    },
-    {
       "id": "6bf501a933ab",
       "title": "Something To Do Sundays",
       "start": "2026-12-31T22:00:00-06:00",

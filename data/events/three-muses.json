@@ -2,13 +2,6 @@
   "venue": "three-muses",
   "events": [
     {
-      "id": "ab944aeafff4",
-      "title": "Anna Moss",
-      "start": "2026-12-30T20:00:00-06:00",
-      "end": "2026-12-30T23:30:00-06:00",
-      "url": "https://www.3musesnola.com/music/anna-moss-1"
-    },
-    {
       "id": "ccb1c20d3090",
       "title": "And Then Came Humans",
       "start": "2026-12-31T17:00:00-06:00",

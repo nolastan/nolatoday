@@ -2,12 +2,6 @@
   "venue": "the-broadside",
   "events": [
     {
-      "id": "5c1002950097",
-      "title": "Algorhythm",
-      "start": "2026-12-30T20:00:00-06:00",
-      "url": "https://www.simpletix.com/e/algorhythm-tickets-304013"
-    },
-    {
       "id": "9e0a9d0fa182",
       "title": "Marcus Machado & Friends New Years Eve Bash",
       "start": "2026-12-31T20:00:00-06:00",
@@ -80,6 +74,12 @@
       "url": "https://www.simpletix.com/e/instigation-festival-day-3-the-instigation-tickets-307423"
     },
     {
+      "id": "8ecf368380b0",
+      "title": "LOVETTFEST 2027",
+      "start": "2027-01-24T14:00:00-06:00",
+      "url": "https://www.simpletix.com/e/lovettfest-2027-tickets-307566"
+    },
+    {
       "id": "b93873481385",
       "title": "MIXMODE presents COUNTRY RAVE",
       "start": "2027-02-13T20:00:00-06:00",
@@ -90,6 +90,12 @@
       "title": "Martin Sexton - Live Wide Open Tour",
       "start": "2027-03-21T19:00:00-05:00",
       "url": "https://www.simpletix.com/e/martin-sexton-live-wide-open-tour-tickets-298720"
+    },
+    {
+      "id": "ab7ea340a3a7",
+      "title": "CAROLINE ROSE - Uncle Carol's World of Fun Tour",
+      "start": "2027-03-30T20:00:00-05:00",
+      "url": "https://www.simpletix.com/e/caroline-rose-uncle-carol-s-world-of-fun-t-tickets-298371"
     }
   ]
 }

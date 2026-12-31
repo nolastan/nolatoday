@@ -2,20 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "4968e4e1df6d",
-      "title": "Lefty Lucy's Burlesque Bingo",
-      "start": "2026-12-30T18:30:00-06:00",
-      "end": "2026-12-30T20:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/3097/1798677000000/22"
-    },
-    {
-      "id": "4243f74c3e9d",
-      "title": "The New Years Blues (burlesque)",
-      "start": "2026-12-30T21:30:00-06:00",
-      "end": "2026-12-30T23:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4646/1798687800000"
-    },
-    {
       "id": "1e0a41902013",
       "title": "NYE Kickoff with High Society Hour: An evening of live Jazz and Burlesque!",
       "start": "2026-12-31T19:00:00-06:00",
@@ -1993,6 +1979,20 @@
       "start": "2027-03-29T21:30:00-05:00",
       "end": "2027-03-29T23:30:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/2269/1806373800000"
+    },
+    {
+      "id": "8859a15fdb26",
+      "title": "Luke & Alex Duo",
+      "start": "2027-03-30T19:30:00-05:00",
+      "end": "2027-03-30T21:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4661/1806625800000"
+    },
+    {
+      "id": "6fb63758663b",
+      "title": "Trixie Minxs' ENCORE Graduate Showcase (burlesque)",
+      "start": "2027-03-30T20:00:00-05:00",
+      "end": "2027-03-30T22:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/4582/1806454800000"
     }
   ]
 }

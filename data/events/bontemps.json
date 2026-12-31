@@ -2,11 +2,6 @@
   "venue": "bontemps",
   "events": [
     {
-      "id": "2048ec5e5cc7",
-      "title": "Wednesday Late Night Funbox Karaoke",
-      "start": "2026-12-30T22:00:00-06:00"
-    },
-    {
       "id": "19e1f3b3013e",
       "title": "The Soul Rebels",
       "start": "2026-12-31T22:00:00-06:00"
@@ -20,6 +15,11 @@
       "id": "5274b4671257",
       "title": "Marc Stone",
       "start": "2027-01-02T23:00:00-06:00"
+    },
+    {
+      "id": "6451f202385d",
+      "title": "Wednesday Late Night Funbox Karaoke",
+      "start": "2027-01-06T22:00:00-06:00"
     },
     {
       "id": "35398f306f75",

@@ -1,4 +1,521 @@
 {
   "venue": "bamboulas",
-  "events": []
+  "events": [
+    {
+      "id": "7923b256db10",
+      "title": "CATIE B AND THE HAND ME DOWNS",
+      "start": "2026-12-30T21:00:00-06:00",
+      "end": "2026-12-31T00:00:00-06:00"
+    },
+    {
+      "id": "6c1a3d3da38d",
+      "title": "J.J. and the A-Ok's",
+      "start": "2026-12-31T12:00:00-06:00",
+      "end": "2026-12-31T16:00:00-06:00"
+    },
+    {
+      "id": "2e4cc8720b97",
+      "title": "WOLFE JOHNS BAND",
+      "start": "2026-12-31T16:30:00-06:00",
+      "end": "2026-12-31T20:30:00-06:00"
+    },
+    {
+      "id": "a90194b20431",
+      "title": "the NEW ORLEANS rug cutters",
+      "start": "2027-01-01T11:00:00-06:00",
+      "end": "2027-01-01T13:45:00-06:00"
+    },
+    {
+      "id": "9b5ed16774cf",
+      "title": "FELIPE ANTONIO QUARTETO",
+      "start": "2027-01-01T14:15:00-06:00",
+      "end": "2027-01-01T18:00:00-06:00"
+    },
+    {
+      "id": "da7c37424fb8",
+      "title": "LES GETREX AND CREOLE COOKIN'",
+      "start": "2027-01-01T18:30:00-06:00",
+      "end": "2027-01-01T21:30:00-06:00"
+    },
+    {
+      "id": "1df401d314c5",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2027-01-01T22:00:00-06:00",
+      "end": "2027-01-02T02:00:00-06:00"
+    },
+    {
+      "id": "822ff0761e76",
+      "title": "james mCclaskey & the rhythm band",
+      "start": "2027-01-02T13:30:00-06:00",
+      "end": "2027-01-02T18:00:00-06:00"
+    },
+    {
+      "id": "1243538a7245",
+      "title": "JOHNNY MASTRO BLUES",
+      "start": "2027-01-02T18:30:00-06:00",
+      "end": "2027-01-02T21:30:00-06:00"
+    },
+    {
+      "id": "cba1f090971f",
+      "title": "SIERRA GREEN AND THE GIANTS",
+      "start": "2027-01-02T22:00:00-06:00",
+      "end": "2027-01-03T02:00:00-06:00"
+    },
+    {
+      "id": "656143b680f6",
+      "title": "THE JAY dUFOUR bAND",
+      "start": "2027-01-03T11:00:00-06:00",
+      "end": "2027-01-03T13:00:00-06:00"
+    },
+    {
+      "id": "37b0f18d1af8",
+      "title": "lAURA Doyle Quartet",
+      "start": "2027-01-03T13:30:00-06:00",
+      "end": "2027-01-03T17:00:00-06:00"
+    },
+    {
+      "id": "250e51d95e14",
+      "title": "MIDNIGHT BRAWLERS",
+      "start": "2027-01-03T17:30:00-06:00",
+      "end": "2027-01-03T20:30:00-06:00"
+    },
+    {
+      "id": "162f67d2335b",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2027-01-03T21:00:00-06:00",
+      "end": "2027-01-04T00:00:00-06:00"
+    },
+    {
+      "id": "2bfbb93cb164",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2027-01-04T12:00:00-06:00",
+      "end": "2027-01-04T16:00:00-06:00"
+    },
+    {
+      "id": "0dbe0d6f0c85",
+      "title": "jon roniger band",
+      "start": "2027-01-04T16:30:00-06:00",
+      "end": "2027-01-04T21:30:00-06:00"
+    },
+    {
+      "id": "1406746f2b3b",
+      "title": "ted hefko & the thousandaires",
+      "start": "2027-01-04T21:00:00-06:00",
+      "end": "2027-01-05T00:00:00-06:00"
+    },
+    {
+      "id": "2091278030f9",
+      "title": "fk-rRERA mUSIC gROUP",
+      "start": "2027-01-05T12:00:00-06:00",
+      "end": "2027-01-05T16:00:00-06:00"
+    },
+    {
+      "id": "342745d8caf4",
+      "title": "GISELLE ANGUIZOLA QUARTET",
+      "start": "2027-01-05T16:30:00-06:00",
+      "end": "2027-01-05T20:30:00-06:00"
+    },
+    {
+      "id": "76c9e54e2ff1",
+      "title": "CATIE B & THE HAND ME DOWNS",
+      "start": "2027-01-05T21:00:00-06:00",
+      "end": "2027-01-06T00:00:00-06:00"
+    },
+    {
+      "id": "eb51773629e6",
+      "title": "JACKY BLAIR AND THE HOT BISCUITS",
+      "start": "2027-01-06T12:00:00-06:00",
+      "end": "2027-01-06T16:00:00-06:00"
+    },
+    {
+      "id": "ef32aae67bb8",
+      "title": "Swingin' with john saavedra",
+      "start": "2027-01-06T16:30:00-06:00",
+      "end": "2027-01-06T20:30:00-06:00"
+    },
+    {
+      "id": "1ca8d79dfc93",
+      "title": "JELLY ROLL STOMPERS",
+      "start": "2027-01-06T21:00:00-06:00",
+      "end": "2027-01-07T00:00:00-06:00"
+    },
+    {
+      "id": "c52515026502",
+      "title": "J.J. and the A-Ok's",
+      "start": "2027-01-07T12:00:00-06:00",
+      "end": "2027-01-07T16:00:00-06:00"
+    },
+    {
+      "id": "29284d17a551",
+      "title": "cristina kaminis & the mix",
+      "start": "2027-01-07T16:30:00-06:00",
+      "end": "2027-01-07T20:30:00-06:00"
+    },
+    {
+      "id": "82f9683e3b7f",
+      "title": "WOLFE JOHN'S BAND",
+      "start": "2027-01-07T21:00:00-06:00",
+      "end": "2027-01-08T00:00:00-06:00"
+    },
+    {
+      "id": "64849fcc57ab",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2027-01-08T11:00:00-06:00",
+      "end": "2027-01-08T13:45:00-06:00"
+    },
+    {
+      "id": "d81c67bced87",
+      "title": "FELIPE ANTONIO'S QUINTETO",
+      "start": "2027-01-08T14:15:00-06:00",
+      "end": "2027-01-08T18:00:00-06:00"
+    },
+    {
+      "id": "c039d7014fce",
+      "title": "LES GETREX AND CREOLE COOKIN'",
+      "start": "2027-01-08T18:30:00-06:00",
+      "end": "2027-01-08T21:30:00-06:00"
+    },
+    {
+      "id": "256fb2b735bc",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2027-01-08T22:00:00-06:00",
+      "end": "2027-01-09T02:00:00-06:00"
+    },
+    {
+      "id": "e15523d72c0b",
+      "title": "james mCclaskey & the rhythm band",
+      "start": "2027-01-09T13:30:00-06:00",
+      "end": "2027-01-09T18:00:00-06:00"
+    },
+    {
+      "id": "cf3bac7838f9",
+      "title": "JOHNNY MASTRO BLUES",
+      "start": "2027-01-09T18:30:00-06:00",
+      "end": "2027-01-09T21:30:00-06:00"
+    },
+    {
+      "id": "6bb61783d378",
+      "title": "SIERRA GREEN AND THE GIANTS",
+      "start": "2027-01-09T22:00:00-06:00",
+      "end": "2027-01-10T02:00:00-06:00"
+    },
+    {
+      "id": "8fd168aa3bd2",
+      "title": "THE JAY dUFOUR bAND",
+      "start": "2027-01-10T11:00:00-06:00",
+      "end": "2027-01-10T13:00:00-06:00"
+    },
+    {
+      "id": "5b12f92777a6",
+      "title": "lAURA Doyle Quartet",
+      "start": "2027-01-10T13:30:00-06:00",
+      "end": "2027-01-10T17:00:00-06:00"
+    },
+    {
+      "id": "8eea7fe0289a",
+      "title": "MIDNIGHT BRAWLERS",
+      "start": "2027-01-10T17:30:00-06:00",
+      "end": "2027-01-10T20:30:00-06:00"
+    },
+    {
+      "id": "71960b2cbfd0",
+      "title": "kat kiley EXPERIENCE",
+      "start": "2027-01-10T21:00:00-06:00",
+      "end": "2027-01-11T00:00:00-06:00"
+    },
+    {
+      "id": "1b6f938a23a3",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2027-01-11T12:00:00-06:00",
+      "end": "2027-01-11T16:00:00-06:00"
+    },
+    {
+      "id": "15302baa6431",
+      "title": "jon roniger band",
+      "start": "2027-01-11T16:30:00-06:00",
+      "end": "2027-01-11T21:30:00-06:00"
+    },
+    {
+      "id": "9734c2c5ea77",
+      "title": "ted hefko & the thousandaires",
+      "start": "2027-01-11T21:00:00-06:00",
+      "end": "2027-01-12T00:00:00-06:00"
+    },
+    {
+      "id": "3dc489dedb99",
+      "title": "fk-rRERA mUSIC gROUP",
+      "start": "2027-01-12T12:00:00-06:00",
+      "end": "2027-01-12T16:00:00-06:00"
+    },
+    {
+      "id": "11cdd03119b6",
+      "title": "GISELLE anguizola QUARTET",
+      "start": "2027-01-12T16:30:00-06:00",
+      "end": "2027-01-12T20:30:00-06:00"
+    },
+    {
+      "id": "23e363815613",
+      "title": "CAiTIE B & THE HAND ME DOWNS",
+      "start": "2027-01-12T21:00:00-06:00",
+      "end": "2027-01-13T00:00:00-06:00"
+    },
+    {
+      "id": "9a8dfbee9992",
+      "title": "JACKY BLAIR AND THE HOT BISCUITS",
+      "start": "2027-01-13T12:00:00-06:00",
+      "end": "2027-01-13T16:00:00-06:00"
+    },
+    {
+      "id": "0d9fc09d1b50",
+      "title": "Swingin' with john saavedra",
+      "start": "2027-01-13T16:30:00-06:00",
+      "end": "2027-01-13T20:30:00-06:00"
+    },
+    {
+      "id": "a26cbc03f7c8",
+      "title": "THE JELLY ROLL STOMPERS",
+      "start": "2027-01-13T21:00:00-06:00",
+      "end": "2027-01-14T00:00:00-06:00"
+    },
+    {
+      "id": "cdf65eb6e96d",
+      "title": "J.J. and the A-Ok's",
+      "start": "2027-01-14T12:00:00-06:00",
+      "end": "2027-01-14T16:00:00-06:00"
+    },
+    {
+      "id": "fd6856dd0fa4",
+      "title": "CRISTINA KAMINIS AND THE MIX",
+      "start": "2027-01-14T16:30:00-06:00",
+      "end": "2027-01-14T20:30:00-06:00"
+    },
+    {
+      "id": "dbb93be52646",
+      "title": "WOLFE JOHNS BAND",
+      "start": "2027-01-14T21:00:00-06:00",
+      "end": "2027-01-15T00:00:00-06:00"
+    },
+    {
+      "id": "27f71be7a653",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2027-01-15T11:00:00-06:00",
+      "end": "2027-01-15T13:45:00-06:00"
+    },
+    {
+      "id": "090ce185cfe8",
+      "title": "FELIPE ANTONIO'S QUINTETO",
+      "start": "2027-01-15T14:15:00-06:00",
+      "end": "2027-01-15T18:00:00-06:00"
+    },
+    {
+      "id": "460da37b1dad",
+      "title": "LES GETREX AND CREOLE COOKIN'",
+      "start": "2027-01-15T18:30:00-06:00",
+      "end": "2027-01-15T21:30:00-06:00"
+    },
+    {
+      "id": "3052faa87ae9",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2027-01-15T22:00:00-06:00",
+      "end": "2027-01-16T02:00:00-06:00"
+    },
+    {
+      "id": "cf4d7ee5b88b",
+      "title": "james mCclaskey & the rhythm band",
+      "start": "2027-01-16T14:15:00-06:00",
+      "end": "2027-01-16T18:00:00-06:00"
+    },
+    {
+      "id": "12227a2660c6",
+      "title": "JOHNNY MASTRO",
+      "start": "2027-01-16T18:30:00-06:00",
+      "end": "2027-01-16T21:30:00-06:00"
+    },
+    {
+      "id": "5b69c260776d",
+      "title": "SIERRA GREEN AND THE GIANTS",
+      "start": "2027-01-16T22:00:00-06:00",
+      "end": "2027-01-17T02:00:00-06:00"
+    },
+    {
+      "id": "117f06ef7869",
+      "title": "THE JAY dUFOUR bAND",
+      "start": "2027-01-17T11:00:00-06:00",
+      "end": "2027-01-17T13:00:00-06:00"
+    },
+    {
+      "id": "43cfd75a5978",
+      "title": "lAURA Doyle Quartet",
+      "start": "2027-01-17T13:30:00-06:00",
+      "end": "2027-01-17T17:00:00-06:00"
+    },
+    {
+      "id": "69c428abb4e6",
+      "title": "the midnight brawlers",
+      "start": "2027-01-17T17:30:00-06:00",
+      "end": "2027-01-17T20:30:00-06:00"
+    },
+    {
+      "id": "299e2d7921f8",
+      "title": "kat kiley EXPERIENCE",
+      "start": "2027-01-17T21:00:00-06:00",
+      "end": "2027-01-18T00:00:00-06:00"
+    },
+    {
+      "id": "886aacb3f3af",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2027-01-18T12:00:00-06:00",
+      "end": "2027-01-18T16:00:00-06:00"
+    },
+    {
+      "id": "40fa6f7de30f",
+      "title": "jon roniger band",
+      "start": "2027-01-18T16:30:00-06:00",
+      "end": "2027-01-18T21:30:00-06:00"
+    },
+    {
+      "id": "b4df34e25450",
+      "title": "ted hefko & the thousandaires",
+      "start": "2027-01-18T21:00:00-06:00",
+      "end": "2027-01-19T00:00:00-06:00"
+    },
+    {
+      "id": "6f7d59184dd8",
+      "title": "fk-rRERA mUSIC gROUP",
+      "start": "2027-01-19T12:00:00-06:00",
+      "end": "2027-01-19T16:00:00-06:00"
+    },
+    {
+      "id": "376fffff6735",
+      "title": "GISELLE anguizola QUARTET",
+      "start": "2027-01-19T16:30:00-06:00",
+      "end": "2027-01-19T20:30:00-06:00"
+    },
+    {
+      "id": "667aed0eb3b2",
+      "title": "CAiTIE B & THE HAND ME DOWNS",
+      "start": "2027-01-19T21:00:00-06:00",
+      "end": "2027-01-20T00:00:00-06:00"
+    },
+    {
+      "id": "87074e4605b9",
+      "title": "JACKY BLAIR AND THE HOT BISCUITS",
+      "start": "2027-01-20T12:00:00-06:00",
+      "end": "2027-01-20T16:00:00-06:00"
+    },
+    {
+      "id": "a216b6b5be65",
+      "title": "Swingin' with john saavedra",
+      "start": "2027-01-20T16:30:00-06:00",
+      "end": "2027-01-20T20:30:00-06:00"
+    },
+    {
+      "id": "d29bc32dbde3",
+      "title": "THE JELLY ROLL STOMPERS",
+      "start": "2027-01-20T21:00:00-06:00",
+      "end": "2027-01-21T00:00:00-06:00"
+    },
+    {
+      "id": "6f8348590a1f",
+      "title": "J.J. and the A-Ok's",
+      "start": "2027-01-21T12:00:00-06:00",
+      "end": "2027-01-21T16:00:00-06:00"
+    },
+    {
+      "id": "de9c8736ecfe",
+      "title": "CRISTINA KAMINIS AND THE MIX",
+      "start": "2027-01-21T16:30:00-06:00",
+      "end": "2027-01-21T20:30:00-06:00"
+    },
+    {
+      "id": "a74276aa3d95",
+      "title": "WOLFE JOHNS BAND",
+      "start": "2027-01-21T21:00:00-06:00",
+      "end": "2027-01-22T00:00:00-06:00"
+    },
+    {
+      "id": "21c1bdb66147",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2027-01-22T11:00:00-06:00",
+      "end": "2027-01-22T13:45:00-06:00"
+    },
+    {
+      "id": "c6aeec6168f5",
+      "title": "FELIPE ANTONIO'S QUINTETO",
+      "start": "2027-01-22T14:15:00-06:00",
+      "end": "2027-01-22T18:00:00-06:00"
+    },
+    {
+      "id": "215938562742",
+      "title": "LES GETREX AND CREOLE COOKIN'",
+      "start": "2027-01-22T18:30:00-06:00",
+      "end": "2027-01-22T21:30:00-06:00"
+    },
+    {
+      "id": "fde18876d0ad",
+      "title": "KAT KILEY EXPERIENCE",
+      "start": "2027-01-22T22:00:00-06:00",
+      "end": "2027-01-23T02:00:00-06:00"
+    },
+    {
+      "id": "2a41bd944e3a",
+      "title": "james mCclaskey & the rhythm band",
+      "start": "2027-01-23T14:15:00-06:00",
+      "end": "2027-01-23T18:00:00-06:00"
+    },
+    {
+      "id": "8e13444c6d95",
+      "title": "JOHNNY MASTRO",
+      "start": "2027-01-23T18:30:00-06:00",
+      "end": "2027-01-23T21:30:00-06:00"
+    },
+    {
+      "id": "fe975e844116",
+      "title": "SIERRA GREEN AND THE GIANTS",
+      "start": "2027-01-23T22:00:00-06:00",
+      "end": "2027-01-24T02:00:00-06:00"
+    },
+    {
+      "id": "b37adba8a351",
+      "title": "THE JAY dUFOUR bAND",
+      "start": "2027-01-24T11:00:00-06:00",
+      "end": "2027-01-24T13:00:00-06:00"
+    },
+    {
+      "id": "7c611aaa65d7",
+      "title": "lAURA Doyle Quartet",
+      "start": "2027-01-24T13:30:00-06:00",
+      "end": "2027-01-24T17:00:00-06:00"
+    },
+    {
+      "id": "ec0d6988fcae",
+      "title": "the midnight brawlers",
+      "start": "2027-01-24T17:30:00-06:00",
+      "end": "2027-01-24T20:30:00-06:00"
+    },
+    {
+      "id": "4e4ca0913fc8",
+      "title": "CAiTIE B & THE HAND ME DOWNS",
+      "start": "2027-01-24T21:00:00-06:00",
+      "end": "2027-01-25T00:00:00-06:00"
+    },
+    {
+      "id": "524d8c1134e6",
+      "title": "THE NEW ORLEANS RUG CUTTERS",
+      "start": "2027-01-25T12:00:00-06:00",
+      "end": "2027-01-25T16:00:00-06:00"
+    },
+    {
+      "id": "4f9ca780e175",
+      "title": "jon roniger band",
+      "start": "2027-01-25T16:30:00-06:00",
+      "end": "2027-01-25T21:30:00-06:00"
+    },
+    {
+      "id": "1e192e1878a4",
+      "title": "ted hefko & the thousandaires",
+      "start": "2027-01-25T21:00:00-06:00",
+      "end": "2027-01-26T00:00:00-06:00"
+    }
+  ]
 }

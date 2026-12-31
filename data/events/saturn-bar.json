@@ -2,13 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "094bdcdf8c0c",
-      "title": "Alex McMurray",
-      "start": "2026-12-30T19:00:00-06:00",
-      "end": "2026-12-30T23:00:00-06:00",
-      "url": "https://dice.fm/event/6b2a9e3eafc3640001c20946"
-    },
-    {
       "id": "5ad8fe4b1621",
       "title": "TIME AFTER TIME w/ Brookiecita/Bouffant/Chore Boys",
       "start": "2026-12-31T21:00:00-06:00",
@@ -154,6 +147,13 @@
       "start": "2027-01-23T21:00:00-06:00",
       "end": "2027-01-24T01:00:00-06:00",
       "url": "https://dice.fm/event/6b185dbcf3bb360001b0b931"
+    },
+    {
+      "id": "c432b34827e9",
+      "title": "Self Help Tapes, Half Raccoon, Big Leather",
+      "start": "2027-01-24T21:00:00-06:00",
+      "end": "2027-01-25T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b354ff63ebd3a0001e62366"
     },
     {
       "id": "8633a105f821",

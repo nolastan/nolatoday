@@ -1,5 +1,30 @@
 {
   "vendor": "hatch-and-harvest",
-  "scrapedAt": "2026-12-30T13:46:08.699-06:00",
-  "events": []
+  "scrapedAt": "2026-12-31T00:57:12.358-06:00",
+  "events": [
+    {
+      "place": "miel-brewery",
+      "title": "Hatch+Harvest @ Miel Brewery",
+      "start": "2027-01-07T17:00:00-06:00",
+      "end": "2027-01-07T21:00:00-06:00",
+      "allDay": false,
+      "url": "https://hatchandharvest.net/"
+    },
+    {
+      "place": "miel-brewery",
+      "title": "Hatch+Harvest @ Miel Brewery",
+      "start": "2027-01-09T12:00:00-06:00",
+      "end": "2027-01-09T18:00:00-06:00",
+      "allDay": false,
+      "url": "https://hatchandharvest.net/"
+    },
+    {
+      "place": "miel-brewery",
+      "title": "Hatch+Harvest @ Miel Brewery",
+      "start": "2027-01-16T12:00:00-06:00",
+      "end": "2027-01-16T18:00:00-06:00",
+      "allDay": false,
+      "url": "https://hatchandharvest.net/"
+    }
+  ]
 }

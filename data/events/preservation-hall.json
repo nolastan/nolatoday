@@ -2,18 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "58d31ebc9eb1",
-      "title": "Preservation All-Stars ft Doyle Cooper",
-      "start": "2026-12-30T14:30:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-doyle-cooper/"
-    },
-    {
-      "id": "15f239a70ac6",
-      "title": "Preservation All-Stars ft. Branden Lewis",
-      "start": "2026-12-30T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-branden-lewis/"
-    },
-    {
       "id": "2f3d7077eb56",
       "title": "Preservation All-Stars",
       "start": "2026-12-31T14:30:00-06:00",
