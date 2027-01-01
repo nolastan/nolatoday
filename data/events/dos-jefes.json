@@ -2,6 +2,18 @@
   "venue": "dos-jefes",
   "events": [
     {
+      "id": "bffda115b39f",
+      "title": "Dos Jefes opens at 7pm tonite",
+      "start": "2027-01-01T19:00:00-06:00",
+      "url": "https://dosjefes.com/events/dos-jefes-opens-at-7pm-tonite/"
+    },
+    {
+      "id": "53603a92db14",
+      "title": "Meta Luna pop-up tonite ! Smothered cabbage and sausage + black eyed peas",
+      "start": "2027-01-01T19:00:00-06:00",
+      "url": "https://dosjefes.com/events/meta-luna-pop-up-tonite/"
+    },
+    {
       "id": "f63855bbe57c",
       "title": "MR. KOHL",
       "start": "2027-01-01T21:00:00-06:00",
@@ -56,6 +68,12 @@
       "url": "https://dosjefes.com/events/betty-shirley/"
     },
     {
+      "id": "e2125cd34c90",
+      "title": "PETER NU",
+      "start": "2027-01-10T20:00:00-06:00",
+      "url": "https://dosjefes.com/events/peter-nu/"
+    },
+    {
       "id": "d250c6c0475f",
       "title": "JOHN FOHL",
       "start": "2027-01-11T20:30:00-06:00",
@@ -78,6 +96,12 @@
       "title": "TOM HOOK",
       "start": "2027-01-19T20:30:00-06:00",
       "url": "https://dosjefes.com/events/tom-hook-4-2027-01-19/"
+    },
+    {
+      "id": "17d7b73eb41c",
+      "title": "Kris Tokarski",
+      "start": "2027-01-20T20:30:00-06:00",
+      "url": "https://dosjefes.com/events/kris-tokarski-2024-02-07/"
     },
     {
       "id": "aa135704daf7",

@@ -2,12 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "4427ea3edf45",
-      "title": "Jumbo Shrimp",
-      "start": "2026-12-31T22:00:00-06:00",
-      "url": "https://www.eventbrite.com/e/festin-on-frenchmen-new-years-eve-vipspotted-cat-w-host-don-lemon-tickets-2004634054420?aff=oddtdtcreator"
-    },
-    {
       "id": "e15e0be2000d",
       "title": "Paradise Jazz Band",
       "start": "2027-01-01T14:00:00-06:00"

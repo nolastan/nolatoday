@@ -2,12 +2,6 @@
   "venue": "dba",
   "events": [
     {
-      "id": "db875ac540a2",
-      "title": "The Original Pinette Brass Band",
-      "start": "2026-12-31T22:00:00-06:00",
-      "url": "https://www.eventbrite.com/e/2004630317242?aff=oddtdtcreator"
-    },
-    {
       "id": "4b294fd86fb1",
       "title": "Michael Watson & The Alchemy",
       "start": "2027-01-01T18:00:00-06:00"
