@@ -2,18 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "2f3d7077eb56",
-      "title": "Preservation All-Stars",
-      "start": "2026-12-31T14:30:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars/"
-    },
-    {
-      "id": "10bc5e8242b5",
-      "title": "Preservation All-Stars ft. Wendell Brunious",
-      "start": "2026-12-31T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-wendell-brunious/"
-    },
-    {
       "id": "e8aca51f60b2",
       "title": "Preservation All-Stars ft Doyle Cooper",
       "start": "2027-01-01T14:30:00-06:00",

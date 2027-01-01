@@ -2,13 +2,6 @@
   "venue": "banks-street-bar",
   "events": [
     {
-      "id": "0f6c04fad9ab",
-      "title": "Bimbo-Oke",
-      "start": "2026-12-31T20:00:00-06:00",
-      "end": "2027-01-01T00:00:00-06:00",
-      "url": "https://www.banksstreetbarnola.net/event-details/bimbo-oke-2026-12-31-20-00"
-    },
-    {
       "id": "cf1c1c5287f4",
       "title": "Honest Man Happy Hour with Domenic Fusca",
       "start": "2027-01-01T13:00:00-06:00",
@@ -28,6 +21,13 @@
       "start": "2027-01-04T18:30:00-06:00",
       "end": "2027-01-04T20:00:00-06:00",
       "url": "https://www.banksstreetbarnola.net/event-details/disco-line-dancing-w-giddy-up-two-step"
+    },
+    {
+      "id": "b69f97a82433",
+      "title": "Bimbo-Oke",
+      "start": "2027-01-07T20:00:00-06:00",
+      "end": "2027-01-08T00:00:00-06:00",
+      "url": "https://www.banksstreetbarnola.net/event-details/bimbo-oke-2027-01-07-20-00"
     },
     {
       "id": "57e7785fd91d",

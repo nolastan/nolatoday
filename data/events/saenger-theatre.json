@@ -2,18 +2,6 @@
   "venue": "saenger-theatre",
   "events": [
     {
-      "id": "81018fb5d767",
-      "title": "Mojo Brookzz",
-      "start": "2026-12-31T19:00:00-06:00",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4q0"
-    },
-    {
-      "id": "ae19960dbbf5",
-      "title": "Mojo Brookzz",
-      "start": "2026-12-31T22:30:00-06:00",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4qP"
-    },
-    {
       "id": "648166657c1f",
       "title": "Mojo Brookzz",
       "start": "2027-01-01T19:00:00-06:00",
@@ -150,6 +138,12 @@
       "title": "The Outsiders",
       "start": "2027-03-30T19:30:00-05:00",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Jvo"
+    },
+    {
+      "id": "9ff15fd17fef",
+      "title": "The Outsiders",
+      "start": "2027-03-31T19:30:00-05:00",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Jv3"
     }
   ]
 }

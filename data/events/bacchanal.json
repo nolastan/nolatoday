@@ -2,18 +2,6 @@
   "venue": "bacchanal",
   "events": [
     {
-      "id": "e4e90247c2d8",
-      "title": "Raphael Bas",
-      "start": "2026-12-31T12:00:00-06:00",
-      "end": "2026-12-31T15:00:00-06:00"
-    },
-    {
-      "id": "fa7b09c6c447",
-      "title": "Harmonouche",
-      "start": "2026-12-31T18:00:00-06:00",
-      "end": "2026-12-31T21:00:00-06:00"
-    },
-    {
       "id": "8c539a32c876",
       "title": "David Sigler",
       "start": "2027-01-01T13:00:00-06:00",

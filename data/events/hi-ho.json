@@ -2,18 +2,6 @@
   "venue": "hi-ho",
   "events": [
     {
-      "id": "6b499a6db58f",
-      "title": "Poppet Theatre Does New Years Eve",
-      "start": "2026-12-31T20:00:00-06:00",
-      "end": "2026-12-31T23:00:00-06:00"
-    },
-    {
-      "id": "c5c94b4eaf0d",
-      "title": "80s night",
-      "start": "2026-12-31T21:00:00-06:00",
-      "end": "2027-01-01T00:00:00-06:00"
-    },
-    {
       "id": "3aa12b8fd8a5",
       "title": "The Beat Exchange - New Orleans Beat Scene - Hosted by Wino Willy",
       "start": "2027-01-01T20:00:00-06:00",
@@ -30,6 +18,12 @@
       "title": "Locals Night",
       "start": "2027-01-04T19:00:00-06:00",
       "end": "2027-01-04T22:00:00-06:00"
+    },
+    {
+      "id": "c49239912a13",
+      "title": "Local Spins, Locals Night with free red beans and rice",
+      "start": "2027-01-04T20:30:00-06:00",
+      "end": "2027-01-04T23:30:00-06:00"
     },
     {
       "id": "57aac6633daf",

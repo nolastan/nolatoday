@@ -2,27 +2,6 @@
   "venue": "maple-leaf-bar",
   "events": [
     {
-      "id": "7f02d15e432b",
-      "title": "Booker & Beyond - Tom Worrell",
-      "start": "2026-12-31T18:00:00-06:00",
-      "end": "2026-12-31T19:30:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/booker-beyond-tom-worrell-1"
-    },
-    {
-      "id": "1b1cc78994f5",
-      "title": "Johnny Vidacovich Trio Ft. Steve Masakowski & James Singleton",
-      "start": "2026-12-31T20:00:00-06:00",
-      "end": "2026-12-31T21:30:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/johnny-vidacovich-trio-ft-steve-masakowski-james-singleton-1"
-    },
-    {
-      "id": "519f3f6b2a4b",
-      "title": "The Love Muscles",
-      "start": "2026-12-31T22:00:00-06:00",
-      "end": "2027-01-01T01:00:00-06:00",
-      "url": "https://www.mapleleafbar.com/events/the-love-muscles-3"
-    },
-    {
       "id": "f853c1c9ccc2",
       "title": "Leaf Closed",
       "start": "2027-01-01T19:00:00-06:00",
@@ -42,6 +21,20 @@
       "start": "2027-01-02T22:00:00-06:00",
       "end": "2027-01-03T01:00:00-06:00",
       "url": "https://www.mapleleafbar.com/events/billy-iuso"
+    },
+    {
+      "id": "1cf16249750b",
+      "title": "George Porter Jr. Trio Ft. Chris Adkins (7pm)",
+      "start": "2027-01-04T19:00:00-06:00",
+      "end": "2027-01-04T21:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-7pm-12"
+    },
+    {
+      "id": "74e979fcf0e5",
+      "title": "George Porter Jr. Trio Ft. Chris Adkins (10pm)",
+      "start": "2027-01-04T22:00:00-06:00",
+      "end": "2027-01-05T00:00:00-06:00",
+      "url": "https://www.mapleleafbar.com/events/george-porter-jr-trio-ft-chris-adkins-10pm-12"
     }
   ]
 }

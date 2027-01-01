@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "12eee5d3a579",
-      "title": "The Boogie Men",
-      "start": "2026-12-31T20:30:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/the-boogie-men-12-31-26"
-    },
-    {
       "id": "b343782d4128",
       "title": "A night of Motown with BRW",
       "start": "2027-01-01T20:30:00-06:00",

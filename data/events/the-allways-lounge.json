@@ -2,26 +2,6 @@
   "venue": "the-allways-lounge",
   "events": [
     {
-      "id": "1e0a41902013",
-      "title": "NYE Kickoff with High Society Hour: An evening of live Jazz and Burlesque!",
-      "start": "2026-12-31T19:00:00-06:00",
-      "end": "2026-12-31T21:00:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4507/1798765200000"
-    },
-    {
-      "id": "039cb84e64bd",
-      "title": "Van Ella Bordella (burlesque)",
-      "start": "2026-12-31T19:00:00-06:00",
-      "end": "2026-12-31T21:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/1768/1798765200000"
-    },
-    {
-      "id": "8d6a3f57e89c",
-      "title": "KAPOW! NYE EXTRAVAGANZA",
-      "start": "2026-12-31T22:30:00-06:00",
-      "url": "https://tockify.com/allwayslounge/detail/4467/1798777800000"
-    },
-    {
       "id": "090ef65befc3",
       "title": "Cabaret Magnifique NYE (burlesque)",
       "start": "2026-12-31T23:00:00-06:00",
@@ -2000,6 +1980,20 @@
       "start": "2027-03-30T20:00:00-05:00",
       "end": "2027-03-30T22:00:00-05:00",
       "url": "https://tockify.com/allwayslounge/detail/4582/1806454800000"
+    },
+    {
+      "id": "8105a9a0c118",
+      "title": "Lefty Lucy's Burlesque Bingo",
+      "start": "2027-03-31T18:30:00-05:00",
+      "end": "2027-03-31T20:30:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/3097/1806535800000/23"
+    },
+    {
+      "id": "84ddc4365c88",
+      "title": "WE Hear You Have Goblins:a live fantasy improv adventure (drag)",
+      "start": "2027-03-31T20:30:00-05:00",
+      "end": "2027-03-31T22:00:00-05:00",
+      "url": "https://tockify.com/allwayslounge/detail/3681/1806543000000"
     }
   ]
 }
