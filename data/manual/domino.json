@@ -1,21 +1,21 @@
 {
   "events": [
     {
-      "date": "2026-12-31",
-      "kind": "music",
-      "note": "The Domino Effect",
-      "price": "$10",
-      "time": "22:00",
-      "title": "Elliot from Earth, Toki Doki Hoe, Made by Marco Alexander, Zevyman, Maximowav, Jake Ryan",
-      "url": "https://www.instagram.com/p/DgyUc51osii/"
-    },
-    {
       "date": "2027-01-07",
       "kind": "music",
       "price": "$10",
       "time": "20:00",
       "title": "The Pause, Badoutfit, Across Phoenix",
       "url": "https://www.instagram.com/p/Dg3iPHzGmcP/"
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "music",
+      "note": "Punk/rap",
+      "price": "$10",
+      "time": "20:00",
+      "title": "Code Black, Apovren, Crowns, Blanket of M, Eyehateswag, #F, Nokky",
+      "url": "https://www.instagram.com/p/DhijMxBte8s/"
     },
     {
       "date": "2027-01-14",
@@ -42,7 +42,7 @@
       "url": "https://www.instagram.com/p/Dg0XbCgI36Y/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhQbz0yJUV4/",
-  "updated": "2026-12-29",
+  "from": "https://www.instagram.com/p/DhnrWgMJf1j/",
+  "updated": "2027-01-01",
   "venue": "domino"
 }

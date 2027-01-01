@@ -1,24 +1,33 @@
 {
   "events": [
     {
-      "date": "2026-12-31",
-      "kind": "music",
-      "note": "Eldritch Dark Eighties; New Year's Eve",
-      "price": "No cover",
-      "time": "21:00",
-      "title": "Scylvia, Count Whorlok, Solo-X",
-      "url": "https://www.instagram.com/p/DhROWf1ITPc/"
-    },
-    {
       "date": "2027-01-01",
       "kind": "music",
       "note": "Residency kickoff; New Year's Day",
       "time": null,
       "title": "Hobo Gadget Junk Band",
       "url": "https://www.instagram.com/p/Dhg8lneorB_/"
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "music",
+      "note": "Twelfth Night; Dakota's birthday",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "DJ Mange",
+      "url": "https://www.instagram.com/p/DhjXhWMoACM/"
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "music",
+      "note": "Bowie 80th Birthday Party",
+      "price": "No cover",
+      "time": "21:00",
+      "title": "Scylvia, Count Whorlok",
+      "url": "https://www.instagram.com/p/DhomFEih1hb/"
     }
   ],
-  "from": "https://www.instagram.com/p/Dhg8lneorB_/",
-  "updated": "2026-12-29",
+  "from": "https://www.instagram.com/p/DhomFEih1hb/",
+  "updated": "2027-01-01",
   "venue": "bar-redux"
 }

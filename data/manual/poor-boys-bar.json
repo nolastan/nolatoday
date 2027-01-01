@@ -1,12 +1,13 @@
 {
   "events": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "kind": "music",
-      "note": "EVE; secret late night performance",
+      "note": "The First Party of the Year; BackOutside Boyz",
+      "price": "$10, free before midnight",
       "time": "22:00",
-      "title": "Female Trouble, Father Figure",
-      "url": "https://www.instagram.com/p/DgxwEGkIJZE/"
+      "title": "Baby Daddy the DJ, Summer Indigo, Jake Ryan, DJ Kidd",
+      "url": "https://www.instagram.com/p/DhmUc4EpC1n/"
     },
     {
       "date": "2027-01-02",
@@ -17,7 +18,7 @@
       "url": "https://www.instagram.com/p/DhgOBCoGpkx/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhgOBCoGpkx/",
-  "updated": "2026-12-29",
+  "from": "https://www.instagram.com/p/DhmUc4EpC1n/",
+  "updated": "2027-01-01",
   "venue": "poor-boys-bar"
 }

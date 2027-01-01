@@ -1,71 +1,71 @@
 {
   "events": [
     {
-      "date": "2026-12-18",
+      "date": "2027-01-01",
       "kind": "music",
       "price": "No cover",
-      "time": "18:00",
-      "title": "Outta Nowhere",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
+      "time": "19:00",
+      "title": "Kim In Da Wind",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
     },
     {
-      "date": "2026-12-18",
+      "date": "2027-01-01",
       "kind": "music",
       "price": "No cover",
-      "time": "21:00",
+      "time": "22:00",
       "title": "Big Mike & The RNB Kings",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
     },
     {
-      "date": "2026-12-19",
+      "date": "2027-01-02",
       "kind": "music",
       "price": "No cover",
-      "time": "15:00",
-      "title": "Tropical Weather",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "music",
-      "price": "No cover",
-      "time": "18:00",
-      "title": "Epic Funk Brass Band",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "music",
-      "price": "No cover",
-      "time": "21:00",
+      "time": "16:00",
       "title": "Andre Lovett Band",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
     },
     {
-      "date": "2026-12-20",
+      "date": "2027-01-02",
       "kind": "music",
       "price": "No cover",
-      "time": "15:00",
+      "time": "19:00",
+      "title": "Josh Benitez Band",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "music",
+      "price": "No cover",
+      "time": "22:00",
+      "title": "R&R Smokin Foundation",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "music",
+      "price": "No cover",
+      "time": "16:00",
       "title": "Deej Flava & Mother Ruckus",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
     },
     {
-      "date": "2026-12-20",
+      "date": "2027-01-03",
       "kind": "music",
       "price": "No cover",
-      "time": "18:00",
+      "time": "19:00",
       "title": "Jam Brass Band",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
     },
     {
-      "date": "2026-12-20",
+      "date": "2027-01-03",
       "kind": "music",
       "price": "No cover",
-      "time": "21:00",
-      "title": "Funky Soles",
-      "url": "https://www.instagram.com/p/DhE9lAOzx4K/"
+      "time": "22:00",
+      "title": "Mojo Workers",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhE9lAOzx4K/",
-  "updated": "2026-12-18",
+  "from": "https://www.instagram.com/p/DhmiJykTj08/",
+  "updated": "2027-01-01",
   "venue": "balcony-music-club"
 }

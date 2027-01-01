@@ -3,9 +3,11 @@
     {
       "date": "2027-01-01",
       "kind": "music",
+      "note": "Uptown Hoedown: NOLA Allstar Bluegrass Jam",
+      "price": "No cover",
       "time": "21:00",
-      "title": "Uptown Hoedown: NOLA Allstar Bluegrass Jam",
-      "url": "https://www.instagram.com/p/DgasMyUjqWC/"
+      "title": "Dead Magnolia Stringband",
+      "url": "https://www.instagram.com/reel/DhoBPTvvRrq/"
     },
     {
       "date": "2027-01-08",
@@ -25,7 +27,7 @@
       "url": "https://www.instagram.com/p/DhV5ff3nsUV/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhV5ff3nsUV/",
-  "updated": "2026-12-29",
+  "from": "https://www.instagram.com/reel/DhoBPTvvRrq/",
+  "updated": "2027-01-01",
   "venue": "carrollton-station"
 }

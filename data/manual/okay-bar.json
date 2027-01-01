@@ -1,31 +1,28 @@
 {
   "events": [
     {
-      "date": "2026-12-26",
-      "end": "01:00",
-      "kind": "music",
-      "note": "Heat Wave; day-after-Christmas party",
-      "price": "No cover",
-      "time": "21:00",
-      "title": "DJ Ann Glaviano",
-      "url": "https://www.instagram.com/p/DhHbCtQJoM2/"
-    },
-    {
-      "date": "2026-12-27",
-      "doors": "20:00",
+      "date": "2027-01-02",
       "kind": "music",
       "price": "$10",
-      "time": "21:00",
-      "title": "Mango, Beat Up, Motorpet",
-      "url": "https://www.instagram.com/p/DhD3AGcFlBV/"
+      "time": "20:00",
+      "title": "Half Raccoon, Bright Cloud, Well Dressed",
+      "url": "https://www.instagram.com/p/DhhBTRhML-4/"
     },
     {
-      "date": "2026-12-28",
+      "date": "2027-01-03",
       "kind": "music",
-      "note": "Upward Spiral",
       "time": null,
-      "title": "Upward Spiral",
-      "url": "https://www.instagram.com/p/DhTw_PujQkT/"
+      "title": "Panoramaland",
+      "url": "https://www.instagram.com/p/Dhi2HbklrQz/"
+    },
+    {
+      "date": "2027-01-16",
+      "kind": "music",
+      "note": "DJs, art and king cake after Chewbacchus; fundraiser for NOLA to Cuba",
+      "price": "$10",
+      "time": "21:00",
+      "title": "Apocalypse Meow",
+      "url": "https://www.instagram.com/p/DhntqGeysz3/"
     },
     {
       "date": "2027-01-22",
@@ -43,7 +40,7 @@
       "url": "https://www.instagram.com/p/Df0TJtggWcf/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhTw_PujQkT/",
-  "updated": "2026-12-24",
+  "from": "https://www.instagram.com/p/DhntqGeysz3/",
+  "updated": "2027-01-01",
   "venue": "okay-bar"
 }

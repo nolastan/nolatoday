@@ -2,20 +2,29 @@
   "description": "Seasonal food truck; Thursdays and Saturdays at Miel Brewery, plus Tuesday prepared-meal pickup. Its website also posts a weekly schedule.",
   "events": [
     {
-      "confirmedOn": "2026-12-23",
+      "confirmedOn": "2027-01-01",
       "date": "2027-01-01",
       "end": "18:00",
-      "note": "Good Luck Hangover Brunch",
+      "note": "Hangover Brunch",
       "place": "miel-brewery",
       "time": "12:00",
-      "url": "https://www.instagram.com/p/DhURa4iP0Co/"
+      "url": "https://www.instagram.com/p/Dhp3pKSJED9/"
+    },
+    {
+      "confirmedOn": "2026-12-30",
+      "date": "2027-01-07",
+      "end": "21:00",
+      "note": "Return to the Shire",
+      "place": "miel-brewery",
+      "time": "17:00",
+      "url": "https://www.instagram.com/p/DhmQQNHAm4R/"
     }
   ],
-  "from": "https://www.instagram.com/p/DhURa4iP0Co/",
+  "from": "https://www.instagram.com/p/Dhp3pKSJED9/",
   "icon": "truck",
   "name": "Hatch+Harvest",
   "slug": "hatch-and-harvest",
   "type": "Food truck",
-  "updated": "2026-12-24",
+  "updated": "2027-01-01",
   "website": "https://hatchandharvest.net/"
 }
