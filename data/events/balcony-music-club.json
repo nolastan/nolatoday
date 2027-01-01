@@ -1,4 +1,53 @@
 {
   "venue": "balcony-music-club",
-  "events": []
+  "events": [
+    {
+      "id": "ed5278245567",
+      "title": "Kim In Da Wind",
+      "start": "2027-01-01T19:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "id": "2ad31ddbccef",
+      "title": "Big Mike & The RNB Kings",
+      "start": "2027-01-01T22:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "id": "2e4d3374df12",
+      "title": "Andre Lovett Band",
+      "start": "2027-01-02T16:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "id": "cca78cf14d1d",
+      "title": "Josh Benitez Band",
+      "start": "2027-01-02T19:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "id": "479f8b65ec79",
+      "title": "R&R Smokin Foundation",
+      "start": "2027-01-02T22:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "id": "03166e17f26a",
+      "title": "Deej Flava & Mother Ruckus",
+      "start": "2027-01-03T16:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "id": "f4fb7bdb3780",
+      "title": "Jam Brass Band",
+      "start": "2027-01-03T19:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    },
+    {
+      "id": "c5a75e623af5",
+      "title": "Mojo Workers",
+      "start": "2027-01-03T22:00:00-06:00",
+      "url": "https://www.instagram.com/p/DhmiJykTj08/"
+    }
+  ]
 }
