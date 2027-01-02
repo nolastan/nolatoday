@@ -2,16 +2,6 @@
   "venue": "the-spotted-cat",
   "events": [
     {
-      "id": "e15e0be2000d",
-      "title": "Paradise Jazz Band",
-      "start": "2027-01-01T14:00:00-06:00"
-    },
-    {
-      "id": "25f6f13ec975",
-      "title": "New Orleans Cottonmouth Kings",
-      "start": "2027-01-01T18:00:00-06:00"
-    },
-    {
       "id": "9ae9b4466e7b",
       "title": "Twerk Thomson Band",
       "start": "2027-01-02T14:00:00-06:00"

@@ -2,11 +2,6 @@
   "venue": "bontemps",
   "events": [
     {
-      "id": "bef40f82a5c5",
-      "title": "Strange Roux",
-      "start": "2027-01-01T23:00:00-06:00"
-    },
-    {
       "id": "5274b4671257",
       "title": "Marc Stone",
       "start": "2027-01-02T23:00:00-06:00"

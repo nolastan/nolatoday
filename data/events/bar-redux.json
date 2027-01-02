@@ -2,13 +2,6 @@
   "venue": "bar-redux",
   "events": [
     {
-      "id": "498b056ac30e",
-      "title": "Hobo Gadget Junk Band",
-      "start": "2027-01-01",
-      "allDay": true,
-      "url": "https://www.instagram.com/p/Dhg8lneorB_/"
-    },
-    {
       "id": "85c55194a20b",
       "title": "DJ Mange",
       "start": "2027-01-06T21:00:00-06:00",

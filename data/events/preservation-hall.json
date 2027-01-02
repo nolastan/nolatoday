@@ -2,18 +2,6 @@
   "venue": "preservation-hall",
   "events": [
     {
-      "id": "e8aca51f60b2",
-      "title": "Preservation All-Stars ft Doyle Cooper",
-      "start": "2027-01-01T14:30:00-06:00",
-      "url": "https://www.preservationhall.com/events/preservation-all-stars-ft-doyle-cooper/"
-    },
-    {
-      "id": "96eee2003604",
-      "title": "Preservation All-Stars ft. Mark Braud",
-      "start": "2027-01-01T17:00:00-06:00",
-      "url": "https://www.preservationhall.com/events/june-1st-preservation-all-stars-feat-mark-braud/"
-    },
-    {
       "id": "9ca8859f1d68",
       "title": "Wendell Brunious and the Preservation Hall Legacy Band",
       "start": "2027-01-02T14:30:00-06:00",

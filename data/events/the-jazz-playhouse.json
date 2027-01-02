@@ -2,12 +2,6 @@
   "venue": "the-jazz-playhouse",
   "events": [
     {
-      "id": "7b8da8934df6",
-      "title": "Trixie Minx's Burlesque Ballroom at The Jazz Playhouse, feat. Romy Kaye",
-      "start": "2027-01-01T20:00:00-06:00",
-      "url": "https://www.eventbrite.com/e/trixie-minxs-burlesque-ballroom-at-the-jazz-playhouse-feat-romy-kaye-tickets-1980019228814"
-    },
-    {
       "id": "24b6d90854e3",
       "title": "Jeanne-Marie Harris at The Jazz Playhouse",
       "start": "2027-01-02T20:00:00-06:00",
@@ -36,6 +30,12 @@
       "title": "Brass-A-Holics at The Jazz Playhouse",
       "start": "2027-01-07T19:30:00-06:00",
       "url": "https://www.eventbrite.com/e/brass-a-holics-at-the-jazz-playhouse-tickets-1980262460326"
+    },
+    {
+      "id": "9086bcf0597c",
+      "title": "Trixie Minx's Burlesque Ballroom at The Jazz Playhouse, feat. Romy Kaye",
+      "start": "2027-01-08T20:00:00-06:00",
+      "url": "https://www.eventbrite.com/e/trixie-minxs-burlesque-ballroom-at-the-jazz-playhouse-feat-romy-kaye-tickets-1980019228814"
     },
     {
       "id": "f96d06bd9980",

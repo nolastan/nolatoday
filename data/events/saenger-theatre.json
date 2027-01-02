@@ -2,12 +2,6 @@
   "venue": "saenger-theatre",
   "events": [
     {
-      "id": "648166657c1f",
-      "title": "Mojo Brookzz",
-      "start": "2027-01-01T19:00:00-06:00",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4qN"
-    },
-    {
       "id": "02b6a59dcacc",
       "title": "The Notebook",
       "start": "2027-01-26T19:30:00-06:00",
@@ -144,6 +138,12 @@
       "title": "The Outsiders",
       "start": "2027-03-31T19:30:00-05:00",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Jv3"
+    },
+    {
+      "id": "5789218a44fe",
+      "title": "The Outsiders",
+      "start": "2027-04-01T19:30:00-05:00",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-JvK"
     }
   ]
 }

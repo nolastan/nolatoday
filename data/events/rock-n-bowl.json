@@ -2,12 +2,6 @@
   "venue": "rock-n-bowl",
   "events": [
     {
-      "id": "b343782d4128",
-      "title": "A night of Motown with BRW",
-      "start": "2027-01-01T20:30:00-06:00",
-      "url": "https://www.rocknbowl.com/event-details/a-night-of-motown-with-brw-1-1-27"
-    },
-    {
       "id": "42651d54f4f4",
       "title": "60's Night with The Topcats",
       "start": "2027-01-02T20:30:00-06:00",

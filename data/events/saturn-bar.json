@@ -2,13 +2,6 @@
   "venue": "saturn-bar",
   "events": [
     {
-      "id": "2dd33eb28da9",
-      "title": "Latin Night with La Tran-K",
-      "start": "2027-01-01T22:00:00-06:00",
-      "end": "2027-01-02T02:00:00-06:00",
-      "url": "https://dice.fm/event/6b12fc50bc7c9300017342bd"
-    },
-    {
       "id": "8348a4041516",
       "title": "Female Trouble ALL NIGHT",
       "start": "2027-01-02T22:00:00-06:00",
@@ -210,6 +203,13 @@
       "start": "2027-02-13T22:00:00-06:00",
       "end": "2027-02-14T02:00:00-06:00",
       "url": "https://dice.fm/event/6b2d80bdd87d8600016a0bf2"
+    },
+    {
+      "id": "96805da4efc0",
+      "title": "Jeffrey Lewis and the Voltage",
+      "start": "2027-02-14T21:00:00-06:00",
+      "end": "2027-02-15T01:00:00-06:00",
+      "url": "https://dice.fm/event/6b17352a3941ac00011cadd0"
     }
   ]
 }

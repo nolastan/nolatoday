@@ -2,24 +2,6 @@
   "venue": "dos-jefes",
   "events": [
     {
-      "id": "bffda115b39f",
-      "title": "Dos Jefes opens at 7pm tonite",
-      "start": "2027-01-01T19:00:00-06:00",
-      "url": "https://dosjefes.com/events/dos-jefes-opens-at-7pm-tonite/"
-    },
-    {
-      "id": "53603a92db14",
-      "title": "Meta Luna pop-up tonite ! Smothered cabbage and sausage + black eyed peas",
-      "start": "2027-01-01T19:00:00-06:00",
-      "url": "https://dosjefes.com/events/meta-luna-pop-up-tonite/"
-    },
-    {
-      "id": "f63855bbe57c",
-      "title": "MR. KOHL",
-      "start": "2027-01-01T21:00:00-06:00",
-      "url": "https://dosjefes.com/events/mr-kohl/"
-    },
-    {
       "id": "adf93b1b8a77",
       "title": "The Joe Krown Trio",
       "start": "2027-01-02T21:00:00-06:00",

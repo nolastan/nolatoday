@@ -1,17 +1,4 @@
 {
   "venue": "cafe-negril",
-  "events": [
-    {
-      "id": "9da4363eb3d7",
-      "title": "Funk Box",
-      "start": "2026-12-31T22:00:00-06:00",
-      "url": "https://www.instagram.com/p/Dha2EJJn5mX/"
-    },
-    {
-      "id": "11e77cdcca1b",
-      "title": "Ado Soul & The Tribe",
-      "start": "2027-01-01T00:30:00-06:00",
-      "url": "https://www.instagram.com/p/Dha2EJJn5mX/"
-    }
-  ]
+  "events": []
 }

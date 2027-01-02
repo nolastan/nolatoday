@@ -2,26 +2,14 @@
   "venue": "bacchanal",
   "events": [
     {
-      "id": "8c539a32c876",
-      "title": "David Sigler",
-      "start": "2027-01-01T13:00:00-06:00",
-      "end": "2027-01-01T16:00:00-06:00"
-    },
-    {
-      "id": "c9609ed2434c",
-      "title": "Willie Green",
-      "start": "2027-01-01T19:00:00-06:00",
-      "end": "2027-01-01T22:00:00-06:00"
-    },
-    {
       "id": "edd06b64bc42",
       "title": "Miles Berry",
       "start": "2027-01-02T13:00:00-06:00",
       "end": "2027-01-02T16:00:00-06:00"
     },
     {
-      "id": "491cfcb2599a",
-      "title": "Boma Bango",
+      "id": "0b527fc85048",
+      "title": "Trey Boudreaux",
       "start": "2027-01-02T19:00:00-06:00",
       "end": "2027-01-02T22:00:00-06:00"
     },
